@@ -187,6 +187,16 @@ public static class Mem {
         return sb.ToString();
     }
 
+    // read a MonoString verbatim - any characters, not just [a-z0-9_.-] like TryMonoString
+    public static string ReadStr(long s, int maxLen) {
+        byte[] b = Read(s, 16 + 4 + maxLen * 2);
+        if (b == null || b.Length < 24) return null;
+        int len = BitConverter.ToInt32(b, 16);
+        if (len < 0 || len > maxLen) return null;
+        if (b.Length < 20 + len * 2) return null;
+        return Encoding.Unicode.GetString(b, 20, len * 2);
+    }
+
     static bool LooksLikePtr(long v) { return v >= 0x10000 && v < 0x7fffffffffffL; }
 
     // scan heap for ItemToken-shaped objects:
@@ -780,6 +790,88 @@ switch ($Action) {
       $ptrs = [Mem]::ScanPtrs([long[]]$strHits, $s, [long]::MaxValue, 200)
       foreach ($p in $ptrs) { Write-Output $p }
       Write-Output ("PTRHITS {0}" -f $ptrs.Count)
+    }
+  }
+  'locdump' {
+    # locdump [-Text <key prefix>] : harvest localization key -> value pairs from live memory.
+    # table record layout (measured 2026-12-08): [key ptr][value ptr][i32 hash][i32 -1], stride 24.
+    $prefix = if ($Text) { $Text } else { 'item_' }
+    $bytes = [Text.Encoding]::Unicode.GetBytes($prefix)
+    $strHits = [Mem]::ScanBytes($bytes, $null, 0, [long]::MaxValue, 20000, $false)
+    $seen = @{}
+    foreach ($h in $strHits) { $seen[($h - 20)] = 1 }
+    $objs = [long[]](@($seen.Keys))
+    Write-Output ("# strhits={0} objects={1}" -f $strHits.Count, $objs.Length)
+    if ($objs.Length -eq 0) { return }
+    $ptrs = [Mem]::ScanPtrs($objs, 0, [long]::MaxValue, 80000)
+    Write-Output ("# refs={0}" -f $ptrs.Count)
+    $out = @{}
+    foreach ($p in $ptrs) {
+      $parts = $p -split ' -> '
+      $slot = [Convert]::ToInt64($parts[0], 16)
+      $key = [Mem]::ReadStr([Convert]::ToInt64($parts[1], 16), 120)
+      if ($null -eq $key) { continue }
+      if (-not ($key.EndsWith('_name') -or $key.EndsWith('_description'))) { continue }
+      if ($out.ContainsKey($key)) { continue }
+      $vb = [Mem]::Read($slot + 8, 8)
+      if ($null -eq $vb -or $vb.Length -lt 8) { continue }
+      $valObj = [BitConverter]::ToInt64($vb, 0)
+      if ($valObj -lt 0x10000) { continue }
+      $val = [Mem]::ReadStr($valObj, 400)
+      if ($null -eq $val) { continue }
+      $val = ($val -replace "[`r`n]", ' ') -replace "`t", ' '
+      $out[$key] = $val
+      Write-Output ("{0}`t{1}" -f $key, $val)
+    }
+    Write-Output ("# pairs={0}" -f $out.Count)
+  }
+  'findtext' {
+    # findtext -Text <substr> : resolve UTF-16 hits occurring ANYWHERE in a string
+    # back to the containing MonoString (obj = chars - 0x14), then print the full text.
+    $bytes = [Text.Encoding]::Unicode.GetBytes($Text)
+    $s = ToLong $Start; $e = ToLong $End
+    if ($e -eq 0) { $e = [long]::MaxValue }
+    $hits = [Mem]::ScanBytes($bytes, $null, $s, $e, 2000, $false)
+    Write-Output ("HITS {0}" -f $hits.Count)
+    $seen = @{}
+    foreach ($h in $hits) {
+      for ($k = 0; $k -le 250; $k++) {
+        $cand = $h - 0x14 - 2 * $k
+        $b = [Mem]::Read($cand, 24)
+        if ($null -eq $b -or $b.Length -lt 24) { continue }
+        $len = [BitConverter]::ToInt32($b, 16)
+        if ($len -lt 1 -or $len -gt 400) { continue }
+        $charStart = $cand + 0x14
+        if (($h - $charStart) % 2 -ne 0) { continue }
+        if (($charStart + 2 * $len) -lt ($h + $bytes.Length)) { continue }
+        $tb = [Mem]::Read($charStart, 2 * $len)
+        if ($null -eq $tb -or $tb.Length -lt 2 * $len) { continue }
+        $txt = [Text.Encoding]::Unicode.GetString($tb)
+        if (-not $txt.Contains($Text)) { continue }
+        if ($seen.ContainsKey($cand)) { break }
+        $seen[$cand] = 1
+        Write-Output ("{0:x12} len={1} {2}" -f $cand, $len, $txt)
+        break
+      }
+    }
+    Write-Output ("STRS {0} of {1} hits" -f $seen.Count, $hits.Count)
+  }
+  'str' {
+    # str -Text <addr[,addr...]> : read MonoStrings and print them verbatim (any chars)
+    foreach ($a in ($Text -split ',')) {
+      $t = $a.Trim()
+      if (-not $t) { continue }
+      $x = if ($t -like '0x*') { ToLong $t } else { ToLong ('0x' + $t) }
+      $b = [Mem]::Read($x, 24)
+      if ($null -eq $b -or $b.Length -lt 24) { Write-Output ("{0:x12} UNREADABLE" -f $x); continue }
+      $len = [BitConverter]::ToInt32($b, 16)
+      if ($len -lt 0 -or $len -gt 400) {
+        Write-Output ("{0:x12} NOT_A_STRING len={1}" -f $x, $len)
+        continue
+      }
+      $tb = [Mem]::Read($x + 0x14, 2 * $len)
+      $txt = if ($null -ne $tb) { [Text.Encoding]::Unicode.GetString($tb) } else { '<unreadable>' }
+      Write-Output ("{0:x12} len={1} {2}" -f $x, $len, $txt)
     }
   }
   'findptr' {

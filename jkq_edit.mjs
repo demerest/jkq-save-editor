@@ -1,5 +1,5 @@
 // jkq_edit.mjs -- offline editor for Jump King Quest saves
-//   list    <file>                          show every item record
+//   list    <file> [--names]                show every item record (with display names)
 //   parse   <file>                          framing diagnostics
 //   set     <file> <id> <value> [...]       change stack amounts (0-255)
 //   convert <file> <old_id> <new_id> [amt]  retarget a record to another item
@@ -84,12 +84,31 @@ function findList(p) {
 const [cmd, file, ...rest] = process.argv.slice(2);
 const fail = (m) => { console.error(m); process.exit(1); };
 
+// optional display names harvested from the game (see analysis/namecat.mjs)
+function loadNames() {
+  try {
+    const map = new Map();
+    for (const line of readFileSync(new URL('./data/item_names.txt', import.meta.url), 'utf8').split(/\r?\n/)) {
+      if (!line || line.startsWith('#')) continue;
+      const [id, , name] = line.split('\t');
+      if (id && name) map.set(id, name);
+    }
+    return map;
+  } catch {
+    return null;
+  }
+}
+
 if (cmd === 'list') {
+  const names = process.argv.includes('--names') ? loadNames() : null;
+  if (process.argv.includes('--names') && !names) fail('--names: data/item_names.txt not found');
   const s = decode(file);
   const L = findList(s.payload);
   if (!L) fail('item list not found');
   console.log(`md5_ok=${s.ok} payload=${s.payload.length} count=${L.count} parsed=${L.recs.length}`);
-  for (const r of L.recs) console.log(`${r.id}\t${r.amount}${r.isWeapon ? '\tweapon' : ''}`);
+  for (const r of L.recs) {
+    console.log(`${r.id}\t${r.amount}${r.isWeapon ? '\tweapon' : ''}${names ? '\t' + (names.get(r.id) ?? '') : ''}`);
+  }
 } else if (cmd === 'map') {
   const s = decode(file);
   const L = findList(s.payload);

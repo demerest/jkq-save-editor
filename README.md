@@ -41,7 +41,7 @@ folder uses the same container but only holds summary data.
 
 | Command | Purpose |
 |---|---|
-| `node jkq_edit.mjs list <save>` | every item id and stack amount |
+| `node jkq_edit.mjs list <save> [--names]` | every item id and stack amount, optionally with display names |
 | `node jkq_edit.mjs map <save>` | id, stored numeric index, amount |
 | `node jkq_edit.mjs parse <save>` | framing diagnostics (list offset, count, zero stacks) |
 | `node jkq_edit.mjs set <save> <id> <n> [...]` | change stack amounts (0-255) |
@@ -61,6 +61,33 @@ Item ids include everything from `item_*` consumables to equipment, weapons and 
 items. `data/item_ids.txt` lists 766 ids harvested from the running game, with 247 marked as
 present in the reference save; `node jkq_edit.mjs list "<save>"` is the authoritative list for
 *your* save.
+
+## Display names
+
+The save stores ids (`item_coffeewithsugar`), not the text the game prints. Those strings live in
+the game's localization table, which can be dumped from a running game:
+
+```bat
+:: 1. dump the localization table (game running, save loaded)
+tasklist /fi "imagename eq JKQ.exe"
+powershell -ExecutionPolicy Bypass -File live\jkqmem.ps1 -Action locdump -ProcId <pid> > data\localization.tsv
+
+:: 2. join it onto the id catalog
+node analysis\namecat.mjs
+
+:: 3. use it
+node jkq_edit.mjs list "<save>" --names
+```
+
+Reference run (2026-12-08): **247/247 owned items named**, 739/766 catalog ids named, 733 with
+descriptions. Names keep the game's own markup — `***Perfect Humorstone +1***`, `<i>`,
+`<gradient=Gradient_Attribute_Phlegmatic>` — strip it if you render them.
+
+Most keys match after dropping `item_`, the `_name`/`_description` suffix and every underscore
+(`item_stone_perfect_t1_name` -> `item_stoneperfectt1`). A handful of ids need an explicit alias
+because the table uses different words: `item_coffeewithsugar` is keyed `item_coffee_name`
+("Coffee with Sugar"), `item_bow` is `item_starterbow`, and the crown ids drop a `_hat` suffix.
+Those aliases and the reasoning behind each are in `analysis/namecat.mjs`.
 
 ## How it works
 
@@ -104,6 +131,8 @@ mono/
   dotnet_metadata_names.mjs  #Strings heap extractor
 data/
   item_ids.txt          766 item ids, 247 marked owned in the reference save
+  item_names.txt        ids joined to in-game names + descriptions (harvested 2026-12-08)
+  localization.tsv      raw key -> text dump from the live localization table
   idxmap.txt            id / stored index / amount for a 267-record save
   jkq_consumables.CT    sample Cheat Engine table (one session's heap addresses)
 legacy/

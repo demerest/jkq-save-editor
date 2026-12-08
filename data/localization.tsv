@@ -1,0 +1,1539 @@
+OPEN_OK pid=32784
+# strhits=14703 objects=14703
+# refs=11520
+item_key_rangerwoods_name	dd1c903a-8801-45ba-bcf9-02556a1950e5
+item_key_sewer_exit_name	6396f663-d017-41e2-be6e-aaa0cb9b9368
+item_key_ho_camp_sewer_name	9d111fd8-dd4f-47d1-8cfe-2fcde7e524fc
+item_key_treehouse_route_name	e7c5372c-2f55-43b4-9247-8cc638121b4c
+item_key_rc_low_cave_name	70fd3983-083e-48e0-beea-231e568920c4
+item_key_rf_prison_entrance_name	4ddecd82-0777-4710-bae0-73b6b5c8f25f
+item_key_lower_rc_sortcut_name	2b6a2d00-2955-434e-8cdb-eb02c544bce4
+item_key_gy_shortcut_name	4c992d3f-7534-45cd-987a-3a4adbccf36e
+item_key_gyard_catacombs_name	0df934d4-f30e-463e-aa6d-9e227fe8ff56
+item_key_gurgle_tower_name	3b296f13-9793-475e-83b9-f78cee14dad0
+item_key_demonbaronkeep_shortcut_name	e288f632-9ec2-46fb-bf11-f8c4f2cf8cda
+item_hero_helmet_description	Fashioned in the traditional style, this sturdy helmet is sure to withstand falls from any height.
+item_hero_legs_name	Hero Boots
+item_hero_legs_description	A practical and steadfast pair of boots is the foundation of any aspiring jumper's ascent.
+item_hero_torso_name	Hero Armour
+item_hero_torso_description	This traditionally crafted cuirass has been fitted with shoulder protection to better fend off blows.
+item_ho_elite_hands_name	High Order Elite Gauntlets
+item_ho_elite_hands_description	To differentiate the masterfully crafted gear of the elite from that of regular Knights of the Law, these gloves are nicknamed "Ratstranglers". Ordained only to the ranks of lieutenant or higher, as well as trusted veteran brothers.    <i>"Twice condemned are those who shun trial."</i>  - Axioms of Arolius
+item_ho_elite_helmet_name	High Order Elite Helmet
+item_ho_elite_helmet_description	The wings of the helmets of the High Order's lieutenants pay homage to the legendary eagles of old. To deserve the helm and the rank it signifies, a Knight of the Law must undergo the IIIrd Trial and receive his "Sentence" from the Judge himself.
+item_ho_elite_legs_name	High Order Elite Boots
+item_ho_elite_legs_description	As commanders of units within the High Order's companies, lieutenants additionally serve as tribunes overseeing the elevation of cadets to knights. The security clamp-down in Redcrown has hampered recruitment, but high command's forecasts estimate its resumption within acceptable parameters.
+item_ho_elite_shield_name	High Order Elite Shield
+item_ho_elite_shield_description	Higher ranks among the High Order prefer this pattern of shield due to its balanced weight and defensive capabilities.    <i>"Judge swiftly, lest ye be judged first."</i>  - Axioms of Arolius
+item_ho_elite_torso_name	High Order Elite Cuirass
+item_ho_elite_torso_description	Lieutenants report to their captain, though the extent of formality, traditions and procedures varies between the companies; on occasion a cause of tension. All the more in recent times, since high command has been forced to re-assign troops across companies due to dire losses in the War on Ratlings.
+item_ho_elitegnoscome_hands_name	Glorious Gauntlets
+item_ho_elitegnoscome_hands_description	Supple dyed leather distinguish these gauntlets from that of the common officer. Whereas Gregg rules with an iron fist, Gnoscome is known for his "titanium pinch".
+item_ho_elitegnoscome_hat_name	Glorious Laurel Wreath
+item_ho_elitegnoscome_hat_description	Gilt laurel wreath emanating the authorative charisma and grace of the Gnoscome lineage. Gnoscome's reassignment to oversee the VIIIth's operation was a strict necessity after the sudden disappearance of Captain Bourdonne.
+item_ho_elitegnoscome_legs_name	Glorious Cuisses
+item_ho_elitegnoscome_legs_description	Though they have been through muck and mud in the name of justice, the golden sheen of Gnoscome's honour remains bright as he bears the duties of the Law.  <i>"My Lord, the Order's Shield are green! Must a captain of the legendary High Five truly stoop to such a mission?"</i>  - High Fortress rememberator's notes
+item_ho_elitegnoscome_torso_name	Glorious Cuirass
+item_ho_elitegnoscome_torso_description	Emblazoned with the mark of the High Order's Vth Company captain. As the leader of one of the "High Five" his pride nearly prevented him from heeding the decree of the Judge. Yet in the end he left his beloved "Condemnation" to oversee the VIIIth, a mere recruit company, on their mission to stem the Redfin tide.
+item_ho_knife_name	High Order Combat Knife
+item_ho_knife_description	In the right hands, a long knife like this can be just as devastating as any sword. All ornamentation has been stripped, and it has been modified with razor teeth on the spine - a typical stratagem of the VIIth company.
+item_ho_knight_hands_name	High Order Gauntlets
+item_ho_knight_hands_description	Taking the Law into one's own hands is an honour awarded only to those unafraid of getting them dirty.
+item_ho_knight_helmet_name	High Order Helmet
+item_ho_knight_helmet_description	Among the various insignia of rank and company that bedeck the High Order's personnel, plume and crest remain some of the most typical and recognisable.
+item_ho_knight_legs_name	High Order Boots
+item_ho_knight_legs_description	Commonly dubbed "Ratstompers", these heavy metal boots can both sustain and administer plenty of punishment.
+item_ho_knight_torso_name	High Order Torso
+item_ho_knight_torso_description	The insignia of the High Order represents the cause: the merciless lightning strike of the Law and rightful conquest of what lies above.
+item_ho_parma_shield_name	High Order Parma Shield
+item_ho_parma_shield_description	A standard issue parma shield used by the rank and file of the High Order. Commissioned by Captain Fortificus III in the early days of the Middle Age, its design soon saw adoption across the order and has largely remained the same ever since.
+item_ho_rambo_hands_name	Johnny Tiger's Gauntlets
+item_ho_rambo_hands_description	Well greased and maintained despite appearances, parts of the plating have been filed down to enhance grip on combat-knives and similar short-hilted weaponry.
+item_ho_rambo_helmet_name	Johnny Tiger's Helmet
+item_ho_rambo_helmet_description	This standard-issue High Order helmet has been customised with a bandana and face paint for jungle missions. Lieutenant Johnny Tiger was hand picked by Gregg, who did not trust the VIIIth company to perform as well in reconnaisance operations.
+item_ho_rambo_legs_name	Johnny Tiger's Boots
+item_ho_rambo_legs_description	The standard-issue High Order boots, modified with a special camouflage pattern and caked in mud. Supremely explosive pouncing attacks and a preference for jungle missions gained Johnny his moniker.
+item_ho_rambo_torso_name	Johnny Tiger's Armour
+item_ho_rambo_torso_description	Camouflaged with dirt, mud and paint specifically for Johnny's mission in the pits, the VIIth Company colours and markings are barely visible.
+item_ho_scutum_name	High Order Scutum
+item_ho_scutum_description	The High Order's strategies utilise attack and defense in perfect parity as needed by the operation at hand, proven by the sturdy design of this immense bulwark.
+item_ho_sword_name	High Order Spatha
+item_ho_sword_description	Long sword of the High Order, a design originating in the days of Arolius. It has stood the test of time due to it's effective slashing capabilities.
+item_ho_warhammer_name	High Order Warhammer
+item_ho_warhammer_description	A highly respected weapon within the High Order, warhammers are known for their effectiveness against armoured foes. Ever since its declaration at the appearance of the Salemonial Constellation, the War on Ratlings has mostly seen the order face off against unarmoured beasts, yet it is still widely used.
+item_ho_zweihander_name	High Order Zweihander
+item_ho_zweihander_description	Two-handed greatsword of the High Order, awarded to company officers upon completion of the Charge "Testimony of Duty to Justice" (ch 28, par 236, line 103, High Rules).
+item_holy_water_name	Holy Water
+item_holy_water_description	Sanctified water from the eternal wellspring of the Lady of The Bog. The dark waters of the bog hide a mysterious duality: the life nourishing power of the Lady and a darker, far more nefarious energy...    Use to sooth terror.
+item_hotdog_name	Eternial Hotdog
+item_hotdog_description	A sacred artefact of unknown origin. Edible. Regrows when combined with Humoural Slop - three gills should be enough for a bite.     Restores health upon use.
+item_humoral_slop_name	Humoral Slop
+item_humoral_slop_description	Scholars have long known that all living beings are sustained, as well as controlled, by their bodily fluids; their balance, pressure and inclination guiding one's demeanour and health.     Regrows the Eternial Hotdog.
+item_jail_guard_shield_name	Gaoler Shield
+item_jail_guard_shield_description	Inspired by his friends from Demonbaron Keep, the Warden used the funds from the Judge to commission this series of viciously spiked shields.
+item_jail_guard_torture_spear_name	Torturer's Spear
+item_jail_guard_torture_spear_description	Vicious barbs and hooks make this <gradient="Gradient_Attribute_Phlegmatic">phlegmatic</gradient> weapon the perfect tool to discourage captured Redfins from daring any attempt at escape from the old prison.
+item_jester_helmet_name	Court Jester Hood
+item_jester_helmet_description	Funny looking hood of a jester of the Steward's court. While jumping and cavorting, the bells jingle hypnotically, enhancing the jest in the eyes and ears of the beholder of the jest.
+item_jester_legs_name	Court Jester Slippers
+item_jester_legs_description	Soft shoes made by the artisans of Uptown. Jesters who have mastered the art of jestful timing can use their toe-bells to add an extra layer of jest when needed.
+item_jester_torso_name	Court Jester Garb
+item_jester_torso_description	Ruff-collared garb of a Steward's jester. Those unversed in the art of jesting haven't a whisper of a chance to unravel even a fraction of the meaning of a true jester's jests.
+item_kassassin_hands_name	Assassin's Bangles
+item_kassassin_hands_description	Krulk's assassins have a reputation for ruthlessness. Deeming glove-wearers wimpy and gutless, the feared "Gast" warband wear only bangles with circlets for attaching the trophies of their hunts.
+item_kassassin_helmet_name	Assassin's Visor
+item_kassassin_helmet_description	The face-mask's hollow gaze is often the last thing the prey of Krulk's infamous envoys glimpse, before their inevitable plummet into the depths.
+item_kassassin_legs_name	Assassin's Hosen
+item_kassassin_legs_description	Leather boots and hosen with circlets for hanging equipment and spoils of the hunt. The black hide was reaped from a beast of the Gored Moor, home turf of Rip Teariboule's shadowy warband.
+item_kassassin_torso_name	Assassin's Guise
+item_kassassin_torso_description	A darkened cloak for blending with shadows, fastened with steel-ringed leather straps. To cower under armour is unthinkable for any mudman sworn to Krulk, exceptions made only for practical reasons and intimidating effect.
+item_kelite_torso_name	Battalion Elite Fur
+item_kelite_torso_description	After slaying their "beast of trial" the warriors of Krulk's elite warbands fashion its pelts into their personal armour and memento of the mudman struggle.    <i>"Respect is awarded only to the broad"</i>  - Saying among Krulk's warriors
+item_key_bog_shallows_pit_shortcut_name	Bog Shallows Shortcut Key
+item_key_bog_shallows_pit_shortcut_description	Key to the Demon Door in Bog Shallows.
+item_key_cocka_name	Cockatrice's Key
+item_key_cocka_description	Key to the Cockatrice's Cave.
+item_key_fatty_keep_kitchen_name	Kitchen Key
+item_key_fatty_keep_kitchen_description	Key to the Feast Halls' Kitchen.
+item_key_fatty_keep_precipice_tower_name	Precipice Tower Key
+item_key_fatty_keep_precipice_tower_description	Key to the precipice guard tower outside Fortress of the Famished, commonly referred to as the "Pre-recipe Tower" by The Famished knights who therein invented "Maw's Spaghette".
+item_key_fly_boss_man_name	Fat Don's Key
+item_key_fly_boss_man_description	Key to Fat Don's Sewer VIP Area.
+item_key_fungal_village_name	Backyard Key
+item_key_fungal_village_description	Fungus is growing all over this key.
+item_key_gurgle_tower_description	Key to the ruins of Gurgling Tower
+item_key_gy_shortcut_description	A quite large key, stained with dirt and scratches, recklessly discarded. The old graveyard is a remnant of the old faith, which revered the most high, that which is above all.    Unlocks the shortcut within Graveyard Basin.
+item_key_ho_camp_sewer_description	Key to the sewer service doors.
+item_key_ho_camp_storage_name	Provisions Storage Key
+item_key_ho_camp_storage_description	Though disgruntlement is prevalent among The Famished for their lost presidency in the League, they are somewhat contented by Gregg's respectful gesture of letting them step in as quartermasters and chefs during certain High Order operations. Unlocks the provision storage tunnel in the High Order Encampment.
+item_key_ho_camp_tower_name	Specula Key
+item_key_ho_camp_tower_description	Key to the guard tower in the High Order Encampment.
+item_key_lower_rc_sortcut_description	A foul stench emanates from the key. Unlocks the door to the Netherwoods Blockade which Oinko's bandits raised.
+item_key_midget_cell_name	Key To Your Cell
+item_key_midget_cell_description	A key to unlock your cell, courtesy of Percy. It is dirty since you failed to catch it.
+item_key_rangerwoods_description	Key to the passage out of Unsùrewoods.
+item_key_rc_low_cave_description	Key to the Redcrown Cavern
+item_key_rc_low_old_ruins_name	Old Ruins Key
+item_key_rc_low_old_ruins_description	Key to the upper part of the Old Ruins.
+item_key_rf_prison_entrance_description	Key to the main entrance of Redfin Prison.
+item_key_rf_prison_guard_name	Prison Moat Key
+item_key_rf_prison_guard_description	The lax attitude of the Redfin Prison gaolers is made viable through their enfeeblement of prisoners via strategic starvation.
+item_key_sewer_exit_description	Key to the upper exit of the sewers.
+item_key_sewer_secret_name	Secret Sewer Key
+item_key_sewer_secret_description	Made from a so-called "coin", an ancient currency of Throne. The edges are flat, since ridges were deemed unethical by the Uptown Consortium and subsequently outlawed by the stewardship.
+item_key_treehouse_boss_name	Black Knight's Treehouse Key
+item_key_treehouse_boss_description	Key to Black Knight's Treehouse.
+item_key_treehouse_route_description	Key to the passage in Treehouse Keep.
+item_kite_shield_name	Kite Shield
+item_kite_shield_description	The red field with a black inverted chevron represents a faction of old sworn to dark lords, mentioned only in passing in the historical records of the High Order's founding years, at the intersection of the Dark and Middle Ages.
+item_knight_shield_name	Knight's Shield
+item_knight_shield_description	Scratched, dented and bereft of paint; this shield has been through a lot. Its design dates back to even before the Middle Age - one can easily imagine the first adepts of Arolius carrying shields like this during the founding of the High Order.
+item_knights_flail_name	Knight's Flail
+item_knights_flail_description	Typically of composed nature, only an unusually ruthless and impulsive knight would be drawn to a ferocious weapon such as this.     <i>"To flail or poorly fence, that is the question..."</i>
+item_lantern_name	Spade and Lantern
+item_lantern_description	A portable lightsource is needed even for bogdwellers in the dark tombs of the Graveyard Basin. The cover around the flame screens unnecessary brightness from the direction of the holder.
+item_large_crystalized_insight_name	Clump of Wisdom
+item_large_crystalized_insight_description	A sizeable hunk of understanding.     Use to gain 900 Insight.
+item_leather_shield_name	Scuffed Leather Shield
+item_leather_shield_description	Treated wood wrapped in hog-skin. Though it is shoddily contructed, it serves its purpose.
+item_lesser_crystalized_insight_name	Fragment of Wisdom
+item_lesser_crystalized_insight_description	A decently sized chunk of know-how.     Use to gain 100 Insight.
+item_marble_pouch_name	Marble Sacc
+item_marble_pouch_description	Contains a pouchful of marbles.     Use to gain 100 Marbles.
+item_marble_pouch_gigantic_name	Gigantic Marble Sacc
+item_marble_pouch_gigantic_description	Contains an unfathomable amount of marbles.     Use to gain 10000 Marbles.
+item_marble_pouch_huge_name	Massive Marble Sacc
+item_marble_pouch_huge_description	Contains a massive amount of marbles.     Use to gain 500 Marbles.
+item_marble_pouch_huger_name	Really Massive Marble Sacc
+item_rf_bandit_legs_description	Patched wool hosen that enhance comfort while lying in ambush. Most Redfins that lack the might and fortitude to break past the blockades either slump into lethargy or pick the path of outlaws.
+item_type_item_name	Item
+item_type_key_item_name	Key Item
+item_type_base_name	Base
+item_type_helmet_name	Helmet
+item_type_torso_name	Torso
+item_type_hands_name	Hands
+item_type_legs_name	Legs
+item_type_weapon_name	Weapon
+item_type_shield_name	Shield
+item_type_hat_name	Hat
+item_type_material_name	Material
+item_type_emote_name	Emote
+item_type_arrow_name	Arrow
+item_type_bolt_name	Bolt
+item_type_slug_name	Slug
+item_sort_mode_name	Name
+item_upgrade_upgrade_description	Select one:
+item_axe_name	Axe
+item_axe_description	An ordinary wood-splitting axe that doubles as a two-handed weapon, befitting <gradient="Gradient_Attribute_Melancholic">crude</gradient> mudmen who have no need for refinement.
+item_axe_elite_name	Elite Axe
+item_axe_elite_description	A battle axe for advanced warriors. The scars of many bouts adorn its surface but the blade is razor sharp.     <i>It is not the outside that counts, but how violently the insides are spilled.</i>
+item_axe_swatter_name	Don's Axe Swatters
+item_axe_swatter_description	Feared by his goons and "clients" alike, Fat Don's swatters were custom made to whack and slice any who neglect their debt.
+item_babe_essence_name	Nascent Doubt
+item_babe_essence_description	You can feel the doubt sinking its roots from within... Is this truly the right path?     Can be offered in ritual to re-mould one's personae.
+item_balding_star_name	Balding Stars
+item_balding_star_description	A weapon for those who seek Djagoz's favour. As the saying goes: "Fortune Favours the Bald"...
+item_bandit_falchion_name	Bandit Falchion
+item_bandit_falchion_description	A relatively sharp single-edged blade of short length, favoured by the Redfin bandits for its ease of concealment.
+item_barbarian_hands_name	Barbarian Bracelets
+item_barbarian_hands_description	These solid bronze bracelets offer stability while wielding powerful weapons, crushing enemies and driving them before you.
+item_barbarian_helmet_name	Barbarian Greathelm
+item_barbarian_helmet_description	A greathelm that calls back to the style of the ancient Jump Kings. The horns are hunting trophies, displayed by the tribes of the Great Frontier as proof of the wearer's skill and status.
+item_barbarian_legs_name	Barbarian Boots
+item_barbarian_legs_description	Exposing more skin to Sogolz shining rays is known by those untainted by civilization's follies to magnify power and strength.
+item_barbarian_torso_name	Barbarian Straps
+item_barbarian_torso_description	Made with materials from the wild, these furs and coarse leather straps enhance the primal vitality of the wearer. The tribes of the Great Frontier wear such garments no matter the weather.
+item_base_barbarian_red_name	Red Underwear
+item_base_barbarian_red_description	Red undergarments from the Thunder Dunes. Seldom worn, since Barbarians prefer to expose their skin. 
+item_base_fur_black_name	Black Fur Underwear
+item_base_fur_black_description	Coarse fur undergarments. Harvested from an unknown beast, the pelt reeks of the wild.
+item_base_hero_yellow_name	Yellow Underwear
+item_base_hero_yellow_description	The traditional yellow under-suit calls back to a legendary Jump King of old. The bright colour fills you with a childlike sense of hope.
+item_base_mummer_name	Black Underwear
+item_base_mummer_description	A rough undergarment made to resist wear and tear. It is stained by tomatoes, with a faint smell of rot.
+item_base_ranger_green_name	Light Green Underwear
+item_base_ranger_green_description	A slick and stretchy undergarment. The light green's purpose was never camouflage, but rather as a signifier of the wearer's adventurous bravado.
+item_base_rogue_beige_name	Beige Underwear
+item_base_rogue_beige_description	Shrewd mudmen of Throne prefer not to stand out too much, opting often for nondescript beiges and browns that blend in with crowds and ancient bricks alike.
+item_bastard_sword_name	Bastard Sword
+item_bastard_sword_description	An effective tool of combat. For those who value victory over valour the choice of blade is often a simple decision.
+item_battle_axe_name	Battle Axe
+item_battle_axe_description	A hefty axe adorned with a spike, ready to chop down any foe. Axes are considered ignoble weapons, but their effectiveness and ease of maintenance are undeniable.
+item_beast_club_name	Cock's Foot
+item_beast_club_description	A peculiar weapon fashioned from a Cockatrice's clawed foot, it works as a kind of mace. Scholars of fauna have observed that such ferocious beasts are becoming more prevalent in The Heights as of late.
+item_bludgeon_name	Gnarly Bludgeon
+item_bludgeon_description	A thick bludgeon shaped from sinewy and dense wood from the depths of Redcrown. No refined man would wield such a weapon, at their own obvious loss.
+item_bogman_depraved_hands_name	Depraved Wrist Strings
+item_bogman_depraved_hands_description	The bogdwellers let their nails grow and fester with the mud of the bog, keeping their wrist bands soaked and mouldy.
+item_bogman_depraved_helmet_name	Depraved Helmet
+item_bogman_depraved_helmet_description	The spikes on top may once have enabled vicious headbutts, ages of use has rendered them dull and bent.
+item_bogman_depraved_legs_name	Depraved Ankle Strings
+item_bogman_depraved_legs_description	To keep in touch with the foul energies of the Bog, the bogdwellers keep their spongy bands wet with its dark waters.
+item_bogman_depraved_torso_name	Depraved Poncho
+item_bogman_depraved_torso_description	Bogdwellers are generally considered depraved creatures, as mudmen that have forsaken their mudmanity. Travelers fear them, others consider them heretics.
+item_bogman_grave_digger_hands_name	Grave Plunderer Hand Wraps
+item_bogman_grave_digger_hands_description	Foul wraps that belonged to a grave-plundering bogdweller, enveloped in a lingering fragrance of avarice.
+item_bogman_grave_digger_helmet_name	Grave Plunderer Hood
+item_bogman_grave_digger_helmet_description	Though Gurglevale is a dark place, bogdwellers nevertheless wear hoods to protect against any sudden source of brightness, be it the light of justice or rays of Sogolz.
+item_bogman_grave_digger_legs_name	Grave Plunderer Shorts
+item_bogman_grave_digger_legs_description	Dirty shorts, reeking of burial soil. The graveyard has been abandoned since the old faith fell out of fashion, instead becoming rife with bogdwellers who seek buried riches.
+item_bogman_grave_digger_torso_name	Grave Plunderer Cloak
+item_bogman_grave_digger_torso_description	The contents of the bogdweller tomb desecrators' humps are best kept secret. The plunderers have evaded the wrath of the Ordo Genitrix, despite doing their dirty deeds near the Boglink Parish.
+item_bogman_hands_name	Bozo Wrist Bands
+item_bogman_hands_description	Wrist bands soaked in bogwater with unkempt claw-like nails. Despite its name the residents of Bogtown are suspicious of greenskins, since they are known to spread misery wherever they roam, as well as steal valuables.
+item_bogman_heavy_hands_name	Bloated Wrist Strings
+item_bogman_heavy_hands_description	Bloated and dripping with bogwater, the arm bands make squelching noises when prodded.     <i>"To try is to fail."</i>  - Common bogdweller saying
+item_bogman_heavy_helmet_name	Bloated Helmet
+item_bogman_heavy_helmet_description	The helmet seems to have expanded in width from the bog-bloated head of its previous owner.    <i>"A lie for a lie and a tit for a tat."</i>  - Common bogdweller saying
+item_bogman_heavy_legs_name	Bloated Shorts
+item_bogman_heavy_legs_description	Torn shorts of a bloated bogdweller. Throughout the long life of a mudman, his size may increase with confidence and power.
+item_bogman_heavy_torso_name	Bloated Poncho
+item_bogman_heavy_torso_description	Withered fabric is far from enough to contain this belly. Among bogdwellers, to be bloated is to be powerful.    <i>"Bloat in body, bloat in mind, the bog's embrace is only kind."</i>  - Common bogdweller saying
+item_bogman_helmet_name	Bozo Helmet
+item_bogman_helmet_description	As decayed and filthy as metal can be, it still provides ample head protection. The bogdwellers are a loosely formed group of scum whose common purpose seemingly amounts to dragging others down to their level.
+item_bogman_legs_name	Bozo Ankle Strings
+item_bogman_legs_description	The cloth stinks of muddy residue. Bogdwellers care only for their own misery, wallowing in wet nightmares of their own making.
+item_bogman_thrower_helmet_name	Bogdweller Pickelhaube
+item_bogman_thrower_helmet_description	The single-spiked helmet of a decrepit bogdweller. Bogdwellers seldom wear much clothes, since the rot quickly takes any fabric. The main signifier of their place within their outlaw-hierarchy is their helmet.
+item_bogman_torso_name	Bozo Torso
+item_bogman_torso_description	The fabric is threadbare and moist. The bogdwelling "greenskins" gain their complexion from staying in the bog longer than any sane mudman would. Their minds are equally tainted with its dark energies.
+item_bogo_club_name	Bogo Club
+item_bogo_club_description	To simply call it a club seems like an understatement for this monstrosity of a bludgeon. Weapons carved from the wood of The Bogo Tree are of unbelievable toughness.
+item_bozo_dagger_name	Bozo Dagger
+item_bozo_dagger_description	A warped dagger used by bogdweller Bozos. Bereft of honour as they are, bogdwellers are known to dip their weapons in foul fluids to infect their opponents with sickness.
+item_buckler_name	Buckler
+item_buckler_description	The rounded protrusion of this practical shield was made for deflecting blows. Fashioned mainly from steel, it is a refinement of the common design once brought to The Heights by the Salt-Lake reavers.
+item_chaos_flail_name	Chaos Flail
+item_chaos_flail_description	This flail sports three spiked balls, as if two were not enough. Its wild swings and spins mirror the unpredictability of chaos - to wield it is to partake in the ritual.
+item_claymore_name	Claymore
+item_claymore_description	The <gradient="Gradient_Attribute_Choleric">choleric</gradient> claymore is the weapon of choice for mudmen of character, with practice its devastating arcs become as extensions of the wielder's arm.
+item_cooked_chicken_name	Chicken Wing
+item_cooked_chicken_description	Deep fried and crispy, seasoned generously according to Gusto's secret recipe.     Recovers a noticeable chunk of health when consumed.
+item_cooked_frog_name	Frog Leg
+item_cooked_frog_description	A frog leg, fried in a modest amount of butter and garlic.     Recovers a slight amount of health when consumed.
+item_copy_of_bond_name	Copy Of Fat Dons Perpetual Obligation Bond
+item_copy_of_bond_description	<i>Hereby I am perpetually obligated to pay back Fat Don's generous loan of many marbles, including interest.</i>
+item_crystalized_insight_name	Gobbet of Wisdom
+item_crystalized_insight_description	A good dollop of discernment.     Use to gain 200 Insight.
+item_dagger_name	Dagger
+item_dagger_description	A small blade that truly shines when stabbing from behind. Favoured by those who like to lurk in shadows.
+item_dagger_rob_name	Robb's Dagger
+item_dagger_rob_description	A sleek blade, well cared for. One would expect Robb's hoard to be immense, yet its whereabouts is a mystery even greater than his original identity.
+item_df_acolyte_hands_name	Dark Faith Acolyte's Gauntlets
+item_df_acolyte_hands_description	Wicked gauntlets of tainted metal. The Dark Faith gather their strength in shadow, professing allegiance to the lord of a forgotten age and his daemonic barons.
+item_df_acolyte_helmet_name	Dark Faith Acolyte's Hood
+item_df_acolyte_helmet_description	An unholy shadow rests within the depths of the hood, seizing any who dare lay their eyes upon it with a sinking feeling of dread. Faint whispers whisk the ears of the wearer: <i>"Reffim... I am the only name you'll know... Reffim... I am the End and the Bog... Reffim..."</i>
+item_df_acolyte_legs_name	Dark Faith Acolyte's Greaves
+item_df_acolyte_legs_description	The followers of the dark lord walk softly in the night, acting out a fated plot unknown to the rest of the world.
+item_df_acolyte_torso_name	Dark Faith Acolyte's Robe
+item_df_acolyte_torso_description	The robes of an Acolyte of the Dark Faith, sworn servant of the once mighty Daemonbarons. The spiked belt carries an inscription:    <i>"Lourd of all depths, we art thyne.   Maester of faite, we awaite.  Our oath stylle bound by the one scoare and nyne."</i>
+item_df_flail_name	Vanquisher's Flails
+item_df_flail_description	As champions of the Dark Faith, those dubbed vanquishers have delved into darkness and anguish unknown. These vicious dual flails instill the wielder with a mind to punish and ruin all in sight.
+item_df_gimp_hands_name	Gimp's Wristbands
+item_df_gimp_hands_description	Leathery straps tightly wound around the wrists to enhance the sensations of pain in the fingers. Only the most devoted delve to the rank of "Gimp" within the Dark Faith.
+item_df_gimp_helmet_name	Gimp's Helmet
+item_df_gimp_helmet_description	Crafted to enhance sensitivity to pain and pleasure, the spikes are mirrored on the outside and inside, fashioned with a daemonic energy that reverberates within the skull of the wearer.
+item_df_gimp_legs_name	Gimp's Bands
+item_df_gimp_legs_description	Leather straps tautly tensed around the legs and ankles, limiting the flow of humours within the body.    <i>"Straine of the self be as salve to thy soule."</i>  - Subverbs XIII 6:4
+item_df_gimp_torso_name	Gimp's Harness
+item_df_gimp_torso_description	Excessive but purposeful bondage for the torso, including a chastity belt. The religious self punishment of the Dark Faith's adherents whittle their minds into the perfect vessels for the forces of the deep, inverting pain and pleasure.
+item_df_heavy_hands_name	Vanquisher's Gauntlets
+item_df_heavy_hands_description	The wicked gauntlets of a champion of the Dark Faith. To become such a champion one must bear unbearable pain, and learn to love the agony.
+item_df_heavy_helmet_name	Vanquisher's Greathelm
+item_df_heavy_helmet_description	A greathelm of ancient make, a relic of the Dark Age. Only the deeper echelons of the barons' servants are initiated into the truth of fate, leading to total submission.
+item_df_heavy_legs_name	Vanquisher's Greaves
+item_df_heavy_legs_description	Black metal greaves of a champion of the Dark Faith. To tread the ways of the Dark Faith is to walk the path of a deep dark fantasy from which there is no return.
+item_df_heavy_torso_name	Vanquisher's Armour
+item_df_heavy_torso_description	The blackened armour of a champion of the Dark Faith. The tabard carries the unholy mark of the daemon lords, to intimidate as well as display the champion's commitment to inflict any commands of his masters.
+item_df_initiate_hands_name	Dark Faith Initiate Hand-Covers
+item_df_initiate_hands_description	The hand protection of an initiate of the Dark Faith.     <i>Self-flagellation is the first step towards dark enlightenment.</i>
+item_df_initiate_helmet_name	Dark Faith Initiate Mask
+item_df_initiate_helmet_description	To hide their visage the initiates of the Dark Faith fashion these strangely vulture-like masks. The face beneath is crushed within its tight grasp, and the shape creates a flow for tears along sharp ridges - channelling their sacred sting across wounds.
+item_df_initiate_legs_name	Dark Faith Initiate Boots
+item_df_initiate_legs_description	The leg and foot armour of an initiate of the Dark Faith.    <i>A veil of false light hides the truth of darkness, only the strings of fate can pull it away.</i>
+item_df_initiate_mace_name	Dark Faith Initiate Mace
+item_df_initiate_mace_description	A battle mace used by followers of the Dark Faith. Its spiky heft is effective both as a tool for <i>repentance</i> and as a weapon of war.
+item_df_initiate_torso_name	Dark Faith Initiate Garb
+item_df_initiate_torso_description	Bound with thorns, the initiates of the Dark Faith leave as much skin exposed as possible, for to shy away from suffering is to deny the tenets of the dark lords.    <i>To live is to suffer, but to live free [of this world's shackles of delusion] we must suffer more.</i>
+item_df_priest_hands_name	Dark Faith Vicar's Gloves
+item_df_priest_hands_description	Stained with dried blood from sacrificial rituals, the priestly gloves of the Dark Faith may only be worn by the initiated.    <i>Pain and fate, all else fades in darkness.</i>
+item_df_priest_helmet_name	Dark Faith Vicar's Helmet
+item_df_priest_helmet_description	A hooded mask with horns for ceremonial sacrifices. Though his remains no longer rest in his ancient grave, the tomb of Hornbore still emanates an unholy aura.
+item_df_priest_legs_name	Dark Faith Vicar's Shoes
+item_df_priest_legs_description	Ceremonial pointy-tipped shoes made of suspicious leather. Preserving relics of their old masters, the Dark Faith has bided their time in the darkness for aeons.
+item_df_priest_torso_name	Dark Faith Vicar's Robes
+item_df_priest_torso_description	The purpure-crimson coloured robes of the Dark Faith priests are woven from an unnaturally fine and sticky thread. The mark of the daemon lords is embroidered in sinew.
+item_elite_dagger_name	Huntsman's Dagger
+item_elite_dagger_description	The razor-like curved edge of this cunning tool is enhanced by <gradient="Gradient_Attribute_Phlegmatic">phlegmatic</gradient> calmness, making its precision and lethality all the more deceptive in the hands of a patient wielder.
+item_fairy_mage_hands_name	Faegickal Mittens
+item_fairy_mage_hands_description	Magickal to the touch, these mittens of a Faegickian novice are typical of that reclusive group.
+item_fairy_mage_helmet_name	Faegickal Bonnet
+item_fairy_mage_helmet_description	This style of headwear is unorthodox among mudmen, but evokes a feeling of pure curiosity. The Faegickians of the Faerie Grove keep to themselves, a chosen guardian protecting the only path to their secluded realm.
+item_fairy_mage_legs_name	Faegickal Moccasins
+item_fairy_mage_legs_description	These moccasins gift a magickal springiness to one's gait.     "<i>The leek shan't leak nor speak of creek, with technique so chic our clique mystique seek eke."
+item_fairy_mage_torso_name	Faegickal Raiment
+item_fairy_mage_torso_description	This raiment is soft and light, offering plenty of ventilation.     <i>"Knock not nor mock in haste - lest taste of laced waist's grace go to waste!"</i>
+item_fat_black_hands_name	Fat Black's Gauntlets
+item_fat_black_hands_description	Robust leather gauntlets reinforced with ventilated plating, optimized for aerodynamic dining and dipping drippings in "keptchup".
+item_fat_black_helmet_name	Fat Black's Greathelm
+item_fat_black_helmet_description	With added ventilation holes to maximize comfort in the warm Throne weather, the rounded design efficiently diverts the energy of incoming blows.
+item_fat_black_legs_name	Fat Black's Greaves
+item_fat_black_legs_description	The striking look of these heavily fortified greaves cost Fat Black a fortune. Inspired by the latest fashion of Uptown, he commissioned Jean-Paul to make this one-of-a-kind trendy yet stout pair.
+item_fat_black_torso_name	Fat Black's Cuirass
+item_fat_black_torso_description	Heavy armour with a rotund, functional design. Lack of maintenance has resulted in a thick layer of grime and mould on the entire surface, partly clogging the ventilation holes.
+item_fatty_cutlery_name	Silverware
+item_fatty_cutlery_description	Luxurious eating equipment used only by refined connoisseurs. Most mudmen never hold a fork in their lifetime.
+item_fatty_spear_name	Famished Knight's Skewer
+item_fatty_spear_description	Smart men poke from a healthy distance. Smarter men prick their thralls through the kitchen window to make them cook faster.
+item_frog_king_hands_name	Frog Gloves
+item_frog_king_hands_description	The large bumps harken back to the so-called Frog King's youth. Cast out from society, he found no peace until he was adopted by the kind frogs of the pits.
+item_frog_king_helmet_name	Frog Helmet
+item_frog_king_helmet_description	Frog King is supposedly a title bestowed upon the one who champions the cause of the frogs. These days most mudmen scoff at such tales, knowing kings of Frogs and Jumps alike are mere fantasy and legend.
+item_frog_king_legs_name	Frog Boots
+item_frog_king_legs_description	Frog-toed greaves with noticeable wear, tinted with a green coating. Gleaming dully, it is not quite the storied "shining bright emerald."
+item_frog_king_torso_name	Frog Torso
+item_frog_king_torso_description	The warty protrusions deflect incoming blows effectively, though the lack of frogging is unexpected for one named "king".
+item_frog_lance_name	Frog Lance
+item_frog_lance_description	Looking to the stars, the foremost fighters among the Redcrown knights aspire to be as the lanciarius constellation - warrior and beast combined in the most devastating instrument of war. In the right hands this <gradient="Gradient_Attribute_Sanguine">sanguine</gradient> lance is a formidable weapon, even while on foot.
+item_gchampion_hands_name	Grudaz Champion Gloves
+item_gchampion_hands_description	Gloves that seem to warp and shift before the eyes. The god of chaos cares not from whomst the laughter escapes, only that it erupts without control.
+item_gchampion_helmet_name	Grudaz Champion Helmet
+item_gchampion_helmet_description	It is said that the cultists of Grudaz become unable to remove their armour when they delve into the void of madness. Indeed, that the flux imbued within the strange alloy spreads to fuse the wearer with their new skin - hardened with contradictions and indeterminism.
+item_gchampion_legs_name	Grudaz Champion Boots
+item_gchampion_legs_description	Fully covering the skin with few apparent sections, it is as if the metal moves and stretches like fleshy tissue.
+item_gchampion_torso_name	Grudaz Champion Armour
+item_gchampion_torso_description	Unlike any conventional design but with the hallmarks of a warrior's armour somewhat present, it appears as if some force has warped it over time. The strange cuirass is cloaked by remains of a tabard scrawled with the vortex of Grudaz.
+item_gcultist_hands_name	Grudaz Cultist Gloves
+item_gcultist_hands_description	The gloves of a Grudaz Cultist. The Fungal Fields is the concoction of proximity to the Moulding Manor and the carelessness of The Famished when it comes to waste disposal. The perfect seedbed for the cult of chaos to grow.
+item_gcultist_helmet_name	Grudaz Cultist Hood
+item_gcultist_helmet_description	The cult of chaos is closer to a primal manifestation than any organized "faith", since any such structure obviously would be anathema to the will of Grudaz.
+item_gcultist_legs_name	Grudaz Cultist Boots
+item_gcultist_legs_description	Nimble shoes with fluttering feathers. Akin to leaves in the wind, Grudaz cultists allow any fancy to sweep them away.
+item_gcultist_torso_name	Grudaz Cultist Torso
+item_gcultist_torso_description	This ragged cloth has seen better days, but for those who follow Grudaz the taint of muck and mould is as nourishment to the soul.
+item_generals_sabre_name	General's Sabre
+item_generals_sabre_description	An elegant and practical blade made for splendid generals. The use of this style of sword saw a renaissance during the late Middle Age, though by then most of the techniques were lost to time.
+item_giant_bone_name	Giant Bone
+item_giant_bone_description	An immense femur, coated with a patina of grime. The Famished delight in importing exotic beasts from lands far away for their famed feasts.
+item_gigantic_crystalized_insight_name	Mass of Wisdom
+item_gigantic_crystalized_insight_description	An immense mass of wisdom.     Use to gain 10000 Insight.
+item_gimp_wheel_name	Gimp Wheel
+item_gimp_wheel_description	A wheel edged with razor sharp spikes, mostly used as a torture implement. The ultimate favour granted to those who delve into the depths of the dark enlightenment is to become a Gimp, renouncing all delusions of control and fully submitting to the power of the dark lord.
+item_gladius_name	Gladius
+item_gladius_description	A short blade made for efficient quick stabbing strikes. Given to High Order recruits and usually kept as a sidearm by their knights, the battle doctrines and schematics for construction were devised by Lord Arolius at the order's founding.
+item_gnoddrick_hands_name	Famished Knight Gloves
+item_gnoddrick_hands_description	The knights of Lord Gnoddrick prefer a mix of comfort and protection, keeping the fingers free to enable adequate nibbling even while armoured.
+item_gnoddrick_helmet_name	Famished Knight Barbute
+item_gnoddrick_helmet_description	The helmets commissioned by Gnoddrick were originally meant to have a plum on top to represent the way of the feast, but the armourers misinterpreted their instructions. The plumes got to stay, since it seemed like too much work to have them all replaced.
+item_gnoddrick_legs_name	Famished Knight Boots
+item_gnoddrick_legs_description	Ample ankle support is required for those who are truly part of The Famished Knights' girthy fold. The order's permanent (broadened) seat at the table of the League of Knightly Orders is proof enough; The Famished are a one of the heaviest players on the battlefield as well as in the corridors of power.
+item_gnoddrick_torso_name	Famished Knight Cuirass
+item_gnoddrick_torso_description	Stipends of the stewardship as well as rewards for bounties are usually paid out in the receiver's weight in marbles, a fortunate custom for The Famished.    <i>"One mustn't delude oneself into believing gut circumference is the only path to enlightenment. No, the truly famished must employ a more holistic approach."</i>  - Musings of Lord Tripe.
+item_gnodrick_ladle_name	Gnoddrick's Ladle
+item_gnodrick_ladle_description	This immense grease-covered club-ladle still bears the residue of stormy desserts. As Lord Gnoddrick's implement of choice it has naturally seen many a dinner and rind-swept lamb.
+item_gnoscome_gilded_scutum_name	Gnoscome's Gilded Scutum
+item_gnoscome_gilded_scutum_description	A great shield, lavishly gilded as befits the captain of the Vth. Though it is frowned upon among the more austere companies, Gnorius Gnoscome is not ashamed to glorify symbols of justice with as much gold as possible.
+item_gnoscome_halberd_name	Gnoscome's Glaive
+item_gnoscome_halberd_description	This glaive has been handed down through generations of mudmen mantling the title of 'Gnoscome'. According to the legend, it was forged of pure, gilded gold.
+item_good_stick_name	Good Stick
+item_good_stick_description	A good stick, this stick has a good shape.
+item_great_mace_name	Greatmace
+item_great_mace_description	The wide swings of this tool raise the <gradient="Gradient_Attribute_Choleric">Choler</gradient> with certainty.    <i>"The greatness of the mace is measured not in how well it is maintained, but in how many enemies it has destroyed."</i>
+item_grudaz_cultist_sword_name	Grudaz Cultist Sword
+item_grudaz_cultist_sword_description	A peculiar blade brandished by the Grudaz fanatics, it seems to want to reach in every direction at once.
+item_grudaz_goon_flail_name	Grudaz Goon Flail
+item_grudaz_goon_flail_description	The protrusions and twists of the metal are akin to organic growths, spinning it around clears the mind of all rational thought. With each day, the cult of Grudaz grows wilder.
+item_hero_hands_name	Hero Gloves
+item_hero_hands_description	The stout leather of these gloves hugs the fist, and calls the wearer to thrust his weapon toward Her aethereal presence above in a courageous leap.
+item_hero_helmet_name	Hero Helmet
+item_marble_pouch_huger_description	Contains a really massive amount of marbles.     Use to gain 1000 Marbles.
+item_marble_pouch_large_name	Bulging Marble Sacc
+item_marble_pouch_large_description	Contains a bountiful amount of marbles.     Use to gain 200 Marbles.
+item_marble_pouch_small_name	Shriveled Marble Sacc
+item_marble_pouch_small_description	A modest pouch containing a fistful of marbles.     Use to gain 50 Marbles.
+item_mario_sword_name	Hero's Sword
+item_mario_sword_description	A once-sharp blade that has seen many battles - it does what it is supposed to, nothing more. Though for some reason a sudden will to adventure grips any who grasp it.
+item_massive_crystalized_insight_name	Bullion of Wisdom
+item_massive_crystalized_insight_description	A legitimately large lump of learning.     Use to gain 2700 Insight.
+item_mc_schicken_shield_name	McSchicken's Shield
+item_mc_schicken_shield_description	This shield has a very cleverly placed slit, allowing for observation of an opponent while staying protected.
+item_mc_schicken_spear_name	McSchicken's Spear
+item_mc_schicken_spear_description	A dignified spear previously owned by Sir McSchicken. Expertise in devising defensive formations and fortifications that require minimal physical activity to man and maintain gained McSchicken the precious honour of having the outer gate of the Fortress of the Famished be named after him.
+item_meat_hammer_name	Meat Hammer
+item_meat_hammer_description	Famished Knights use this to pre-tenderize their meat as they hunt it, removing additional work from the process. Despite this, thralls are still obliged to perform due rites of marination.
+item_micro_crystalized_insight_name	Speck of Wisdom
+item_micro_crystalized_insight_description	A miniscule speckle of intuition.     Use to gain 5 Insight.
+item_monk_hands_name	Monk Gloves
+item_monk_hands_description	Threadbare fingerless gloves, worn by monks at prayer or in study of old manuscripts.
+item_monk_helmet_name	Monk Hood
+item_monk_helmet_description	A roughly knitted hood that wards off distractions on the path to ascension.
+item_monk_legs_name	Monk Sandals
+item_monk_legs_description	All knowledgeable mudmen know that the ability to freely move the toes is a prerequisite to maintain spiritual connectedness with the aether.
+item_monk_stick_name	Wandering Stick
+item_monk_stick_description	The wooden gnarls have been carved in a feather-like shape, a symbol of the old faith.
+item_monk_torso_name	Monk Frock
+item_monk_torso_description	Frayed robes stained from years of ascetic trials. The sleeves are roomy enough to carry any herbs and parchments needed to guide the wearer on the winding path to the heavens.
+item_morningstar_name	Morning Star
+item_morningstar_description	A cruel mace capable of simultaneously bludgeoning and piercing. Spiked maces are popular amongst members of the Ordo Genitrix, who in their service to the Lady spare no mercy for heretics.
+item_mud_oile_name	Mud Oile
+item_mud_oile_description	A flask of oil, dubious origins, unstated ingredients. The label says; <i>"Rub vigorously on affected area to relieve besmirchment!"</i>
+item_mummer_flail_name	Wooden Flail
+item_mummer_flail_description	Lacquered wooded staves linked with a chain that enables unpredictable and lingering swings.    "<i>Step with spring and strike with mirth, the swing sends friend and foe alike to dirt.</i>"  - Fanciful Fumblings, anonymous author
+item_mummer_hands_name	Mummer Gloves
+item_mummer_hands_description	Supple gloves decorated with tassels, waving them around cleverly distracts onlookers with their mesmerizing movement.
+item_mummer_helmet_name	Mummer Capirote
+item_mummer_helmet_description	Unsanctioned Mummers have taken to hiding their faces, for in these troubled times not all jokes are a laughing matter. Though it may come at the expense of personal fame, avoiding prison and living to make another jest remains a desirable prospect...
+item_mummer_legs_name	Mummer Poulaines
+item_mummer_legs_description	Limber boots made for dancing and gallivanting about, the upturned toes are highly fashionable among those in the know.
+item_mummer_torso_name	Mummer Motley
+item_mummer_torso_description	A jerkin with additional light armour affixed to the shoulders, should withstand most items commonly thrown at stages and scenes. The stains bear witness to the hitherto exciting career(s) of its owner(s).
+item_nazgul_sword_name	Ritual Sword
+item_nazgul_sword_description	Unholy whispers linger in the air where the Dark Faith dwell, reciting an unholy name without cease. In the gloom, acolytes of the dark lord of lords await his return.
+item_note_bogged_doubt_bog_shallows_name	Bogged Note
+item_note_bogged_doubt_bog_shallows_description	<i>Here I leave my doubt behind. My failure is certain.</i>
+item_note_doubt_gy_crypt_name	Forgotten Scrawls
+item_note_doubt_gy_crypt_description	<i>To you, the reader of my final scribble. Take my doubts and bear them with you, it may be the only part of me that shall ever leave this place. Then again, I had no hope to begin with...</i>
+item_note_doubt_gy_lux_name	Last Will
+item_note_doubt_gy_lux_description	<i>I have found a fair place to lie down. Mine doubts I leave, as I lay to rest. Do with my bones as you will, for I shan't need them any longer. Just let me rest...</i>
+item_note_frog_king_leaving_mgrove_name	Dampened Letter
+item_note_frog_king_leaving_mgrove_description	<i>Beloved brethren,   With a torn heart I leave you. Yet leave I must, for the quest calls me forth! The fate of our people hangs in the balance, and I must go to fetch a boon of great power. So take heart! Upon my return, we shall rise as one! We will end this tyranny once and for all! Forever your brother, ~Frog King~</i>
+item_note_ho_mangrove_name	Mission Report: Panthera v Salmo
+item_note_onion_name	Torn Note
+item_note_to_clandestine_name	Sonnycrates's Report
+item_odachi_name	Odachi
+item_odachi_description	This long weapon is only allowed to be wielded by the highest in the strict Kushido hierarchy, and it is quite long indeed, and its true name... Is quite a mouthful... Composed power emanates from its thousand-folded alloy.
+item_oinko_curved_sword_name	Oinko's Curved Sword
+item_oinko_curved_sword_description	Oinko's avant-garde fighting style separates him from his brother and earns him scoffs from the uninitiated, yet both brothers' reputations are high with "Big K".
+item_oinko_hands_name	Oinko's Gauntlets
+item_oinko_hands_description	Mittens that Oinko reinforced with metal-plating to defend against those who would pilfer his grub.
+item_oinko_helmet_name	Oinko's Boar Head
+item_oinko_helmet_description	In mourning, Oinko fashioned the head of his best friend into a greathelm, honoring his memory and forever carrying him into battle.
+item_oinko_legs_name	Oinko's Breeches
+item_oinko_legs_description	Boar-fur breeches muddied and well used, Oinko keeps his feet bare on account of the gout.
+item_oinko_torso_name	Oinko's Cape
+item_oinko_torso_description	Stitched from the skins of many piglets, but with ample ventilation for the gut. Suitable for the warm and moist Redcrown climes.
+item_onion_fat_hands_name	Sir Onion's Flowery Bangles
+item_onion_fat_hands_description	Sir Onion's gauntlets gripped his fabled shillelagh in fierce battle against the foes threatening the faegickians, his bold refinement and unquenched valour a blazing beacon in their darkest hour.
+item_onion_fat_helmet_name	Sir Onion's Spiring Greathelm
+item_onion_fat_helmet_description	The refined sprouts bear witness to Sir Onion's dedication. As chosen protector of the Faerie Grove, he bore his mantle of responsibility with unwavering honour.
+item_onion_fat_legs_name	Sir Onion's Sprouting Boots
+item_onion_fat_legs_description	Forged in fearless fortitude, Sir Onion scorns retreat, his getaway was no surrender, but a masterstroke of cunning... Sir Onion shall return!
+item_onion_fat_torso_name	Sir Onion's Flourishing Cuirass
+item_onion_fat_torso_description	A caramellized faegickal seal-encrusted onion, entrusted only to the protector of the Faegickal groves. Its myriad layers render only the chosen hero untouchable.
+item_pjail_guard_hands_name	Gaoler's Gauntlets
+item_pjail_guard_hands_description	With barbed knuckles for punching those who are weaker, the Gaolers of Redfin Prison carry out their duties with glee.
+item_pjail_guard_helmet_name	Gaoler's Hood
+item_pjail_guard_helmet_description	When dark duties are at hand it is important that one's true face remains unseen, lest personal cravings for glory saboutage the team spirit.
+item_pjail_guard_legs_name	Gaoler's Hosen
+item_pjail_guard_legs_description	The ankles are adorned with spikes, allowing for effective disciplinary bootings when so required.
+item_pjail_guard_torso_name	Gaoler's Apron
+item_pjail_guard_torso_description	Though funded via generous payments from the High Order, the Gaolers allegedly take little joy in such dirty work. A man worth his marbles will at least keep the filth away with a practical apron.
+item_pjail_warden_hands_name	Warden's Keyrings
+item_pjail_warden_hands_description	The Warden was hand-picked by Captain Gnoscome to keep the keys of the Redfin Prison, but installation of new locks has taken longer than estimated.
+item_pjail_warden_helmet_name	Warden's Hood
+item_pjail_warden_helmet_description	The length and pointiness of the hood signifies the Warden's superior rank to the other Gaolers.
+item_pjail_warden_legs_name	Warden's Loincloth and Stompers
+item_pjail_warden_legs_description	A foul odour is emanating from the well-worn garb, accompanied by sturdy leather boots custom made for serving the Judge's decree.
+item_pjail_warden_torso_name	Warden's Padded Collar
+item_pjail_warden_torso_description	There is strong evidence to suggest what little the Redfin prisoners are fed can't be much worse than what the Gaolers themselves ingest.
+item_plank_shield_name	Plank Shield
+item_plank_shield_description	A broad and bent board, nailed with a crude handle. Though it looks frail it serves for better protection than none.
+item_pot_lid_shield_name	Pot Lid Shield
+item_pot_lid_shield_description	With a concave face towards the opponent, the design of this shield veers from common practice - but it can protect you in a pinch.
+item_ranger_elite_hands_name	Huntsman's Bracers
+item_ranger_elite_hands_description	The handwear of a professional, with wrist-guards made for bow-wielding. Aligned in purpose and attitude, but separated by aptitude and skill, the rivalry between Robb's rangers and the rest of the Redfin bandits is brotherly rather than murderous.
+item_ranger_elite_helmet_name	Huntsman's Hood
+item_ranger_elite_helmet_description	A hood is more practical than a hat, since it can't fall off. The more subtle and adept Redfins with criminal inclinations seek to join Robb's hunter gang, choosing the green over the red.
+item_ranger_elite_legs_name	Huntsman's Boots
+item_ranger_elite_legs_description	Well greased leather boots. Most of the wildlife of Redcrown Woods has withdrawn to the deeper parts of the forest ever since the erection of the encampment, and the accompanying noisy activity.
+item_ranger_elite_torso_name	Huntsman's Tunic
+item_ranger_elite_torso_description	A tunic that blends well with the evergreen woods of Redcrown, including practical pouches for trinkets and accessories. Equilibrium sees time function strangely throughout The Heights, the last time of change being long enough ago that the phenomenon is now forgotten by most of its denizens.
+item_ranger_hands_name	Ranger Gloves
+item_ranger_hands_description	Tough leather gloves for everyday wear and ambushing unwary travelers.
+item_ranger_hat_name	Ranger Hat
+item_ranger_hat_description	The Ranger's best friend, shields the eyes from any glaring rays of light while lining up the perfect shot.
+item_ranger_helmet_name	Ranger Helmet
+item_ranger_helmet_description	A small unimpressive helmet forged in the traditional style, sized to neatly fit a hat on top.
+item_ranger_legs_name	Ranger Boots
+item_ranger_legs_description	The staple tights and boots of the Redcrown rangers are made from molepig hide and hemp fabric.
+item_ranger_torso_name	Ranger Torso
+item_ranger_torso_description	A green tunic, simple but effective camoflague that allows for breaks in the shadowy canopies, between sessions of waylaying unsuspecting travelers.
+item_rapier_name	Rapier
+item_rapier_description	A light blade with a modern design, typical for duelists and light-footed rogues. Its balance-point close to the hilt makes deft stabs and feints a breeze.
+item_rat_club_name	Ratling Crafted Club
+item_rat_club_description	The Ratlings crudely craft their weaponry from any materials they lay their rat-hands on, and quickly patch together a new abomination when their old one is inevitably worn out.
+item_rat_pipe_name	Ratling Pipe Club
+item_rat_pipe_description	The Ratlings are resourceful, never hesitating to pick up whatever is close at hand to wield as a weapon.
+item_raw_chicken_name	Raw Chicken Wing
+item_raw_chicken_description	An undamaged wing of poultry. Can be used in cooking.
+item_raw_frog_name	Raw Frog Leg
+item_raw_frog_description	The undamaged leg of a frog. Can be used in cooking.
+item_rc_knight_black_hands_name	Black Knight's Gauntlets
+item_rc_knight_black_hands_description	Black Knight's iron-grip Dragonslashes are surpassed only by Zanzibart's Nosegrind techniques, but he would never admit it willingly.
+item_rc_knight_black_helmet_name	Black Knight's Greathelm
+item_rc_knight_black_helmet_description	It is said among the treehouse knights that no friendship throughout the forest rivalled that between Zanzibart and Black Knight.
+item_rc_knight_black_legs_name	Black Knight's Leggings
+item_rc_knight_black_legs_description	Black Knight stands proud as "number two" under Gnoscome, after Zanzibart was relegated to guard-duty by the High Order captain.
+item_rc_knight_black_torso_name	Black Knight's Tabard
+item_rc_knight_black_torso_description	Black Knight and Zanzibart learned the ways of knighthood under the tuition of the Master, whose sudden departure set the stage for their dispute.
+item_rc_knight_hands_name	Redcrown Gauntlets
+item_rc_knight_hands_description	The gloves of the Redcrown Knights imbue the wearer with a will to grip a sword, gaze toward the sky and do what is right. Their swagger became noticeably more proud at their recent induction into the League of Knightly Orders, seemingly unbothered by their seat being at the small table, separated from the rest.
+item_rc_knight_helmet_name	Redcrown Helmet
+item_rc_knight_helmet_description	The green leaf on top is a signifier of low rank among the knights of Treehouse Keep. The oathsworn protectors of the Kingswood are often referred to simply as "the Redcrown Knights".
+item_rc_knight_legs_name	Redcrown Leggings
+item_rc_knight_legs_description	The leggings of the Redcrown Knights are surprisingly cool, but offer only slight protection. As auxilliaries to the High Order VIIIth, the Redcrown Knights enjoy playing their part as law enforcement.
+item_rc_knight_torso_name	Redcrown Gambeson
+item_rc_knight_torso_description	The signature red gambeson of the treehouse knights is usually comfortably padded with bark and thick leaves native to Redcrown Woods. For the knights of the treehouse, being selected for their duty as auxillaries to the respected High Order was a moment of great pride.
+item_rcrown_shield_name	Redcrown Shield
+item_rcrown_shield_description	Most Redcrown Knights consider "dual-wielding" to be too complex a fighting technique. But enough practice and seniority allows them to breach this mental threshold, finally letting them combine simultaneous spear-stabs and blocking.
+item_rcrown_spear_name	Redcrown Spear
+item_rcrown_spear_description	A spear used only by the toughest and bravest of the Redcrown Knights.     <i>"The spear is mightier than the sword."</i>  - Quiteur Cravén
+item_rcrown_sword_name	Redcrown Sword
+item_rcrown_sword_description	This <gradient="Gradient_Attribute_Choleric">choleric</gradient> weapon is inscribed with the heartening words of an ancient, legendary poet: "My heart resting sure that the Babe remains Hot".
+item_rcrown_sword_black_name	Black Knight's Sword
+item_rcrown_sword_black_description	The sword of Black Knight is surprisingly light-weight, allowing for advanced rolling manoeuvres with enough practice.
+item_reinforced_thread_1_name	Reinforced Filament +1
+item_reinforced_thread_1_description	A strong fiber that can be used to bolster armours and shields to level 2.
+item_reinforced_thread_2_name	Reinforced Filament +2
+item_reinforced_thread_2_description	A strong fiber that can be used to bolster armours and shields to level 3.
+item_reinforced_thread_3_name	Reinforced Filament +3
+item_reinforced_thread_3_description	A strong fiber that can be used to bolster armours and shields to level 4.
+item_reinforced_thread_4_name	Reinforced Filament +4
+item_reinforced_thread_4_description	A strong fiber that can be used to bolster armours and shields to level 5.
+item_reinforced_thread_5_name	Reinforced Filament +5
+item_reinforced_thread_5_description	A strong fiber that can be used to bolster armours and shields to level 6
+item_reinforced_thread_6_name	Reinforced Filament +6
+item_reinforced_thread_6_description	A strong fiber that can be used to bolster armours and shields to level 7.
+item_respawn_trigger_name	Hog Caller
+item_respawn_trigger_description	A so-called "hog-party-flute" that plays an alluring tune which is sure to liven up hog-parties.    Use to make enemies and world-bosses return. Does not apply to regular Bosses. Can only be used by the Host or members of their Party.
+item_rf_bandit_double_axe_name	Kloinko's Battle Axe
+item_rf_bandit_double_axe_description	A sturdy axe for strong mudmen, made to instill fear in the weak. It is engraved with the mark of Krulk.
+item_rf_bandit_hands_name	Redfin Bandit Gloves
+item_rf_bandit_hands_description	Woolen mits that leave no fingerprints while pilfering marbles. Slightly too warm for the temperate clime of Redcrown Woods.
+item_rf_bandit_helmet_name	Redfin Bandit Hood
+item_rf_bandit_helmet_description	The signature light red hue was chosen by the Redfin bandit leader for its connection to the Salemonial Constellation.
+item_rf_bandit_legs_name	Redfin Bandit Hosen
+item_rf_bandit_torso_name	Redfin Bandit Cape
+item_rf_bandit_torso_description	Wearing the light red of the Salemonial Stars, the outcasts of the lost Redfin generation are shunned and hunted by the powers that be.
+item_robb_hands_name	Robb's Shooting Gloves
+item_robb_hands_description	Robb takes pride in his skill of aquiring anyone's marbles with stealth and style. Nicknamed "Everyman", he never discriminates when picking the next target.
+item_robb_helmet_name	Robb's Hood
+item_robb_helmet_description	Robb's eyes often wander towards the twinkling stars, dreaming that he would be the chosen radiant Redfin; sparkling majestically at the center of the constellation.
+item_robb_legs_name	Robb's Sneaky Hosen
+item_robb_legs_description	With time, Robb's proficiency at obtaining marbles made his sack stretch to his knees, but in the process he made an incredible discovery... A low-hanging sack is the more stealthy option, for it swings more gently when sneaking through the woods.
+item_robb_torso_name	Robb's Camouflaged Cape
+item_robb_torso_description	A highly personalised tunic with a facsimile leaf-patterned cape. Thanks to its design, Robb has effortlessly ambushed and eluded the law-upholding High Order Knights ever since the start of their operations in Redcrown.
+item_rogue_hands_name	Shrewd Gloves
+item_rogue_hands_description	The smooth leather of this fine pair of gloves makes nearly no audible noise, an excellent choice for nightly "activities".
+item_rogue_helmet_name	Shrewd Cowl
+item_rogue_helmet_description	The hood prevents reflected light revealing the wearers whereabouts while skulking among the shadows.
+item_rogue_legs_name	Shrewd Boots
+item_rogue_legs_description	Tight breeches and soft leather boots are a necessity when nimbleness and finesse is the goal. "Made in Throne" is written on the inside of the waistband.
+item_rogue_torso_name	Shrewd Cloak
+item_rogue_torso_description	The padded plaid jerkin offers modest protection but high mobility, while the cloak lets the wearer blend in among the shadows of the night. Typical of the miscreants of Throne.
+item_round_shield_name	Round Shield
+item_round_shield_description	The Round Shields first came with the Salt-Lake reavers across the Boggen Sea. The raiders having settled long ago; these days this type of shield is more commonly used by the Thunder Dune Barbarians.
+item_rusty_key_name	Rusty Key
+item_rusty_key_description	Opens the associated Unique Lock.
+item_scimitar_name	Scimitar
+item_scimitar_description	Popular among the Stroot-riding vagabonds and vendors of the Great Frontier dust-wastes, whose fighting style makes sly use of daring twists and flourishes to quickly inflict repeated lacerations.
+item_scythe_name	Scythe
+item_scythe_description	A tool made to shear wheat which has been appropriated for cutting flesh.
+item_seed_questhelmet_name	Discarded Hairy Nut
+item_seed_questhelmet_description	A nut, cruelly discarded but unbroken and steadfast. It's bristling with life!
+item_seed_questlegs_name	Large Hairy Nut
+item_seed_questlegs_description	You had to unturn a stone to find this nut, luckily it wasn't crushed. It's bristling with life!
+item_seed_questtorso_name	Pet Hairy Nut
+item_seed_questtorso_description	This nut was saved by the frogs, and raised as one of their own. It's bristling with life!
+item_ser_gnoddrick_hands_name	Lord Gnoddrick's Sumptuous Gauntlets
+item_ser_gnoddrick_hands_description	The Visgravy's gauntlets don't feature separated fingers, for His Grease's sausageous fingers would not find room in such a design. Though Gnoddrick complies with the decisions of the League, the High Order's stiff arbitrations irk his free-minded spirit. Luckily they do not interfere much within his jurisdiction, trusting the girthy volume of his force to perform their task.
+item_ser_gnoddrick_helmet_name	Lord Gnoddrick's Exuberant Chalice
+item_ser_gnoddrick_helmet_description	Greasefully wrought, the chalice-shaped helmet gleams with the drippings of many feasts. Gnoddrick still reminisces of the time before the new Leader of the League was elected, when his privileges let him requisition any delicacy at will. Indeed, Gregg's austerity ill befits a civilized order.
+item_ser_gnoddrick_legs_name	Lord Gnoddrick's Corpulent Jambieres
+item_ser_gnoddrick_legs_description	The comfortable boots of His Lardship were made for sitting, not standing. Within the League of Knightly Orders, The Famished are simultaneously venerated and scoffed at, but Gnoddrick's weigh-ins at council are hard to ignore.
+item_ser_gnoddrick_torso_name	Lord Gnoddrick's Insatiable Cuirass
+item_ser_gnoddrick_torso_description	A fine display of indulgence. His Fatness's custom tailored regal bib is the only worthy way of wiping his face after a hearty meal. As lord of Gurglevale, Gnoddrick's keep is Throne's insurance and bulwark to keep any low-born scum from entering its splendorous breadth.
+item_side_sword_name	Sidesword
+item_side_sword_description	A weapon that requires finesse and deft timing to master, suited to those of <gradient="Gradient_Attribute_Sanguine">sanguine</gradient> inclinations.
+item_slave_sword_name	Servant Sword
+item_slave_sword_description	A serrated blade brandished by the servants of Fortress of the Famished. The loaves of The Famished are great in number and scale, making tools like this a strict necessity.
+item_small_crystalized_insight_name	Nugget of Wisdom
+item_small_crystalized_insight_description	A moderately small mass of knowledge.     Use to gain 50 Insight.
+item_spade_name	Spade
+item_spade_description	A pointy spade perfect for digging holes.
+item_stone_cold_t1_name	Cold Whetstone +1
+item_stone_cold_t1_description	A stone cool with finesse, used to upgrade <gradient="Gradient_Attribute_Phlegmatic">phlegmatic</gradient> and <gradient="Gradient_Attribute_Melancholic">melancholic</gradient> weapons up to level 4.
+item_stone_cold_t2_name	Cold Whetstone +2
+item_stone_cold_t2_description	A stone frosted with subtle strategy, used to upgrade <gradient="Gradient_Attribute_Phlegmatic">phlegmatic</gradient> and <gradient="Gradient_Attribute_Melancholic">melancholic</gradient> weapons up to level 7.
+item_stone_cold_t3_name	Cold Whetstone +3
+item_stone_cold_t3_description	A stone pierced with icy sharpness, used to upgrade <gradient="Gradient_Attribute_Phlegmatic">phlegmatic</gradient> and <gradient="Gradient_Attribute_Melancholic">melancholic</gradient> weapons up to level 10.
+item_stone_cold_t4_name	Cold Whetstone +4
+item_stone_cold_t4_description	A stone bitingly shrewd, used to upgrade <gradient="Gradient_Attribute_Phlegmatic">phlegmatic</gradient> and <gradient="Gradient_Attribute_Melancholic">melancholic</gradient> weapons up to level 13.
+item_stone_cold_t5_name	Cold Whetstone +5
+item_stone_cold_t5_description	A stone shivering in brilliance, used to upgrade <gradient="Gradient_Attribute_Phlegmatic">phlegmatic</gradient> and <gradient="Gradient_Attribute_Melancholic">melancholic</gradient> weapons up to level 16.
+item_stone_cold_t6_name	Cold Whetstone +6
+item_stone_cold_t6_description	A stone flawlessly frozen, used to upgrade <gradient="Gradient_Attribute_Phlegmatic">phlegmatic</gradient> and <gradient="Gradient_Attribute_Melancholic">melancholic</gradient> weapons up to level 19.
+item_stone_dry_t1_name	Dry Whetstone +1
+item_stone_dry_t1_description	A stone arid with subtle focus, used to upgrade <gradient="Gradient_Attribute_Choleric">choleric</gradient> and <gradient="Gradient_Attribute_Melancholic">melancholic</gradient> weapons up to level 4.
+item_stone_dry_t2_name	Dry Whetstone +2
+item_stone_dry_t2_description	A stone cracked with latent clarity, used to upgrade <gradient="Gradient_Attribute_Choleric">choleric</gradient> and <gradient="Gradient_Attribute_Melancholic">melancholic</gradient> weapons up to level 7.
+item_stone_dry_t3_name	Dry Whetstone +3
+item_stone_dry_t3_description	A stone roughened with unyielding energy, used to upgrade <gradient="Gradient_Attribute_Choleric">choleric</gradient> and <gradient="Gradient_Attribute_Melancholic">melancholic</gradient> weapons up to level 10.
+item_stone_dry_t4_name	Dry Whetstone +4
+item_stone_dry_t4_description	A stone desiccated with sharp intent, used to upgrade <gradient="Gradient_Attribute_Choleric">choleric</gradient> and <gradient="Gradient_Attribute_Melancholic">melancholic</gradient> weapons up to level 13.
+item_stone_dry_t5_name	Dry Whetstone +5
+item_stone_dry_t5_description	A stone brittle with concentrated force, used to upgrade <gradient="Gradient_Attribute_Choleric">choleric</gradient> and <gradient="Gradient_Attribute_Melancholic">melancholic</gradient> weapons up to level 16.
+item_stone_dry_t6_name	Dry Whetstone +6
+item_stone_dry_t6_description	A stone desiccated with transcendent purpose, used to upgrade <gradient="Gradient_Attribute_Choleric">choleric</gradient> and <gradient="Gradient_Attribute_Melancholic">melancholic</gradient> weapons up to level 19.
+item_stone_hot_t1_name	Hot Whetstone +1
+item_stone_hot_t1_description	A stone warm with power, used to upgrade <gradient="Gradient_Attribute_Sanguine">sanguine</gradient> and <gradient="Gradient_Attribute_Choleric">choleric</gradient> weapons weapons up to level 4.
+item_stone_hot_t2_name	Hot Whetstone +2
+item_stone_hot_t2_description	A stone sizzling with power, used to upgrade <gradient="Gradient_Attribute_Sanguine">sanguine</gradient> and <gradient="Gradient_Attribute_Choleric">choleric</gradient> weapons weapons up to level 7.
+item_stone_hot_t3_name	Hot Whetstone +3
+item_stone_hot_t3_description	A stone hot with power, used to upgrade <gradient="Gradient_Attribute_Sanguine">sanguine</gradient> and <gradient="Gradient_Attribute_Choleric">choleric</gradient> weapons weapons up to level 10.
+item_stone_hot_t4_name	Hot Whetstone +4
+item_stone_hot_t4_description	A stone igneous with power, used to upgrade <gradient="Gradient_Attribute_Sanguine">sanguine</gradient> and <gradient="Gradient_Attribute_Choleric">choleric</gradient> weapons weapons up to level 13.
+item_stone_hot_t5_name	Hot Whetstone +5
+item_stone_hot_t5_description	A stone blazing with power, used to upgrade <gradient="Gradient_Attribute_Sanguine">sanguine</gradient> and <gradient="Gradient_Attribute_Choleric">choleric</gradient> weapons weapons up to level 16.
+item_stone_hot_t6_name	Hot Whetstone +6
+item_stone_hot_t6_description	A stone scorching with power, used to upgrade <gradient="Gradient_Attribute_Sanguine">sanguine</gradient> and <gradient="Gradient_Attribute_Choleric">choleric</gradient> weapons weapons up to level 19.
+item_stone_wet_t1_name	Wet Whetstone +1
+item_stone_wet_t1_description	A stone damp with potential, used to upgrade <gradient="Gradient_Attribute_Phlegmatic">phlegmatic</gradient> and <gradient="Gradient_Attribute_Sanguine">sanguine</gradient> weapons up to level 4.
+item_stone_wet_t2_name	Wet Whetstone +2
+item_stone_wet_t2_description	A stone drizzling with potential, used to upgrade <gradient="Gradient_Attribute_Phlegmatic">phlegmatic</gradient> and <gradient="Gradient_Attribute_Sanguine">sanguine</gradient> weapons up to level 7.
+item_stone_wet_t3_name	Wet Whetstone +3
+item_stone_wet_t3_description	A stone dripping with potential, used to upgrade <gradient="Gradient_Attribute_Phlegmatic">phlegmatic</gradient> and <gradient="Gradient_Attribute_Sanguine">sanguine</gradient> weapons up to level 10.
+item_stone_wet_t4_name	Wet Whetstone +4
+item_stone_wet_t4_description	A stone pouring with potential, used to upgrade <gradient="Gradient_Attribute_Phlegmatic">phlegmatic</gradient> and <gradient="Gradient_Attribute_Sanguine">sanguine</gradient> weapons up to level 13.
+item_stone_wet_t5_name	Wet Whetstone +5
+item_stone_wet_t5_description	A stone soaked with potential, used to upgrade <gradient="Gradient_Attribute_Phlegmatic">phlegmatic</gradient> and <gradient="Gradient_Attribute_Sanguine">sanguine</gradient> weapons up to level 16.
+item_stone_wet_t6_name	Wet Whetstone +6
+item_stone_wet_t6_description	A stone drenched with potential, used to upgrade <gradient="Gradient_Attribute_Phlegmatic">phlegmatic</gradient> and <gradient="Gradient_Attribute_Sanguine">sanguine</gradient> weapons up to level 19.
+item_tiny_crystalized_insight_name	Grain of Wisdom
+item_tiny_crystalized_insight_description	A tiny clump, containing a small amount of reflection.     Use to gain 20 Insight.
+item_tourney_shield_name	Tourney Shield
+item_tourney_shield_description	The practice of frog jousting has a long tradition in Redcrown Woods. With the appearance of the Redfin Constellation the High Order introduced restrictions and license requirements, the main concern being that The Chosen One would become unstoppable were he a mounted knight.
+item_trolls_iron_sword_name	Troll's Iron Sword
+item_trolls_iron_sword_description	As a gesture of good-will, a master craftsman of old from Odorum offered this once fine blade to the lord of trolls. Improper use and lack of care resulted in this blunt slab of iron, souring relations that could have prevented the tragedy to come...
+item_udisciple_helmet_name	Disciple of Uden Hood
+item_udisciple_helmet_description	An old tale speaks of a bird whose eyes Uden could peer through as if they were his own.
+item_udisciple_legs_name	Disciple of Uden Pants
+item_udisciple_legs_description	Wisdom is bestowed upon those with child-like curiosity and a good sense of humour.
+item_udisciple_torso_name	Disciple of Uden Robe
+item_udisciple_torso_description	A popular legend amongst the Forest Scholars is that Uden was once a member of their enclave.
+item_ultra_gsword_name	Ultra Great Sword
+item_ultra_gsword_description	Some would hesitate to call this mass of dark metal a sword... Embellished with the winged skull of the old daemonhunters, this thick slab of a blade requires a truly mettlesome wielder.
+item_unique_key_name	Damp Rusting Key
+item_unique_key_description	Key to the bogdweller hideout exit. It might be best to hurry and unlock the door, before it rusts away completely.
+item_uruk_cutta_name	Uruk Cutta
+item_uruk_cutta_description	All unnecessary elements have been stripped from this blade, resulting in a ruthless and efficient weapon. The notorious Uruk of Gahlzong brought this sword to The Heights.
+item_warden_whip_name	Warden's Whip
+item_warden_whip_description	This long leather whip was commissioned by the Warden using funding granted by the High Order, an instrument optimized for keeping Redfin rascals in check.
+item_warhammer_name	Warhammer
+item_warhammer_description	A hammer made to dent armour and crush skulls. Effective against armoured opponents, it is a weapon for mettlesome warriors who like to get close and personal.
+item_wdagger_name	Krulk Killer Kukri
+item_wdagger_description	A bent dagger used by Krulk's most merciless assassins. The motto <i>"Her light shines on our blades"</i>, is thoroughly disregarded by the Gast gang - who employ a much shadier style than the other warbands.
+item_wpn_rcrown_halberd_name	Redcrown Halberd
+item_wpn_rcrown_halberd_description	This practical polearm speaks to <gradient="Gradient_Attribute_Phlegmatic">phlegmatic</gradient> inclinations, with its dual capabilities of thrusts and swings.
+item_zanzibart_hands_name	Zanzibart's Gauntlets
+item_zanzibart_hands_description	Zanzibart's refuge was always the calm of the Kingswood, under the roots of which the Jump Kings of old are fabled to be buried.
+item_zanzibart_helmet_name	Zanzibart's Armet
+item_zanzibart_helmet_description	The old faith in the Smoking Hot Babe is ridiculed as nonsense in the time of Armaboggin. Zanzibart, however, did not let this discourage his heart; indeed, his faith burned brighter still even as he was mocked.
+item_zanzibart_legs_name	Zanzibart's Cuisses
+item_zanzibart_legs_description	One of the Redcrown Knights' finest heirlooms, Zanzibart was given his armour when the Master bestowed upon him the duty of overseeing the keep. This came to pass after Judge Gregg's edict to protect The Heights from the dangerous Redfins.
+item_zanzibart_sword_name	Zanzibart's Greatsword
+item_zanzibart_sword_description	The blade is adorned with filigree hearts and the Kingswood's leaves. Though Zanzibart was never deterred from his faith in The Smoking Hot Babe, the lies of Black Knight caused great resentment between the brothers in arms.
+item_zanzibart_torso_name	Zanzibart's Cuirass
+item_zanzibart_torso_description	Though they had been brothers in arms and peers since they crawled out of the mud, a rift was torn between Zanzibart and Black Knight when Zanzibart was favoured by the Master.
+item_jail_metal_pipe_name	Metal Pipe
+item_jail_metal_pipe_description	Found in Percy's cell. A crude weapon, but you never know when you need a decent metal pipe.
+item_og_king_hands_name	Jumper's Gloves
+item_og_king_hands_description	Timeless leather gloves, fit for both squire and king. A faint smell of sunsets and roses emanate from the surface.
+item_og_king_helmet_name	Jumper's Helmet
+item_og_king_helmet_description	The epitome of the classic helmet style, the blue lacquer is worn thin yet still shines like the clear sky. Though the old legend is but a faint memory now, donning it fills you with a will to reach higher.
+item_og_king_legs_name	Jumper's Boots
+item_og_king_legs_description	High and sturdy boots, the push-off is springy yet firm - perfect for jumping.
+item_og_king_torso_name	Jumper's Armour
+item_og_king_torso_description	The Kingswood is said to be the burial ground of Jump Kings, fabled jumpers who by claiming the Smoking Hot Babe at The Top gained the right to be king.
+item_deprived_helmet_name	Paper Bag
+item_deprived_helmet_description	Deprived, or free of worldly possessions? The bag's embrace is oddly comforting, and hides your true nature.
+item_claws_name	Claws of Malkonnen
+item_claws_description	The god of cats is an unpredictable character that seems close to a force of chaos to the uninitiated. Those with his favor will find truth in the saying that "all cats land on their feet".
+item_small_heater_shield_name	Small Heater Shield
+item_small_heater_shield_description	A standard shield with no clear advantages or disadvantages. The paint is worn thin but still bright.
+item_fslave_hands_name	Famished Thrall Cuffs
+item_fslave_hands_description	The servants of The Famished are indentured for life in exchange for the privilege of eating scraps. However, The Famished are very thorough when it comes to cleaning their plates, resulting in very little scraps.
+item_fslave_hat_name	Famished Thrall Hat
+item_fslave_hat_description	A simple Thrall's hat. It stands tall, reminding the servant that he is at the bottom of a towering hierarchy.
+item_fslave_legs_name	Famished Thrall Slippers
+item_fslave_legs_description	Soft but dusty slippers, made for walking silently beneath the tables. Thralls are not to distract a dining knight, nor to reach for scraps unless expressly allowed to do so.
+item_fslave_torso_var1_name	Famished Thrall Coat
+item_fslave_torso_var1_description	Stained with grease and oil from food, none of which the previous wearer partook in eating. Most of Gurglevale is unsuitable for growing food, and ever since the fungal infestations spread across the grounds once known as "Lord's Fields", times have grown even tougher.
+item_fslave_torso_var2_name	Famished Thrall Rags
+item_fslave_torso_var2_description	Rags, hastily thrown together to form something that passes for clothes. The thralls of Gnoddrick serve his order for life, and are only paid in crumbs. But for those unable to reach higher, staying safe behind the fortress walls is a preferable fate to becoming the victim of beast or bog.
+item_fat_black_cleaver_name	Fat Black's Cleavers
+item_fat_black_cleaver_description	Fat Black's trusty tomato-cleavers. His obsession with "keptchup" gained him ridicule from the other Famished Knights, so much in fact, that he permanently secluded himself in his tower, cursing their love for the flavourless mayonnaise.
+item_ggoon_hands_name	Grudaz Goon Gloves
+item_ggoon_hands_description	Offering the soul to Grudaz is a gradual process, and the largest blessings are given to the most devout goons. Most cultists of the "red-eyed frog" are clueless as to their purpose, wanting only to produce a here and now that is as tumultuous as possible.
+item_ggoon_helmet_name	Grudaz Goon Helmet
+item_ggoon_helmet_description	No logic can explain how this helmet would fit a mudman without disfiguring their head entirely. When The Mind of Grudaz was hurled unto the world it brought change which could neither be reverted nor stopped.
+item_ggoon_legs_name	Grudaz Goon Shoes
+item_ggoon_legs_description	Seemingly erratic and fleetful, some bizarre purpose still seems to guide the goons of Grudaz. Accounts of the time before memory are scant, but the immortal force of chaos yet remains the idol of those who sink beyond despair to emerge on the other side.
+item_ggoon_torso_name	Grudaz Goon Plate
+item_ggoon_torso_description	Those who pledge their minds and souls to Grudaz rarely have much to lose. Indeed, the flux of rot and regrowth becomes preferable to the stasis of equilibrium for the destitute and downtrodden.
+item_scythe_reaper_name	Reaper
+item_scythe_reaper_description	Tools like this were once made to shear wheat, these days they cut flesh more than anything else.
+item_demonhunter_hands_name	Daemonhunter Gauntlets
+item_demonhunter_hands_description	Elegant gauntlets of a daemonhunter, made of refined leather. Emboldened by a sermon, Galdibano set out from Throne to challenge the foul daemons.
+item_demonhunter_hat_name	Daemonhunter Wideawake
+item_demonhunter_hat_description	This wide brimmed hat looks sharp, a popular style in Throne. Hunter Galdibano was famed for his sense of fashion among the rogues of Old Town.
+item_demonhunter_helmet_name	Daemonhunter Helmet
+item_demonhunter_helmet_description	Marked with symbols to ward off evil spirits and to slay daemons with style. "Return to Juanterro Gabardino Galdibano de Torre if found!" is written on the inside rim.
+item_demonhunter_legs_name	Daemonhunter Gamashes
+item_demonhunter_legs_description	Elegant heeled boots made for Stroot-stirrups. Stroot riding is more common among vagabonds and knights, since affluent nobles prefer to be carried on the backs of their servants, the wealthiest riding exclusively in palanquins.
+item_demonhunter_torso_name	Daemonhunter Gabardine
+item_demonhunter_torso_description	Cravat, mantle and epaulettes. A one of a kind design that Galdibano proudly showed off in duels before he began his journey.
+item_base_chainmaildefault_name	Chainmail
+item_base_chainmaildefault_description	Made from metal, bent and beaten into the shape of small rings.
+item_wool_yellow_name	Yellow Wool Underwear
+item_wool_yellow_description	100% Wool, sourced from sheep grazing the meadows near Molepig Hills.
+item_wool_orange_name	Orange Wool Underwear
+item_wool_orange_description	100% Wool, sourced from sheep grazing the meadows near Molepig Hills.
+item_gallant_hands_name	Gallant Gauntlets
+item_gallant_hands_description	Gauntlets expertly fashioned, made of a flexible yet robust steel. It is unlike any of the armour styles worn by the orders of the League, likely commissioned by an independent order or mercenary crew.
+item_gallant_helmet_name	Gallant Sallet
+item_gallant_helmet_description	A sallet of exquisite make, surely crafted by a master. Gallantry is in short supply in the time of Armaboggin, since despair, lethargy and the tyranny of the powers that be smothers most mudmen's ambitions to seek a higher purpose.
+item_gallant_legs_name	Gallant Cuisses
+item_gallant_torso_name	Gallant Cuirass
+item_gallant_torso_description	Full-plate armour that despite its strong defensive capabilities is easy to jump around with. It carries a certain air of refinement and virtue, despite it not being quite as polished as it could be.
+item_gladiator_hands_name	Gladiator Braces
+item_gladiator_hands_description	Antique styled bracers, a vestige of a more prosperous time in Throne. Though this kind of armour is usually fitted for the Uptown city guard, this pair fits a mudman well enough.
+item_gladiator_helmet_name	Gladiator Helm
+item_gladiator_helmet_description	A helmet in an antique style, though it's unlikely to be that old. The Borkish motif on the face plating could help a mudman blend in among a more bestial group, at least if their muzzles were stuffy.
+item_gladiator_legs_name	Gladiator Leg Wraps
+item_gladiator_legs_description	Lightly armoured leg wraps, often worn by fighters in Uptown's blood games. Borks in particular prefer not to cover their legs fully in case they need to scratch an itch.
+item_gladiator_torso_name	Gladiator Armour
+item_gladiator_torso_description	It covers mainly the side that should face the enemy. The whole set came with a package slip adressed to "Doglink Shrine", although the "D" has been damaged by a scratch mark across its mid-section.
+item_iron_guard_hands_name	Iron Guardian Gauntlets
+item_iron_guard_hands_description	The rough surface provides an excellent grip, though the form was evidently made with more archaic weapons in mind. The method for crafting such armours has become a mystery.
+item_iron_guard_helmet_name	Iron Guardian Helmet
+item_iron_guard_helmet_description	Made before the now traditional visor designs became commonplace, this helmet's visage gives an in-mudman impression. These days the stewardship of Uptown's city guard is staffed mainly by Borks, the old iron guard a piece of history mostly forgotten.
+item_iron_guard_legs_name	Iron Guardian Boots
+item_iron_guard_legs_description	Cast in iron, the motifs on the leg braces have been worn down to near-illegibility. Throne's greater width was constructed upon the ruins of the Dark Age, and prospered for a time before the gradual collapse began.
+item_iron_guard_torso_name	Iron Guardian Armour
+item_iron_guard_torso_description	An ancient suit of armour, made in the likeness of a cauldron. Reduced at present to the Uptown stewardship, Throne was once the sprawling civilization at the centre of The Heights.
+item_kush_warrior_hands_name	Kushan Hand Wraps
+item_kush_warrior_hands_description	The Kushan expedition is a mystery. The monks of Boglink Parish were visited only once by their leader, who refused to reveal his name. Only his aide introduced himself, a short red-skinned mudman who went by "Roy".
+item_kush_warrior_hat_name	Kushan Straw Hat
+item_kush_warrior_hat_description	The Kushan-style Straw Hat is not native to The Heights. Refined techniques and moves are taught in the martial temples of Kush - a land kept hidden from all outsiders.
+item_kush_warrior_helmet_name	Kushan Helmet
+item_kush_warrior_helmet_description	The pattern resembles a flower of a foreign sort. When questioned on the purpose of their expedition, the Kushans were unwilling to respond with reason.    <i>"We bring expedition to your lands. We cannot tell you why, for it is secret... But... My name... It must also remain a secret..."</i>
+item_kush_warrior_legs_name	Kushan Sandals
+item_kush_warrior_legs_description	Some speculate these sandals were made to make the wearer appear taller. The Kushan visitors refused to recognise the holiness of the Bogmother at their visit to the parish, instead taking copious leaks in the Bog. The monks had no choice but to brand them heretics.
+item_kush_warrior_torso_name	Kushan Robe
+item_kush_warrior_torso_description	An ancient Kushan secret is that aethereal power is stored where the sun don't shine, one of the core beliefs of the school of Jing and Jang. This knowledge was never revealed to the parish by their expedition.
+item_luck_hero_legs_name	Hero of Djagoz Boots
+item_luck_hero_legs_description	Cuisses, codpiece and fine leather boots bearing the iconography of Djagoz, master of the wheel of fortune, caster of the die, the one who pulls the cards.    <i>First time's guaranteed.  Second time's the one.  Third time's the charm.</i>  - Excerpt from Litany of Luck
+item_luck_hero_torso_name	Hero of Djagoz Armour
+item_luck_hero_torso_description	Those willing to roll the dice in life are drawn to Djagoz, but his whims can only be counted on by true believers. Besides the typical four-leaf clover, common iconography includes winged pigs, burning snowballs and blue moons.
+item_luck_hero_helmet_name	Hero of Djagoz Helmet
+item_luck_hero_helmet_description	A greathelm wreathed with clover and gold-filigreed hairline.    "<i>Never give up!</i>"  - Common saying among Djagoz adherents
+item_luck_hero_hands_name	Hero of Djagoz Gauntlets
+item_luck_hero_hands_description	Leather gloves decorated with clover leaves. Believers in Djagoz disdain those that consider all to be determined by fate.
+item_om_knight_hands_name	Ordo Genitrix Gauntlets
+item_om_knight_hands_description	The Knights of the Bogmother pledge their servitude through a ritual involving hand-to-hand communication with a sacred handmaiden of the Lady.
+item_om_knight_helmet_name	Ordo Genitrix Helmet
+item_om_knight_helmet_description	The militant arm of the Boglink monastic order shows no mercy to those who disrespect The Mother. Though they do their best to keep heretics from delving into the holy depths, the recent tide of bogdwellers is nigh unstoppable.
+item_om_knight_legs_name	Ordo Genitrix Boots
+item_om_knight_legs_description	The "Order of The Mother" fashion their armour with fin-ornaments, for they are Her Beasts of the Deep, devoted to Her loyal service.
+item_om_knight_torso_name	Ordo Genitrix Armour
+item_om_knight_torso_description	The Knights of the Bogmother despise all who venture into the waters without proper ritual and sanctification.
+item_bogdweller_name	Bogdweller's Shield
+item_bogdweller_description	Heavy metal, roughly hewn. Typical of the bogdwellers - foul heretics in the eyes of the Boglink monks - who consider the Bog sacrosanct.
+item_ho_recruit_hands_name	High Order Cadet Gauntlets
+item_ho_recruit_hands_description	To be selected as a cadet by the High Order is an honour awarded only to the select few. Only one in a hundred make it through the initial trials, though recent times have seen controversial proposals of lowering standards to meet demands of attrition.
+item_ho_recruit_helmet_name	High Order Cadet Helmet
+item_ho_recruit_helmet_description	A simpler version of the standard-schema helmet. The privilege of donning a plume is gained only after the second-stage trials, when a cadet is elevated to become a true knight of justice.
+item_ho_recruit_legs_name	High Order Cadet Boots
+item_ho_recruit_legs_description	Light-armoured boots nicknamed "Grass-Flatteners" by the higher ranks. Cadets serve in companies IX to VI, being selected for one of the High Five only when they have mastered all aspects of combat and lawmaking.
+item_ho_recruit_torso_name	High Order Cadet Tabard
+item_ho_recruit_torso_description	In the final ritual of the trials, before receiving their tabard, cadets must swear an oath to the Law: vowing to enact the Judge's decrees. Due to the restrictions on Redfins the order has been compelled to recruit from older, less apt cohorts, such as the Redcrown Knights.
+item_cap_name	Cap
+item_cap_description	Designed by Jean-Paul, the most renowned fashion designer in The Heights.
+item_fatdonhat_name	Flyman Bowler Hat
+item_fatdonhat_description	Roughed up bowler hat worn by Fat Don and the upper ranks of his gang of flymen. Brimmed hats are a sign of authority, and most flymen in the gang are too afraid of punishment to question their superiors.
+item_emote_ass_name	Mocking Smack
+item_emote_ass_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_bro_name	Bring It On
+item_emote_bro_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_dance_name	Shuffle
+item_emote_dance_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_donald_name	Definite Denial
+item_emote_donald_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_facepalm_name	Facepalm
+item_emote_facepalm_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_fight_name	Combat Stance
+item_emote_fight_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_flex1_name	Flex Side
+item_emote_flex1_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_flex2_name	Flex Back
+item_emote_flex2_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_flex3_name	Flex Front
+item_emote_flex3_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_guldgnom_name	Golden Gnome
+item_emote_guldgnom_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_headscratch_name	Head Scratch
+item_emote_headscratch_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_impatient_name	Foot Tap
+item_emote_impatient_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_kneel_name	Kneel
+item_emote_kneel_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_lay_name	Lie-Down
+item_emote_lay_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_nails_name	Inspect Nails
+item_emote_nails_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_ook_name	Ook
+item_emote_ook_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_pet_name	Good Boy Arrivederci
+item_emote_pet_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_ponder_name	Ponder
+item_emote_ponder_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_salute_name	Salute
+item_emote_salute_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_senin_name	This Huge
+item_emote_senin_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_shakefist_name	Shake Fist
+item_emote_shakefist_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_shrug_name	Shrug
+item_emote_shrug_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_sulk_name	Sulk
+item_emote_sulk_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_tantrum_name	Tantrum
+item_emote_tantrum_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_victory_name	Victory
+item_emote_victory_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_worm_name	Worm
+item_emote_worm_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_snap_name	Snap Walk
+item_emote_snap_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_snapback_name	Snap Retreat
+item_emote_snapback_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_layside_name	Carefree Break
+item_emote_layside_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_relax_name	Relaxing Break
+item_emote_relax_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_fist_name	Triumphant Fist
+item_emote_fist_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_loser_name	Loser Dance
+item_emote_loser_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_happy_name	Happy Cheer
+item_emote_happy_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_taunt_name	Taunting Beckon
+item_emote_taunt_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_applause_name	Applause
+item_emote_applause_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_breakdance_name	Flair Windmill
+item_emote_breakdance_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_dancefrog_name	Advanced Dance
+item_emote_dancefrog_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_dustoff_name	Shoulder Wipe
+item_emote_dustoff_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_followme_name	Come Here
+item_emote_followme_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_handsup_name	Capitulate
+item_emote_handsup_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_hello_name	Wave
+item_emote_hello_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_hostile_name	Cutthroat
+item_emote_hostile_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_laugh_name	Laugh
+item_emote_laugh_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_pointdown_name	Point Down
+item_emote_pointdown_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_pointforward_name	Point Forward
+item_emote_pointforward_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_pointself_name	Point Self
+item_emote_pointself_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_pointup_name	Point Up
+item_emote_pointup_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_proposition_name	Proposition
+item_emote_proposition_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_question_idk_name	Comparison
+item_emote_question_idk_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_refuse_name	Refuse
+item_emote_refuse_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_rfbandit_celebrate_name	Celebration
+item_emote_rfbandit_celebrate_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_sit_canon_name	Sit
+item_emote_sit_canon_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_spy_name	Spy
+item_emote_spy_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_thumbsdown_name	Thumbs Down
+item_emote_thumbsdown_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_thumbsup_name	Thumbs Up
+item_emote_thumbsup_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_yawn_name	Yawn
+item_emote_yawn_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_pray_name	Pray
+item_emote_pray_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_emote_rfbandit_sit_name	Carefree Sit
+item_emote_rfbandit_sit_description	Use this item to perform an emotive gesture. Put in Pocket for easy access!
+item_arrow_name	Arrow
+item_arrow_description	A basic arrow with a pointy tip. Mudmen commonly fletch their arrows using feathers from chickens, stroots and other such flightless birds - picking only ever the self-fallen feathers from flying birds.
+item_bolt_name	Bolt
+item_bolt_description	A basic bolt made from basic materials. The form factor and weight of bolts are calibrated to be used in crossbows, making them entirely unsuitable for use with bows.
+item_rangerbow_name	Long Bow
+item_rangerbow_description	The length of this bow enables it to shoot further than shorter bows, though they are loathe to admit it. Indeed, any bowman of pedigree will know that size actually does matter, it's not just about how you use it.
+item_slingshot_name	Slingshot
+item_slingshot_description	Even a slingshot can be a dangerous weapon in the hands of the right knight. It takes small round objects as ammunition; acorns or slug-shells are recommended.
+item_gungangsta_name	Glocke
+item_gungangsta_description	An unholy weapon that repeatedly spits fiery projectiles at the pull of a small lever by the handle. Only dark magicks could produce devastating tools like this.
+item_gunbigiron_name	Revolverer
+item_gunbigiron_description	The Revolverer is a terrifying device that can propel slug shells at breakneck speed toward an opponent. The gargoyles allege to be merely watchers and messengers, yet their allegiances must be dark indeed for them to be able to acquire objects like this. 
+item_gunrifle_name	Riffle
+item_gunrifle_description	The Riffle has a mechanism that allows repeated long-range shots before an opponent even knows where the threat is coming from. The dark wizearde that fashioned this must be both of great and foul mind at once, to be able to think of such spiteful ideas.
+item_machinegun_name	Macheane Gonne
+item_machinegun_description	This hellish contraption can be loaded with fistfuls of slug shells, commonly used in slingshots, and hurl them at high velocity and rapid succession to devastating effect. In the wrong hands, a weapon like this could topple civilization as a whole.
+item_short_bow_name	Short Bow
+item_short_bow_description	A particularly short-ranged bow which is easier to handle than a full-ranged Long Bow due to its short length. Its size is fully adequate, however. Besides, it's not the size of the bow that counts. It gets the job done.
+item_rob_bow_name	Robb's Bow
+item_rob_bow_description	Robb made his name by acrobatically robbing every non-redfin mudman he saw, on pure kleptomanic instinct. Instead of making for the Great Frontier to fully join "Big K's" great cause, he fantasizes about gathering enough marbles to buy out the Uptown Consortium. Inflation, however, is proving to be a hindrance.
+item_bandit_bow_name	Bandit Bow
+item_bandit_bow_description	A bow which uses difficult techniques taught by Robb Ghillieman. Those drawn to Robb's troupe of rangers are of a slightly more <gradient="Gradient_Attribute_Phlegmatic">guileful</gradient> nature compared to the rest of the Redfin bandits.
+item_crossbow_name	Thrall Crossbow
+item_crossbow_description	A crossbow light enough for even one deprived of proper nutrition to draw. Thralldom in the service of the Famished, though an unpalatable prospect to most, can be more appetizing than suffering at the whim of the various criminal and/or religiously fanatic factions of Gurglevale.
+item_ho_crossbow_name	High Order Crossbow
+item_ho_crossbow_description	A hard-hitting crossbow reinforced with heavy metal. In the High Order, ranged combat (due to its cowardly nature) is seen as a necessary evil, the responsibility of which is usually delegated to lower ranks.
+item_slug_name	Slug Shell
+item_slug_description	A basic slug shell, harvested from a shelled slug. The solid nature of the mineralized shells of slugs make them suitable as ammunition in unconventional weapons that don't use arrows, such as slingshots.
+item_slug_cheap_name	Acorn
+item_slug_cheap_description	A fully grown acorn, usually found in or below trees. Can be used as cheap ammunition in a pinch.
+item_premium_arrow_name	Premium Arrow
+item_premium_arrow_description	An especially sharp arrow, hand picked by artesans who are experts at picking arrows. Quality arrows are better to shoot compared to regular arrows, and worse to get hit by.
+item_premium_bolt_name	Premium Bolt
+item_premium_bolt_description	Any mudman well-versed in bolt-shooting will know premium bolts fly truer and pierce deeper than cheap working-mudmman's bolts. Loading this bolt in a crossbow, the customer will sense an acute feeling of quality, sharpfulness and luxurious meticulousity in every pinpointitude of attention to several details. Extra damage is guaranteed, using <i>this</i> bolt!
+item_premium_slug_name	Premium Slug Shell
+item_key_Unknown_name	???
+item_key_Unknown_description	???
+item_key_PTPipes_name	Wrench
+item_key_PTPipes_description	A strange tool with a geometric shape at the end, apparently used for screwing "bolts" - which are like nails, but spin around and are impossible to pull out. It is inscribed with demonic signs and symbols, practically begging the holder to screw any nearby bolt.
+item_key_PTKeep_name	Tower Key
+item_key_PTKeep_description	Key to the Tower Gate in Phantom Tower.
+item_torch_name	Torch
+item_torch_description	A torch that burns brightly against the darkness. Despite its vigorous flame, and no matter how many times it is put in one's pocket, it never seems to flicker out.
+item_reffims_eye_name	Eye of Reffim
+item_reffims_eye_description	This smooth crystal seems to stare into the very soul of the beholder. A darkly magickal talisman which reveals certain objects normally hidden from sight.
+item_crossbow_normal_name	Crossbow
+item_crossbow_normal_description	A simple crossbow.
+item_df_crossbow_name	Dark Faith Crossbow
+item_df_crossbow_description	A spiteful crossbow.
+item_lordfat_crossbow_name	Gnoddrick's Delicate Crossbow
+item_lordfat_crossbow_description	It takes the combined strength of three and a half thralls to reload this tastefully ornamented crossbow. Playing with one's food is no joke to the Famished, who regularly arrange carp-shooting competitions.
+item_judge_gavel_replica_name	Phantom Justiciar's Gavel
+item_judge_gavel_replica_description	A massed miasma in the shape of the Mighty Hammer of the master of the High Order, bringer of Justice, Smiter of the Guilty, Punisher of the Insubordinate. While weilding this, harsh decrees and brutal sentences are but a slip of the tongue away.
+item_krulk_swordaxe_dual_replica_name	Phantom Warlord's Combo
+item_krulk_swordaxe_dual_replica_description	A solid phantom image of Krulk's Axe and Sword. Though few have seen the warlord of the Great Frontier in recent times, it is well known that he weilds weapons just like these.
+item_percy_rapier_replica_name	Phantom Rapier
+item_percy_rapier_replica_description	An inexplicably tangible phantom rapier shaped like the blade of the elf-king Hornbore, who ruled The Heights during the Dark Age. The closeness to the real thing can easily trick the weilder into believing they are themselves the Herringer reborn.
+item_percy_simple_rapier_name	Percy's Old Rapier
+item_percy_simple_rapier_description	Refined rapiers like this were made in the great civilization of Throne in days past. Though perfectly balanced, the blade has very few blemishes and scuffmarks, suggesting its previous wielder never made an imperfect slash, stab or prick.
+item_coal_bandit_name	Armould's First Lucky Coal
+item_coal_bandit_description	A piece of coal supposedly blessed by Djagoz. The Redcrown Bandits stole it from Armould the One Armed Armourer for its percieved resale value as a collector's item.
+item_coal_gy_name	Armould's Second Lucky Coal
+item_coal_gy_description	A piece of coal supposedly blessed by Djagoz. It was taken from Armould the One Armed Armourer by the Dark Faith Vicar's henchmen to be used in a strange ritual.
+item_coal_dbk_name	Armould's Third Lucky Coal
+item_coal_dbk_description	A piece of coal supposedly blessed by Djagoz. The Dark Faith Vanquisher of Demonbaron Keep's underlings took it because his favourite colour is darkness.
+item_rchorn_name	Red Crown Bugle
+item_rchorn_description	Horns like these are sturdy enough to work as tools of self-defense in a pinch. When blown with adequate force and inadequate hearing-protection, its reverberating toots can inflict severe and long-lasting damage.
+item_armould_gargoyle_name	Gargoyle's Ash
+item_armould_gargoyle_description	The ash of a Gargoyle is said to smell of sulfur, dust and decomposed aether. Gargoyles are furtive creatures and most mudmen are unaware of them being sentient, mistakenly thinking they are merely funny-looking statues.
+item_ho_judge_hands_replica_name	Gregg's Gauntlets (Replica)
+item_ho_judge_hands_replica_description	Conjured with a corrupted form of babe-magick, these gauntlets - though not the real deal - nearly makes the wearer beleive they are the Master of Justice.
+item_ho_judge_helmet_replica_name	Gregg's Greathelm (Replica)
+item_ho_judge_helmet_replica_description	The mysterious babe-magick that crafted this greathelm was powerful indeed, to have been able to create such a faithful image of the High Order's master.
+item_ho_judge_legs_replica_name	Gregg's Greaves (Replica)
+item_ho_judge_legs_replica_description	The greaves of the Lord of Justice have likely met their match in these babe-magick-crafted replicas.
+item_ho_judge_torso_replica_name	Gregg's Cuirass (Replica)
+item_ho_judge_torso_replica_description	Gregg is knows to have obtained the Cuirass of Fate, but this is nevertheless a credible reproduction of his old attire.
+item_krulk_hands_replica_name	Krulk's Barbaric Bangles (Replica)
+item_krulk_hands_replica_description	The Warlord of the Great Frontier they call him. The first Redfin is said to have proved his mettle in a no-name barbarian warband in the Thunderdune Red-Cliffs before his prophetic ascent.
+item_krulk_helmet_replica_name	Krulk's Horned Greathelm (Replica)
+item_krulk_helmet_replica_description	Krulk is said to have used the barbarian traditions he learned in his upbringing to great effect within his Battalion.
+item_krulk_legs_replica_name	Krulk's Winged Boots (Replica)
+item_krulk_legs_replica_description	According to some, Krulk the Konqueror is the most credible threat against the ancient High Order's dominion. It is said that the Battalion Kommander's leaps reach so far that he must be blessed by the wings of the bird-gods themselves.
+item_krulk_torso_replica_name	Krulk's Beastly Cloak (Replica)
+item_krulk_torso_replica_description	A formal rite of passage is common in most barbarian gangs. Feats such as slaying a beast, reaching a notorious peak.
+item_percy_hero_hands_replica_name	Percy's Fencing Gloves (Replica)
+item_percy_hero_hands_replica_description	Special attention seems to have been put into these supple gloves, making them look almost exactly like the originals worn by Percy.
+item_percy_hero_helmet_replica_name	Percy's Fine Helmet (Replica)
+item_percy_hero_helmet_replica_description	The one who made this fine helmet seems to have studied Percy's looks thoroughly, even the sparse wear and tear has been recreated to a near PERFECT likeness.
+item_percy_hero_legs_replica_name	Percy's Flashy Pants (Replica)
+item_percy_hero_legs_replica_description	Percy keeps his valuables safe with ample bolstering, which the creator of this replica clearly noted. Truly, this garment could only have been created using some perverted form of babe-magick.
+item_percy_hero_torso_replica_name	Percy's Fashionable Cuirass (Replica)
+item_percy_hero_torso_replica_description	The striking buckles, half cape and rich colours of the sartorial tradition of Throne betrays a preference in the wearer for practicing advanced techniques. Though a replica fashioned using some dark form of babe-magick, the colours are indistinguishable from the original.
+item_bird_hero_hands_name	Hero of Kraxa's Gauntlets
+item_bird_hero_hands_description	The iridescent sheen of the dark metal is sign of its blessing by the bird gods. No mudman of sound mind would hurt a bird that can fly; their ability to soar in the sky is far too sacred and inspiring.
+item_bird_hero_helmet_name	Hero of Kraxa's Greathelm
+item_bird_hero_helmet_description	The War of the birds finally ended in the defeat of the dark-lord's abominations, though the once flightless birds still live on as daemonbirds.
+item_bird_hero_legs_name	Hero of Kraxa's Boots
+item_bird_hero_legs_description	Kraxa and Korax are good friends of Uden, though they disdain his insistence on using their agreement for "getting a peek"...
+item_bird_hero_torso_name	Hero of Kraxa's Cuirasse
+item_bird_hero_torso_description	Not all flightless birds took up the bargain offered by the dark one, as evident by species such as the Stroot and Chicken still staying true to their original design.
+item_bellman_hat_name	Bellman's Hat (Spare)
+item_bellman_hat_description	It is said that the ring of bells is unbearably annoying for daemons. They can therefore often be spotted in holy temples or other locations where daemonic presence is similarly undesired.
+item_key_ronny_name	Ronny's Basement Key
+item_key_ronny_description	The key to the basement of Ronny's Pub, just outside Uptown. Ronny's is known as a classic spot among well versed pub enthusiasts throughout The Heights.
+item_taristo_hands_name	Throne Aristocrat Gloves
+item_taristo_hands_description	Fashionable gloves in black silk. In The Heights, nobility pride themselves on being "high-born", separating themselves from the rabble with fashion, etiquette and a - to the less fortunate - seemingly endless supplies of marbles.
+item_taristo_helmet_name	Throne Aristocrat Helmet
+item_taristo_helmet_description	A battle-helm for ceremonial and practical occasions alike. It builds upon the traditional design, but with added protection, height, filigree and plumage. Unlike the low-born, aristocrats of Throne must never fail to polish their armour, that it may shine no matter the dimness of the light.
+item_taristo_legs_name	Throne Aristocrat Pants
+item_taristo_legs_description	Comfortable pants for attending banquets and ordering charges. Richly coloured fabrics like these can only be made with imported, terribly expensive dyes.
+item_taristo_torso_name	Throne Aristocrat Armour
+item_taristo_torso_description	Artfully wrought armour that undeniably proves the nobility and greater worth of its wearer. A common idiom of the present-day aristocracy is embroidered on the back. While the Uptown stewardship formally recongnises the old noble houses, the League of Knightly Orders and the Consortium hold all true positions of influence.
+item_df_priest_sickle_and_dagger_name	Vicar's Sickle and Dagger
+item_df_priest_sickle_and_dagger_description	As the devotees of the dark lords delve deeper into their twisted faith, their rituals reach unmudmane heights of depravity. This pleases their shadowy overlords greatly.
+item_sunglasses_helmet_name	Shades
+item_sunglasses_helmet_description	Spectacles made from a strange shiny material. When one gazes through them, it appears as if the whole world has entered a new Dark Age...
+item_note_percyprisonlatrine_name	Note from Percy
+item_note_percyprisonlatrine_description	Cousin,   Look up, cousin!   I found the perfect window for our escape! It's just a short jump, anyone could reach it.   See you on the other side!   /P  PS: Don't go into The Warden's private latrine. The stench is foul beyond belief!
+item_aofate_hat_name	Crown of Reffim
+item_aofate_hat_description	...
+item_aofate_legs_name	Boots of Fate
+item_aofate_legs_description	A strange whisper seems to whisk from within, even while simply holding these boots...
+item_aofate_hands_name	Gauntlets of Fate
+item_aofate_hands_description	...
+item_aofate_helmet_name	Helmet of Fate
+item_aofate_helmet_description	...
+item_aofate_torso_name	Cuirass of Fate
+item_aofate_torso_description	...
+item_aofate_legs_replica_name	Boots of Fate (Replica)
+item_aofate_legs_replica_description	These replica boots were fashioned by a banished artist in pitch black darkness, using magicks that befoul the very essence of Babes. The likeness to the Dark Lord's own boots is enough to cause strange murmurs inside one's head.
+item_aofate_hands_replica_name	Gauntlets of Fate (Replica)
+item_aofate_hands_replica_description	Replica gauntlets of spiteful splendor. Ever since his fall, Reffim's immortal aura lingers only in the depths, wherefrom his clutching hands reach to drag down all that lives and prospers.
+item_aofate_helmet_replica_name	Helmet of Fate (Replica)
+item_aofate_helmet_replica_description	The resemblance to Hornbore's terrifying helmet is uncanny. It is said that once he donned it, it never came off until the day of his demise.
+item_aofate_torso_replica_name	Cuirass of Fate (Replica)
+item_aofate_torso_replica_description	The cuirass resembles the real deal enough to instill an absolute will to bring about a new dark age. Indeed, it was said that the eyes of Reffim were many, and that his hand hovered ever above...
+item_note_percygyarderrand_name	Letter from Percy
+item_note_percygyarderrand_description	Cousin,<br>It's me, Percy! Seems you took a tumble back there! Well, accidents happen! By the by, before our sojourn to the prison I gained some useful information from the monks by the Bog. I will be swinging by the old graveyard on an errand, while I await your return! See you in Old Town!<br>/P
+item_note_percyoldtownbridge_name	Percy's hastily written Note
+item_note_percyoldtownbridge_description	Cousin,<br>Zanzibart and his friend arrived, they have uncovered Evil Krulk's only weakness! Thanks to them, we could finally break open that annoying door too! We had to make the tough call and move on without you! Can't waste any time, right? But then... Unfortunately, for no reason at all, the bridge broke down!<br>Good luck!<br>/P
+item_giantring_torso_name	Giant Ring
+item_giantring_torso_description	A large ring.
+item_note_frog_king_proofofassistance_name	Frog King's Recommendation
+item_note_frog_king_proofofassistance_description	Mayor Croake,<br>I, Frog King, hereby recommend this mudman for honorary citizenship in the nation of frogs. <br>With no qualms, hesitation or doubts, I recommend his receipt of the customary sign of allyship. <br>P. S. My endeavour is proceeding, and should soon bear fruit! <br>P. P. S. Much thanks to this very mudman! <br>~Frog King~
+item_frogsword_name	Blade of Frog King
+item_frogsword_description	The sword of the right-hand-man of Frog King was forged by Pondplink G. Driphammer, greatest of frog smiths. His works, made at the forge by the secret pond, are rivalled only by those of Armould the One Armed Armourer. It possesses a design which enables unusual combinations of techniques, and "Made in Mangrove" is stamped proudly on the side of the pommel.
+item_note_frog_king_endofquest_name	Tear Stained Letter
+item_note_frog_king_endofquest_description	Dear friend,  Once more I leave home, my heart heavier still than last time.  I have resigned from my duties, no longer can I be the Frog King...  Though I must take some time away to search my soul, I know in my heart that I have gained a true friend.  ~Physignathus~
+item_emote_pin_name	Emoaian Pin
+item_emote_pin_description	A commemorative pin portraying an Emoaian visage.<br><br>Pins like these are apparently of some value to the mysterious stone-faced pygmees.
+item_boxinggloves_name	Fist Irons
+item_boxinggloves_description	They may look like nothing more than deformed metal rings, but when held the right way, they become quite stylish.
+item_goldfrog_hands_name	Money Toad Gauntlets
+item_goldfrog_hands_description	Gold-plated gauntlets garnished with so-called "coins", which were supposedly used for bartering and transactions in days long past. <br>There is an ancient Kushan saying; <i>"Good fortune never comes in pairs; bad luck never travels alone"</i>.<br>It is therefore evident to any scholar of Kushan lore that one must therefore travel with (at least) a trio of good friends.
+item_goldfrog_helmet_name	Money Toad Greathelm
+item_goldfrog_helmet_description	A massive helm fashioned in the shape of a toad's head. The large coin fastened in the mouth seems to lack practical purpose as either sun-shading brim or rain-protection, since it has a large square hole in it.<br><br><i>"Covet wealth, and want it;<br> don't, and luck will grant it."</i><br>- overheard Kushan saying
+item_goldfrog_torso_name	Money Toad Cuirasse
+item_goldfrog_torso_description	It is beleived by some that Kush lies on the other side of Erf itself, reaching down instead of up. But none in The Heights know, for no matter how deep or shallow they are, the Kushans keep their secrets well.
+item_goldfrog_legs_name	Money Toad Pantaloons
+item_archer_hands_name	Archer Gloves
+item_archer_hands_description	Supple leather gloves with removed finger-tips for added precision and grip.
+item_archer_legs_name	Archer Shoes
+item_archer_legs_description	Light-weight shoes made for bravely running away to a strategically sound shooting-distance.
+item_archer_helmet_name	Archer Coif and Bascinet
+item_archer_helmet_description	A helmet in a novel style, the lack of a visor enhances the field of view but makes its defensive capability weaker - wherefore it has been supplemented with a chain mail coif.
+item_archer_torso_name	Archer Jupon
+item_archer_torso_description	A lightly padded and short-cut surcoat with a chainmail shirt offers decent protection for one who wishes to stay light on their feet. The embroidered motif on the chest is a symbol of the Redfins.
+item_goldskele_hands_name	Luxurious Claws
+item_goldskele_hands_description	"Jangling" Jungle Jimmy's trials were many. But he persevered in the end - returning from Andericka with precious treasures. To his dismay, none would believe his tales.
+item_goldskele_helmet_name	Luxurious Skull
+item_goldskele_helmet_description	Such an ample cranial circumference would betray impressive intelligence, had it been filled with anything but a mudman head.
+item_goldskele_legs_name	Luxurious Femurs
+item_goldskele_legs_description	Throw a dog a bone, and he will chase that bone for a while... Throw him two bones... Maybe, shame on him... But throw him three bones... He'll allow it...
+item_goldskele_torso_name	Luxurious Ribs
+item_goldskele_torso_description	Luxuriously golden, gleaming with deathly desire, these bones were made for jangling, and that's just what they'll do, all over you.
+item_otbow_name	Super Long Bow
+item_otbow_description	A bow of extended length which can only be handled by experts. Shoots excessively far, but requires mustering much strength for each shot.
+item_emoai_helmet_name	Emoaian Headdress
+item_emoai_helmet_description	The strange pygmees known as Emoaians are known to deify the <i>Emotive Force</i>. To avoid blaspheming they wear stone faced masks like this one, hiding their true mien from even the gods themselves.
+item_ksoldier_hands_name	Krulk Battalion Vambraces
+item_ksoldier_hands_description	Tough leather and studs make up the lion's share of the Krulk Battalion's battle-dress, enabling swift movement for "gorilla warfare" tactics. It's the law of the jungle in the Battalion, though most warriors therein have only heard of such strange landscapes through hearsay.
+item_ksoldier_helmet_name	Krulk Battalion Bascinet
+item_ksoldier_helmet_description	A houndskull bascinet forged from Gored-Moor Eyurn. Some refer to the Krulk Battalion as "The Dogs of Krulk", though Barke "Wild-Dog" Rashney despises this - deeming only his infamous Hounds warband worthy of canine entitling.
+item_ksoldier_legs_name	Krulk Battalion Boots
+item_ksoldier_legs_description	Steel-toed boots lined with mountain goat skin. The first true challenge for those who wish to join Lord Krulk's cause is to make it to his Kastle in the Great Frontier, ensuring only the strongest mudmen ever reach the beasting-grounds.
+item_ksoldier_torso_name	Krulk Battalion Battlegear
+item_ksoldier_torso_description	Studded leather that protects only the most vital parts. Though the warbands of the Battalion vary greatly in temperament and style, all are agreed that to shy from displaying physique makes a mudman untrustworthy.<br><br><i>"There is no bad weather, only thin-skinned wimps."</i><br>- Common barbarian saying
+item_otbandit_hands_name	Throne Bandit Gloves
+item_otbandit_hands_description	Though bandits all the same, the rogues of Throne are of a higher class than those who remain in Redcrown. Without a doubt, to remain and prosper in the higher stratas of The Heights demands a greater strength of character - be it mettlesome or guileful.
+item_otbandit_helmet_name	Throne Bandit Mask
+item_otbandit_helmet_description	It is said that the bandits of Old Town secretly keep to the Old Faith, though they are loathe to admit it. The legend of the Smoking Hot Babe has been made out to be a mere fairytale by the powers that be, and one mustn't appear childish in the cutthroat climes of civilization.
+item_otbandit_torso_name	Throne Bandit Jerkin
+item_otbandit_torso_description	A richly embroidered garb, evidence of the successful career of its cunning keeper. The Throne bandits see themselves as no different - perhaps more honest even - than the merchants of Uptown, and indeed, with today's interest rates who would object?
+item_otbandit_legs_name	Throne Bandit Boots
+item_otbandit_legs_description	There is a long standing feud between the Old Town bandits and the Thunderdune Ostrigoths. Though they all agree on the importance of spectacular leather boots.
+item_otbandit_hat_name	Throne Bandit Hat
+item_otbandit_hat_description	Inspired by the wide-brimmed hats commonly seen worn by vagabonds throughout The Great Frontier, this is a slightly more well-put-together and civilized example, appropriate to wear in the big city.
+item_otbandithunter_hat_name	Throne Hunter Hat
+item_otbandithunter_hat_description	A typical archer's hat, reimagined in richer fabrics and perfected into a sublime fashion-statement and proof of status among the Old Town bandits. The feather comes from the exotic Kakadoodle-flapper, a flightless bird native to Andericka.
+item_skeleton_axe_name	Skeleton Axe
+item_skeleton_axe_description	A simple axe suitable for a bonehead.
+item_starterbow_name	Bow
+item_starterbow_description	A sharp-shooting bow best utilized with both feet firmly planted on the ground. Load with arrows before use.
+item_hmsceptre_name	Handmaiden Sceptre
+item_hmsceptre_description	The power of a Handmaiden rests within the strange moist alloy, enabling rare techniques.
+item_crown_jumpkingPT_name	Phantom Jump King's Crown
+item_crown_jumpkingPT_description	"From Mirabella" is engraved on the inside rim. Though freeing one of the shards of the One Babe that still linger throughout The Heights does not make a true Jump King in the traditional sense, this serves as a memento and proof of a great ordeal completed.
+item_crown_phantomking_name	Crown of Phantom King
+item_crown_phantomking_description	Taller and more majestic than most crowns, but the spikes make it clear that this is not the crown of a benign monarch.
+item_crown_curseking_name	Crown of Cursed King
+item_crown_curseking_description	A horrifying air clouds the mind of any in the vicinity of this crown. It is the unmistakable proof of terrible sacrifices.
+item_crown_armabogginlegend_name	Crown of Armaboggin Legend
+item_crown_armabogginlegend_description	Gravitas such as this can seldom be achieved by mere mortals. Indeed, None can deny the authority that this crown brings, neither can they avert their eyes from its ample circumference.
+item_crown_skeletonlordultra_name	Crown of Skeleton Lord Ultra
+item_crown_skeletonlordultra_description	In the Dark Age, Reffim spoke:   <i>"At least it is true, mudmankind has no control, even over his own will."</i>  He was proven wrong.
+item_cigarette_name	Cigarette
+item_cigarette_description	A typical cigarette, stuffed with a mixture of chopped bogweed, tar and sulphuric clay.     Smoke to temporarily increase resilience.
+item_cigpack_name	Pack of Cigarettes
+item_cigpack_description	A pack of Mudborough Reds, known for their high bogweed content compared to other brands.
+item_cigar_name	Cigar
+item_cigar_description	A fine bogweed cigar, unbranded. It is said that the best cigars are rolled on the supple inner wrist of a Handmaiden of the Lady of the Bog.     Smoke to temporarily increase resilience.
+item_sock_helmet_name	Sock
+item_sock_helmet_description	A large sock, imbued with divine power and comfort. Socks like these are traditionally hung above the mantlepiece during Krimskrams, in the hopes that gifts may appear inside.
+item_spoon_name	Revolutionary Spoon
+item_spoon_description	A badly treated bent and battered spoon may become inclined to mistreat its master by spilling precious soup, or cause other similarly disruptive events of civil unrest. The serial number has been filed down.
+item_coffee_name	Coffee with Sugar
+item_coffee_description	A can of coffee, apparently sweetened with real sugar. An aethereal and wondrous substance.     Drink to temporarily increase speed.
+item_wishbone_name	Wish Bone
+item_wishbone_description	The wish bone of an unknown creature. It is said that breaking a wish bone can increase the chances of finding something cool.    Break to temporarily increase luck.
+item_key_demonbaronkeep_shortcut_description	Key to the Demonbaron Keep's service passages.
+item_bellman_torso_name	Bellman's Coat (Spare)
+item_bellman_torso_description	A bard's attire, it was probably fashionable in the past. Bellman was banned from ever playing his lute within a 1000 foot vicinity of Uptown after his first "concert", even though he practiced for ages beforehand.
+item_bellman_legs_name	Bellman's Pantaloons (Spare)
+item_bellman_legs_description	A showman's shoes and long socks. They look expensive, but the soles are worn paper thin. Once trendy, they are now mostly decent for enhancing ones jests.
+item_reset_boss_name	Terrible Toot Lure
+item_reset_boss_description	A horribly terrible and arcane instrument. Its creepy call to battle is impossible to resist even for strong-willed foes.    Use inside a boss arena or just outside the entrance to make a defeated boss return next time you enter.
+item_alckemist_hands_name	***Alckemist Gloves***
+item_alckemist_hands_description	******
+item_alckemist_helmet_name	***Alckemist Coif***
+item_alckemist_helmet_description	******
+item_alckemist_legs_name	***Alckemist Pantaloons***
+item_alckemist_legs_description	******
+item_alckemist_torso_name	***Alckemist Wrap***
+item_alckemist_torso_description	******
+item_alloy_name	***Crafting Alloy***
+item_alloy_description	***An alloy material that allows binding between components to enchance properties.***
+item_an_king_hands_name	***Ancient King Bracers***
+item_an_king_hands_description	******
+item_an_king_helmet_name	***Ancient King Greathelm***
+item_an_king_helmet_description	******
+item_an_king_legs_name	***Ancient King Greaves***
+item_an_king_legs_description	******
+item_an_king_torso_name	***Ancient King Armor***
+item_an_king_torso_description	******
+item_barbarian_scimitar_name	***Barbaric Scimitar***
+item_barbarian_scimitar_description	***The vicious blade of this sword is steeply curved to enable deep slashing cuts into flesh and bone.***
+item_barbarian_scimitar_spin_name	***Barbarian Scimitar Spin***
+item_barbarian_scimitar_spin_description	***The vicious blade of this sword has been bent and warped to enable deep cuts into the flesh of its victims.***
+item_base_wizard_black_name	***Wizard Base***
+item_base_wizard_black_description	******
+item_bident_name	***Flail***
+item_bident_description	******
+item_bird_pick_name	***Bird Pick***
+item_bird_pick_description	***A ceremonial pick in the shape of a bird's beak.***
+item_blue_clay_dye_name	***Blue Clay Dye***
+item_blue_clay_dye_description	******
+item_bones_name	***Bones***
+item_bones_description	***Dusty old bones from presumably Bogdwellers or Mudmen***
+item_bones_dusty_name	***Dusty Bones***
+item_bones_dusty_description	***Dusty old bones from presumably Bogdwellers or Mudmen***
+item_cflab_hands_name	***Corpuscular Flab Gauntlets***
+item_cflab_hands_description	***These hands are swollen and disgusting, a clear sign of unchecked indulgence***
+item_cflab_helmet_name	***Corpuscular Flab Helm***
+item_cflab_helmet_description	***The droopy face is not much unlike a melting candle, but with fat instead of wax***
+item_cflab_legs_name	***Corpuscular Flab Greaves***
+item_cflab_legs_description	***Soft and greasy greaves, fit for an unwashed glutton***
+item_cflab_torso_name	***Corpuscular Flab Armour***
+item_cflab_torso_description	***The flabs and stitches of this flesh armour would be hard to stomach even for a mudman***
+item_coal_dye_name	***Coal Dye***
+item_coal_dye_description	******
+item_dark_soil_dye_name	***Dark Soil Dye***
+item_dark_soil_dye_description	******
+item_demonflesh_hands_name	***Demonflesh Gauntlets***
+item_demonflesh_hands_description	******
+item_demonflesh_helmet_name	***Demonflesh Headpiece***
+item_demonflesh_helmet_description	******
+item_demonflesh_legs_name	***Demonflesh Shoes***
+item_demonflesh_legs_description	******
+item_demonflesh_torso_name	***Demonflesh Coat***
+item_demonflesh_torso_description	******
+item_dlord_hands_name	***Dragonlord's Gauntlets***
+item_dlord_hands_description	******
+item_dlord_helmet_name	***Dragonlord's Greathelm***
+item_dlord_helmet_description	******
+item_dlord_legs_name	***Dragonlord's Greaves***
+item_dlord_legs_description	******
+item_dlord_torso_name	***Dragonlord's Cuirass***
+item_dlord_torso_description	******
+item_dragons_tooth_name	***Dragon's Tooth***
+item_dragons_tooth_description	***The tooth that forms the head of this pick is said to come from a dragon. At least it is true that it can crush rock without ever dulling.***
+item_elexir_name	***Elexir***
+item_elexir_description	***Restores some stamina.***
+item_ex_short_sword_name	***Ex Short Sword***
+item_ex_short_sword_description	***A sharp blade that has seen many battles.***
+item_exorcist_hands_name	***Excorcist Beads***
+item_exorcist_hands_description	***Prayer beads are important in the apparel of the exorcist. Evil spirits, daemons and even Reffim himself have reason to avoid them when possible***
+item_exorcist_helmet_name	***Exorcist Cowl***
+item_exorcist_helmet_description	***The pointy nature of this cowl represents "up", the most holy of directions***
+item_exorcist_legs_name	***Exorcist Gaiters***
+item_exorcist_legs_description	***The materials of these gaiters were carefully picked to not offend the holy but upset the wicked***
+item_exorcist_torso_name	***Exorcist Habit***
+item_exorcist_torso_description	***The holy robes of the faithful righteous***
+item_fletched_arrow_name	***Fletched Arrow***
+item_fletched_arrow_description	***Delivers reliable damage at a range. Ammunition for a bow.***
+item_flint_hatchet_name	***Flint Hatchet***
+item_flint_hatchet_description	***A hatchet for ants.***
+item_forbidden_sword_name	***Sword of the Forbiden One***
+item_forbidden_sword_description	******
+item_freefaller_hands_name	***Freefaller Gloves***
+item_freefaller_hands_description	******
+item_freefaller_helmet_name	***Freefaller Apparatus***
+item_freefaller_helmet_description	******
+item_freefaller_legs_name	***Freefaller Overall Bottoms***
+item_freefaller_legs_description	******
+item_freefaller_torso_name	***Freefaller Overall Top***
+item_freefaller_torso_description	******
+item_full_restore_name	***Mana Potion***
+item_full_restore_description	***Adds some (?) arrows to the quiver.***
+item_gada_name	***Gada Holder***
+item_gada_description	******
+item_gheavy_hands_name	***Grudaz Monstrosity Hands***
+item_gheavy_hands_description	******
+item_gheavy_helmet_name	***Grudaz Monstrosity head***
+item_gheavy_helmet_description	******
+item_gheavy_legs_name	***Grudaz Monstrosity Legs***
+item_gheavy_legs_description	******
+item_gheavy_torso_name	***Grudaz Monstrosity Torso***
+item_gheavy_torso_description	******
+item_green_mud_dye_name	***Green Mud Dye***
+item_green_mud_dye_description	******
+item_grey_grit_dye_name	***Grey Grit Dye***
+item_grey_grit_dye_description	******
+item_gsorcerer_hands_name	***Grudaz Sorcerer Gloves***
+item_gsorcerer_hands_description	***The thin gloves of a Grudaz Sorcerer***
+item_gsorcerer_helmet_name	***Grudaz Sorcerer Head***
+item_gsorcerer_helmet_description	***The warping process of a follower of Grudaz can take many different shapes. For the Grudaz Sorcerer they most likely already had an affinity for magick and imagined their brains so large and wrinkled that it manifested itself through their helmet***
+item_gsorcerer_legs_name	***Grudaz Sorcerer Boots***
+item_gsorcerer_legs_description	***It is unclear as to what these boots are supposed to resemble***
+item_gsorcerer_torso_name	***Grudaz Sorcerer Robe***
+item_gsorcerer_torso_description	***The robes of a Grudaz Sorcerer, a conjurer of chaotic magick tricks***
+item_guard_cptn_hands_name	***Uptown Sergeant Gloves***
+item_guard_cptn_hands_description	******
+item_guard_cptn_helmet_name	***Uptown Sergeant Helmet***
+item_guard_cptn_helmet_description	******
+item_guard_cptn_legs_name	***Uptown Sergeant Boots***
+item_guard_cptn_legs_description	******
+item_guard_cptn_torso_name	***Uptown Sergeant Lorica***
+item_guard_cptn_torso_description	******
+item_hair_afro_name	***Voluminous Locks***
+item_hair_afro_description	***An exotic style seldom seen in The Heights***
+item_hair_bald_name	***Complete Baldness***
+item_hair_bald_description	***No hair? No problem.***
+item_hair_bald_monk_name	***Faithful Tonsure***
+item_hair_bald_monk_description	***Many Mudmen of the cloth carry this style as a token of their devotion.***
+item_hair_color_black_name	***Hair Dye Black***
+item_hair_color_black_description	***Dye that turns hair black.***
+item_hair_color_blonde_name	***Hair Dye Blonde***
+item_hair_color_blonde_description	***Dye that turns hair blonde.***
+item_hair_color_brown_name	***Hair Dye Brown***
+item_hair_color_brown_description	***Dye that turns hair brown.***
+item_hair_crew_name	***Crew Cut***
+item_hair_crew_description	***This practical style minimizes risk of hair getting tangled while adventuring.***
+item_hair_dashing_name	***Dashing Coiffure***
+item_hair_dashing_description	***Luxurious hairstyle immaculately groomed.***
+item_hair_severe_balding_name	***Severe Balding Pattern***
+item_hair_severe_balding_description	***The mark of an experienced man.***
+item_hair_test_name	***Hairstyle Tester***
+item_hair_test_description	***Hairstyle dev test item***
+item_hair_wavy_name	***Wavy Hairdo***
+item_hair_wavy_description	***Wavy locks common among younger Mudmen.***
+item_ho_elite_sword_name	***High Order Elite Sword***
+item_ho_elite_sword_description	***Long sword of the High Order, a design originating in the days of Arolius, which has stood the test of time due to it's effective slashing abilities.***
+item_ho_judge_hammer_name	***High Justiciar's Gavel***
+item_ho_judge_hammer_description	***The Mighty Hammer of the master of the High Order, bringer of Justice, Smiter of the Guilty, Punisher of the Disorderly.***
+item_ho_judge_hands_name	***High Judiciary's Gauntlets***
+item_ho_judge_hands_description	***The High Judge Gregg needs no nickname for his gauntlets, he has plenty of titles of his own***
+item_ho_judge_helmet_name	***High Judiciary's Greathelm***
+item_ho_judge_helmet_description	***The beak's coverage of ones vision matters not when you stand on top of the brotherhood always looking down***
+item_ho_judge_legs_name	***High Judiciary's Greaves***
+item_ho_judge_legs_description	***The sheer mass of these greaves contribute greatly to the feeling of being grounded***
+item_ho_judge_torso_name	***High Judiciary's Cuirass***
+item_ho_judge_torso_description	***The medals were earned well before his own ascension as High Judiciary. Judge Gregg wears his cuirass with pride and conviction which none living can replicate***
+item_ho_praetorian_hands_name	***High Order Praetorian Gloves***
+item_ho_praetorian_hands_description	******
+item_ho_praetorian_helmet_name	***High Order Praetorian Helmet***
+item_ho_praetorian_helmet_description	******
+item_ho_praetorian_legs_name	***High Order Praetorian Boots***
+item_ho_praetorian_legs_description	******
+item_ho_praetorian_torso_name	***High Order Praetorian Torso***
+item_ho_praetorian_torso_description	******
+item_hook_dagger_name	***HookDagger***
+item_hook_dagger_description	***A sharp blade that has seen many battles.***
+item_huge_straight_sword_name	***Huge Straight Sword***
+item_huge_straight_sword_description	******
+item_kagent_hands_name	***Mystery Agent Braces***
+item_kagent_hands_description	******
+item_kagent_helmet_name	***Mystery Agent Helmet***
+item_kagent_helmet_description	******
+item_kagent_legs_name	***Mystery Agent Boots***
+item_kagent_legs_description	******
+item_kagent_torso_name	***Mystery Agent Cloak***
+item_kagent_torso_description	******
+item_katana_name	***Katana***
+item_katana_description	***It was supposed to be a straight blade, but it was bent in the tempering process.***
+item_kdragon_hands_name	***Red Dragoon Gauntlets***
+item_kdragon_hands_description	******
+item_kdragon_helmet_name	***Red Dragoon Greathelm***
+item_kdragon_helmet_description	******
+item_kdragon_legs_name	***Red Dragoon Armoured Hosen***
+item_kdragon_legs_description	******
+item_kdragon_torso_name	***Red Dragoon Boneplate***
+item_kdragon_torso_description	***Supremely tough armour fashioned from ancient bones of mythic origins.***
+item_kelite_hands_name	***Battalion Elite Vambraces***
+item_kelite_hands_description	******
+item_kelite_helmet_name	***Battalion Elite Greathelm***
+item_kelite_helmet_description	******
+item_kelite_legs_name	***Battalion Elite Greaves***
+item_kelite_legs_description	******
+item_krulks_soldier_axe_name	***Krulks Soldier Axe***
+item_krulks_soldier_axe_description	***A sturdy axe for strong men to instill fear in the weak.***
+item_krulks_soldier_sword_name	***Krulks Soldier Sword***
+item_krulks_soldier_sword_description	***A large sword curved to perfection.***
+item_large_ephiphany_bud_name	***Large Bud***
+item_large_ephiphany_bud_description	***A lot of experience is gained upon use.***
+item_leather_name	***Leather***
+item_leather_description	***A piece of leather that can be used to  upgrade certain items.***
+item_lethal_beverage_name	***Arbåga 10.2***
+item_lethal_beverage_description	***Consume at your own risk...***
+item_log_cutter_name	***Log Cutter***
+item_log_cutter_description	***A sharp blade that has seen many battles.***
+item_lsorcerer_hands_name	***Lyceum Professor Ring***
+item_lsorcerer_hands_description	******
+item_lsorcerer_helmet_name	***Lyceum Professor Mindvessel***
+item_lsorcerer_helmet_description	******
+item_mad_bull_hands_name	***Mad Bulls' Bracelets***
+item_mad_bull_hands_description	******
+item_mad_bull_helmet_name	***Mad Bulls' Helmet***
+item_mad_bull_helmet_description	******
+item_mad_bull_legs_name	***Mad Bulls' Fur Boxers***
+item_mad_bull_legs_description	******
+item_mad_bull_torso_name	***Mad Bulls' Fur Cape***
+item_mad_bull_torso_description	******
+item_mana_name	***Mana Potion***
+item_mana_description	***Adds some (?) arrows to the quiver.***
+item_master_key_name	***Master Key***
+item_master_key_description	***Opens all associated Master Locks.***
+item_medium_ephiphany_bud_name	***Medium Bud***
+item_medium_ephiphany_bud_description	***Some experience is gained upon use.***
+item_merchant_hat_name	***Merchant Hat***
+item_merchant_hat_description	******
+item_morning_pole_name	***Morning Pole***
+item_morning_pole_description	***A weapon that came about from having the head of their enemies on long sticks.***
+item_nightstick_name	***Night Holder***
+item_nightstick_description	***A sharp blade that has seen many battles.***
+item_noble_hands_name	***Merchant Gloves***
+item_noble_hands_description	******
+item_noble_helmet_name	***Merchant Helmet***
+item_noble_helmet_description	******
+item_noble_legs_name	***Merchant Boots***
+item_noble_legs_description	******
+item_noble_torso_name	***Merchant Torso***
+item_noble_torso_description	******
+item_om_elite_hands_name	***Genitrix Elite Gloves***
+item_om_elite_hands_description	******
+item_om_elite_torso_name	***Genitrix Elite Cloak***
+item_om_elite_torso_description	******
+item_ore_name	***Ore***
+item_ore_description	***A piece of ore that can be used to  upgrade certain items.***
+item_party_invite_name	***Party Invite***
+item_party_invite_description	******
+item_percy_hero_hands_name	***Percy's Rings***
+item_percy_hero_hands_description	******
+item_percy_hero_helmet_name	***Percy's Helmet***
+item_percy_hero_helmet_description	******
+item_percy_hero_legs_name	***Percy's Pants***
+item_percy_hero_legs_description	******
+item_percy_hero_torso_name	***Percy's Jacket & Cuirass***
+item_percy_hero_torso_description	******
+item_pickaxe_name	***Pickaxe***
+item_pickaxe_description	***A sharp blade that has seen many battles.***
+item_pitchfork_name	***Pitchfork***
+item_pitchfork_description	***A sharp blade that has seen many battles.***
+item_poisonous_beverage_name	***Vial of Poison***
+item_poisonous_beverage_description	***This does not really seem safe for consumption...***
+item_praetorians_halberd_name	***Praetorian’s Halberd***
+item_praetorians_halberd_description	***A halberd made to serve the commander, appropriately ornate as to not defile the dignity of the commander.***
+item_red_earth_dye_name	***Red Earth Dye***
+item_red_earth_dye_description	******
+item_ritual_sword_unused_name	***Ritual Sword (unused)***
+item_ritual_sword_unused_description	***A rugged blade. Unholy whispers linger in the air around it.***
+item_sai_name	***Sai***
+item_sai_description	***A sharp blade that has seen many battles.***
+item_salt_dye_name	***Salt Dye***
+item_salt_dye_description	******
+item_sand_dye_name	***Sand Dye***
+item_sand_dye_description	******
+item_saw_name	***Saw***
+item_saw_description	***A sharp blade that has seen many battles.***
+item_saw_v20_name	***Saw V2.0***
+item_saw_v20_description	***A sharp blade that has seen many battles.***
+item_skewer_name	***Skewer***
+item_skewer_description	***A skewer made for grilling sausages.***
+item_slave_bucket_name	***Servant Sword***
+item_slave_bucket_description	***A blade brandished by the servants of the Famished Fortress.***
+item_small_club_name	***Small Club***
+item_small_club_description	***Your  trusty bludgeon***
+item_small_ephiphany_bud_name	***Small Bud***
+item_small_ephiphany_bud_description	***A little experience is gained upon use.***
+item_spear_name	***Spear***
+item_spear_description	***Smart men poke from a healthy distance goes the adage.***
+item_starlight_blade_name	***Starlight Blade***
+item_starlight_blade_description	***A blade of otherwordly make***
+item_stone_perfect_t1_name	***Perfect Humorstone +1***
+item_stone_perfect_t1_description	***A perfectly balanced Humorstone +1***
+item_stone_perfect_t2_name	***Perfect Humorstone +2***
+item_stone_perfect_t2_description	***A perfectly balanced Humorstone +2***
+item_stone_perfect_t3_name	***Perfect Humorstone +3***
+item_stone_perfect_t3_description	***A perfectly balanced Humorstone +3***
+item_stone_perfect_t4_name	***Perfect Humorstone +4***
+item_stone_perfect_t4_description	***A perfectly balanced Humorstone +4***
+item_stone_perfect_t5_name	***Perfect Humorstone +5***
+item_stone_perfect_t5_description	***A perfectly balanced Humorstone +5***
+item_stone_perfect_t6_name	***Perfect Humorstone +6***
+item_stone_perfect_t6_description	***A perfectly balanced Humorstone +6***
+item_throwaxe_name	***Axe***
+item_throwaxe_description	***You throw this***
+item_unknown_name	***404***
+item_unknown_description	***item not found***
+item_very_normal_sword_name	***Very Normal Sword***
+item_very_normal_sword_description	***A sharp blade that has seen many battles.***
+item_white_marble_dye_name	***White Marble Dye***
+item_white_marble_dye_description	******
+item_wizard_book_name	***Tome***
+item_wizard_book_description	******
+item_wizard_hands_name	***Wizard Gloves***
+item_wizard_hands_description	******
+item_wizard_hat_name	***Wizard Hat***
+item_wizard_hat_description	******
+item_wizard_helmet_name	***Wizard Helmet***
+item_wizard_helmet_description	******
+item_wizard_legs_name	***Wizard Boots***
+item_wizard_legs_description	******
+item_wizard_torso_name	***Wizard Robes***
+item_wizard_torso_description	******
+item_yellow_dust_dye_name	***Yellow Dust Dye***
+item_yellow_dust_dye_description	******
+item_zweihander_name	***Zweihander***
+item_zweihander_description	******
+item_escape_rope_name	***Escape Rope***
+item_escape_rope_description	******
+item_halberd_name	***Spaxe***
+item_halberd_description	***A light weitht spear with a blade effective for both stabbing and slashing.***
+item_lsorcerer_legs_name	***Lyceum Professor Boots***
+item_lsorcerer_legs_description	******
+item_lsorcerer_torso_name	***Lyceum Professor Robe***
+item_lsorcerer_torso_description	***The Lyceum Professors are a secretive coterie of intellectuals. A society gatekept by the Pair Review process, few are privy to their doings.***
+item_bones_arm_left_name	***Bones - Left Arm***
+item_bones_arm_left_description	***The humerus, ulna and radius bones of a fiendish left arm***
+item_bones_arm_right_name	***Bones - Right Arm***
+item_bones_arm_right_description	***The humerus, ulna and radius bones of a fiendish right arm***
+item_bones_leg_left_name	***Bones - Left Leg***
+item_bones_leg_left_description	***The femur, fibula and tibia and radius bones of a fiendish left leg***
+item_bones_leg_right_name	***Bones - Right Leg***
+item_bones_leg_right_description	***The femur, fibula and tibia and radius bones of a fiendish right leg***
+item_bones_skull_name	***Fiendish Skull***
+item_bones_skull_description	***The cranium of a fiendish looking creature***
+item_bogdweller_heavy_shield_name	***Spiky Shield***
+item_bogdweller_heavy_shield_description	***Crude plate often used as a weapon, but you can't figure out how you would use it  as one.***
+item_root_name	***Mangrove Root***
+item_root_description	***(TRASH, DISCARD THIS) A sturdy and flexible root. It is filled with moisture and is giving off an earthy smell***
+item_faegickal_dust_name	***Faegickal Dust***
+item_faegickal_dust_description	***(TRASH, DISCARD THIS) Colourfull dust, constantly changing between glowing and pastel colours***
+item_key_hoc_food_storage_name	***Food Storage Key***
+item_key_hoc_food_storage_description	***Key to the food storage.***
+item_key_high_fortress_name	***Key to HO Fortress***
+item_key_high_fortress_description	***Key to High Order Fortress.***
+item_key_high_fortress_bridge_name	***Key to the Bridge***
+item_key_high_fortress_bridge_description	***Key to High Order Fortress bridge.***
+item_key_high_fortress_judge_name	***Judge's Key***
+item_key_high_fortress_judge_description	***Judge's Secret Key.***
+item_key_high_fortress_top_tower_name	***Key to the Top Tower***
+item_key_high_fortress_top_tower_description	***Key to High Order Fortress top tower.***
+item_key_weedkiller_name	***Jar of Toxic Sludge***
+item_key_weedkiller_description	***There's plant residue smeared all over it***
+item_base_burlap_brown_name	***Deprived Base***
+item_base_burlap_brown_description	******
+item_seed_quest_name	***Large Hairy Nut***
+item_seed_quest_description	***Its bristling with life!***
+item_key_gyard_catacombs_description	***A quite large key, stained with dirt and scratches from reckless usage***
+item_key_rf_prison_warden_name	***Warden's Key***
+item_key_rf_prison_warden_description	***A key made of polished metal. It carries a putrid smell***
+item_key_prison_warden_name	***Warden's Key***
+item_key_prison_warden_description	***Key to Prison Warden's Bridge.***
+item_rc_knight_spear_name	***Red Crown Knight Spear***
+item_rc_knight_spear_description	***As with most of the heraldry and symbolism of the Redcrown knights, the old faith in The Smoking Hot Babe is still discernible in this <gradient="Gradient_Attribute_Phlegmatic">Phlegmatic</gradient> weapon's arrow-like design.***
+item_key_gyard_boss_name	***Altar Shrine Key***
+item_key_gyard_boss_description	***A Key to escape the boss area.***
+item_krulk_hands_name	***HO Knight Gloves***
+item_krulk_hands_description	******
+item_krulk_helmet_name	***HO Knight Helmet***
+item_krulk_helmet_description	******
+item_krulk_legs_name	***HO Knight Boots***
+item_krulk_legs_description	******
+item_krulk_torso_name	***HO Knight Torso***
+item_krulk_torso_description	******
+item_key_rc_grode_rider_name	***Redcrown Gate Key***
+item_key_rc_grode_rider_description	***This ought never to fall into the hands of a Redfin.***
+# pairs=1535

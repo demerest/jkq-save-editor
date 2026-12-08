@@ -83,7 +83,37 @@ verifying that a decoded save matches what the running game actually shows.
 | `toklist -Text <klass>` | all ItemTokens of a class |
 | `objs -Addr <klass>` | all objects of a class |
 | `livedetect -Addr <klass>` | which instances mutate (live detection) |
+| `findtext -Text <s>` | resolve a UTF-16 hit occurring *anywhere* in a string back to its MonoString |
+| `str -Text <addr[,addr]>` | print MonoStrings verbatim (any characters, not just `[a-z0-9_.-]`) |
+| `locdump [-Text item_]` | **dump the localization table** as `key<TAB>value` pairs |
 | `setamt -Text item_x -Len N -Value <klass>` | **writes** Amount on every copy |
 | `setsave -Addr <klass> -Text <hexoff> -Len N` | **writes** an int field on every SaveFile copy |
 
 All writes need the process opened with `PROCESS_VM_WRITE` (already set in the script).
+
+## Localization table (display names)
+
+Measured 2026-12-08. `Nexile.JKQuest.LocalizationManager` holds two static
+`Dictionary<string,string>` fields (`fallback`, `lookup`) and exposes `GetLocalizedString(string)`.
+The entries are stored as an array of 24-byte records:
+
+```
+[key MonoString*][value MonoString*][i32 hash][i32 -1]
+```
+
+Keys are `item_<stem>_name` / `item_<stem>_description`; values are the display text, rich-text
+tags and all (`***Perfect Humorstone +1***`, `<i>…</i>`, `<gradient=…>`). 1535 pairs were
+harvested from a loaded game (778 names, 757 descriptions).
+
+Two traps worth remembering:
+
+- **`TryMonoString` is id-only.** It validates characters against `[a-z0-9_.-]`, so it returns
+  null for every display name. Read text with `ReadStr` / the `str` action instead.
+- **The table key is not always the save id.** `item_coffeewithsugar` is keyed `item_coffee`,
+  `item_cigarettepack` is `item_cigpack`, `item_gunmachine` is `item_machinegun`, `item_bow` is
+  `item_starterbow`, and the five crown ids carry an `_hat` suffix the table does not.
+  `analysis/namecat.mjs` holds the alias table; everything else joins after stripping `item_`,
+  the `_name`/`_description` suffix and all underscores.
+
+Harvest → join is `locdump` → `analysis/namecat.mjs` → `data/item_names.txt`, and
+`jkq_edit.mjs list <save> --names` prints a name column.
