@@ -133,5 +133,6 @@ docs/
 ## Status
 
 Verified against the 2026-12-08 save: all 247 decoded stack amounts matched the live inventory,
-and `add` was load-tested in game (`item_stoneperfectt1` at 99 appeared as "Perfect Humorstone
-+1"). `convert` is implemented but has not had its own in-game load test.
+`add` was load-tested in game (`item_stoneperfectt1` at 99 appeared as "Perfect Humorstone
++1"), and `convert` was confirmed in game the same day — the retargeted record loaded and
+showed up as the new item.

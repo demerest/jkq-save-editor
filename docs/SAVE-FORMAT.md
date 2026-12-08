@@ -75,6 +75,11 @@ node jkq_edit.mjs convert "<save>" <old_id> <new_id> [amount]
 `add item_stonecoldt6 item_stoneperfectt1 99` loaded fine and the inventory showed
 **"Perfect Humorstone +1" x 99**; the list went 267 -> 268 records.
 
+`convert` was confirmed in game on the same day: the retargeted record loaded and appeared as the
+new item, with the donor gone. Converting cannot hit the duplicate-identity trap below, because
+the record is *replaced* rather than copied — the save still holds exactly one record per
+`InstanceId`, so the donor's guid can be kept.
+
 Two rules learned the hard way:
 
 1. **The clone must get a fresh `InstanceId`.** Reusing the donor's 16-byte guid makes the game
