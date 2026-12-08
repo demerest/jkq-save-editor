@@ -54,7 +54,7 @@ function readRecord(p, o) {
   let q = o + 1 + len + 16;
   if (q + 4 > p.length) return null;
   const b0 = p[q++], amount = p[q++], level = p[q++], isWeapon = p[q++];
-  const amountOffset = q - 1;
+  const amountOffset = q - 3;                                  // idStart + len + 17
   const indexOffset = q + (isWeapon ? 2 : 0);
   const index = p.readInt32LE(indexOffset);
   q += isWeapon ? 2 + 4 + 1 + 4 + 4 + 1 : 4 + 4 + 1;

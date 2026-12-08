@@ -57,7 +57,13 @@ Byte pairs are mirrored around the payload centre, so the transform is fully rev
 ```
 
 - The item id is plain ASCII with a length prefix.
-- **`AMOUNT` is one byte at `idStart + len + 17`** (0–255 hard cap).
+- **`AMOUNT` is one byte at `idStart + len + 17`** (0–255 hard cap). The four fixed bytes after the
+  guid go `b0`, `amount`, `level`, `isWeapon` — in that order.
+- **Being two bytes off lands on `isWeapon`, not on a harmless field.** A non-zero `isWeapon` makes
+  the reader consume 16 trailing bytes instead of 9, so every later record desynchronises and the
+  whole list stops parsing. This happened once (an `amountOffset` of `q-1` instead of `q-3` in a
+  `set` implementation): the write looked fine and the file still had a valid MD5, but it no longer
+  parsed. Verify an edit by re-reading the file, not by trusting the checksum.
 - Ids are not restricted to `[a-z0-9_]` — `item_reinforced thread +1` contains a space and a
   `+`, so a narrow charset filter silently truncates the record walk. Printable ASCII is the
   correct test.
