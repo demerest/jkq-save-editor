@@ -4,6 +4,7 @@
 *.dat.orig
 *.bak
 *.orig
+*.before-restore
 
 # scratch output from the live harness / analysis scripts
 live_items.txt
@@ -13,3 +14,8 @@ save_list.txt
 savefiles.txt
 
 node_modules/
+
+# .NET build output (the exe is attached to a release, not committed)
+[Bb]in/
+[Oo]bj/
+gui/dist/

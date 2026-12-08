@@ -89,6 +89,34 @@ because the table uses different words: `item_coffeewithsugar` is keyed `item_co
 ("Coffee with Sugar"), `item_bow` is `item_starterbow`, and the crown ids drop a `_hat` suffix.
 Those aliases and the reasoning behind each are in `analysis/namecat.mjs`.
 
+## GUI (Windows, single exe)
+
+`gui/JkqSaveEditor` is a WinForms front end that reads the format directly — no Node, no runtime
+install. The item-name table is embedded, so one file is the whole tool. Download
+`JkqSaveEditor.exe` from the [releases page](../../releases) or build it below.
+
+- finds the newest save under `%USERPROFILE%\AppData\LocalLow\Nexile\JKQ\Saves` on startup
+- item list with in-game names, editable amounts, search by name or id
+- "Add item..." from the full 766-id catalog (clones a record with a fresh `InstanceId`)
+- warns loudly while `JKQ.exe` is running, because the game rewrites the save on exit
+- writes `<save>.bak`, then re-reads the file it just wrote and refuses to report success if the
+  list no longer parses
+
+```bat
+dotnet publish gui\JkqSaveEditor\JkqSaveEditor.csproj -c Release -r win-x64 ^
+  --self-contained true -p:PublishSingleFile=true ^
+  -p:EnableCompressionInSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -o gui\dist
+```
+
+The same binary has headless modes, which is how it is tested without clicking anything:
+
+```bat
+JkqSaveEditor.exe --selftest "<save>"                  :: must report roundtrip_identical=True
+JkqSaveEditor.exe --uismoke "<save>"                   :: builds the window, loads rows, exits
+JkqSaveEditor.exe --set  <in> <out> <item_id> <amount> :: byte-identical to jkq_edit.mjs set
+JkqSaveEditor.exe --add  <in> <out> <item_id> <amount> :: same clone rule as jkq_edit.mjs add
+```
+
 ## How it works
 
 ```
@@ -111,6 +139,7 @@ Full write-up, including the two rules that were learned the hard way (a clone n
 ```
 jkq_edit.mjs            main editor (list / map / parse / set / convert / add)
 jkq_save.mjs            decode, encode, string search
+gui/JkqSaveEditor/      WinForms front end (single-file exe, self-contained)
 analysis/
   parse.mjs             walk the item list with framing diagnostics
   fit_records.mjs       derive per-record framing by lining a save up against a live dump
@@ -165,3 +194,7 @@ Verified against the 2026-12-08 save: all 247 decoded stack amounts matched the 
 `add` was load-tested in game (`item_stoneperfectt1` at 99 appeared as "Perfect Humorstone
 +1"), and `convert` was confirmed in game the same day — the retargeted record loaded and
 showed up as the new item.
+
+`set` had a two-byte-off bug until 2026-12-08: it wrote the `isWeapon` byte instead of the amount,
+which silently broke the record walk. Fixed; `set` now writes the same byte `add` and `convert`
+use, and its output is byte-identical to the GUI's `--set`.
