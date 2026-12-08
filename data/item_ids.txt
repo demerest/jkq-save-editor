@@ -1,0 +1,770 @@
+# Jump King Quest item ids (captured from the running game, 2026-12-07)
+# 766 ids; 247 present in this save
+# usage: node jkq_edit.mjs set "<save>.dat" <item_id> <0..255>
+#
+item_alckemisthands
+item_alckemisthelmet
+item_alckemistlegs
+item_alckemisttorso
+item_alloy
+item_ankinghands
+item_ankinghelmet
+item_ankinglegs
+item_ankingtorso
+item_aofatehands
+item_aofatehandsreplica
+item_aofatehat
+item_aofatehelmet
+item_aofatehelmetreplica
+item_aofatelegs
+item_aofatelegsreplica
+item_aofatetorso
+item_aofatetorsoreplica
+item_archerhands
+item_archerhelmet
+item_archerlegs
+item_archertorso
+item_arrow	owned=255
+item_arrowpremium
+item_axe	owned=1
+item_axeelite
+item_axeswatter	owned=1
+item_babeessence	owned=16
+item_baldingstar	owned=1
+item_banditbow	owned=1
+item_banditfalchion	owned=1
+item_barbarianhands
+item_barbarianhelmet	owned=1
+item_barbarianlegs	owned=1
+item_barbarianscimitar
+item_barbarianscimitarspin
+item_barbariantorso
+item_base_barbarianred
+item_base_burlapbrown
+item_base_chainmail_bronze
+item_base_chainmail_default	owned=1
+item_base_chainmail_gold
+item_base_chainmail_silver
+item_base_furblack
+item_base_heroyellow
+item_base_mummer
+item_base_rangergreen	owned=1
+item_base_roguebeige
+item_base_wizardblack
+item_bastardsword
+item_battleaxe	owned=1
+item_beastclub	owned=1
+item_bellmanhat
+item_bellmanlegs
+item_bellmantorso
+item_bident
+item_birdherohands
+item_birdherohelmet
+item_birdherolegs
+item_birdherotorso
+item_birdpick
+item_bludgeon
+item_blueclaydye
+item_bogdweller
+item_bogdwellerheavyshield
+item_bogmandepravedhands
+item_bogmandepravedhelmet
+item_bogmandepravedlegs
+item_bogmandepravedtorso	owned=1
+item_bogmangravediggerhands
+item_bogmangravediggerhelmet	owned=1
+item_bogmangravediggerlegs	owned=1
+item_bogmangravediggertorso
+item_bogmanhands	owned=1
+item_bogmanheavyhands	owned=1
+item_bogmanheavyhelmet
+item_bogmanheavylegs
+item_bogmanheavytorso	owned=1
+item_bogmanhelmet	owned=1
+item_bogmanlegs	owned=1
+item_bogmanthrowerhelmet
+item_bogmantorso	owned=1
+item_bogoclub	owned=1
+item_bolt	owned=255
+item_boltpremium
+item_bones
+item_bow	owned=1
+item_boxinggloves	owned=1
+item_bozodagger	owned=1
+item_buckler	owned=1
+item_cap	owned=1
+item_category_all
+item_category_armor
+item_category_emotes
+item_category_items
+item_category_keys
+item_category_materials
+item_category_weapons
+item_cflabhands
+item_cflabhelmet
+item_cflablegs
+item_cflabtorso
+item_chaosflail	owned=1
+item_cigar	owned=1
+item_cigarette
+item_cigarettepack	owned=35
+item_cigg_butt
+item_claws
+item_claymore	owned=1
+item_coal_bandit
+item_coal_dbk
+item_coal_gy
+item_coaldye
+item_coffeewithsugar	owned=200
+item_cookedchicken
+item_cookedfrog	owned=3
+item_copyofbond	owned=1
+item_crossbow
+item_crossbownormal
+item_crown_armabogginlegend_hat
+item_crown_curseking_hat
+item_crown_jumpkingpt_hat
+item_crown_phantomking_hat
+item_crown_skeletonlordultra_hat
+item_crystalizedinsight
+item_dagger
+item_daggerrob	owned=1
+item_darksoildye
+item_demonfleshhands
+item_demonfleshhelmet
+item_demonfleshlegs
+item_demonfleshtorso
+item_demonhunterhands
+item_demonhunterhat
+item_demonhunterhelmet
+item_demonhunterlegs
+item_demonhuntertorso
+item_deprivedhelmet
+item_dfacolytehands
+item_dfacolytehelmet
+item_dfacolytelegs
+item_dfacolytetorso
+item_dfcrossbow	owned=1
+item_dfflail	owned=1
+item_dfgimphands	owned=1
+item_dfgimphelmet	owned=1
+item_dfgimplegs	owned=1
+item_dfgimptorso	owned=1
+item_dfheavyhands
+item_dfheavyhelmet
+item_dfheavylegs
+item_dfheavytorso
+item_dfinitiatehands
+item_dfinitiatehelmet
+item_dfinitiatelegs
+item_dfinitiatemace
+item_dfinitiatetorso
+item_dfpriesthands
+item_dfpriesthelmet
+item_dfpriestlegs
+item_dfpriestsickleanddagger	owned=1
+item_dfpriesttorso
+item_dlordhands
+item_dlordhelmet
+item_dlordlegs
+item_dlordtorso
+item_dragonstooth
+item_elexir
+item_elitedagger	owned=1
+item_emoaihands
+item_emoaihelmet	owned=1
+item_emoailegs
+item_emoaitorso
+item_emoteapplause	owned=1
+item_emoteass	owned=1
+item_emotebreakdance	owned=1
+item_emotebro	owned=1
+item_emotedance
+item_emotedancefrog	owned=1
+item_emotedonald	owned=1
+item_emotedustoff	owned=1
+item_emotefacepalm
+item_emotefight	owned=1
+item_emotefist	owned=1
+item_emoteflex1
+item_emoteflex2	owned=1
+item_emoteflex3	owned=1
+item_emotefollowme	owned=1
+item_emoteguldgnom	owned=1
+item_emotehandsup	owned=1
+item_emotehappy	owned=1
+item_emoteheadscratch
+item_emotehello	owned=1
+item_emotehostile	owned=1
+item_emoteimpatient	owned=1
+item_emotekneel
+item_emotelaugh	owned=1
+item_emotelay	owned=1
+item_emotelayside	owned=1
+item_emoteloser
+item_emotenails	owned=1
+item_emoteook
+item_emotepet	owned=1
+item_emotepin	owned=1
+item_emotepointdown	owned=1
+item_emotepointforward	owned=1
+item_emotepointself	owned=1
+item_emotepointup	owned=1
+item_emoteponder	owned=1
+item_emotepray	owned=1
+item_emoteproposition	owned=1
+item_emotequestionidk
+item_emoterefuse	owned=1
+item_emoterelax	owned=1
+item_emoterfbanditcelebrate
+item_emoterfbanditsit	owned=1
+item_emotesalute	owned=1
+item_emotesenin	owned=1
+item_emoteshakefist	owned=1
+item_emoteshrug
+item_emotesitcanon
+item_emotesnap	owned=1
+item_emotesnapback	owned=1
+item_emotespy	owned=1
+item_emotesulk
+item_emotetantrum
+item_emotetaunt	owned=1
+item_emotethumbsdown
+item_emotethumbsup
+item_emotevictory
+item_emoteworm	owned=1
+item_emoteyawn
+item_escaperope
+item_exorcisthands
+item_exorcisthelmet
+item_exorcistlegs
+item_exorcisttorso
+item_exshortsword
+item_fairymagehands	owned=1
+item_fairymagehelmet	owned=1
+item_fairymagelegs	owned=1
+item_fairymagetorso	owned=1
+item_fatblackcleaver	owned=1
+item_fatblackhands
+item_fatblackhelmet
+item_fatblacklegs
+item_fatblacktorso
+item_fatdonhat	owned=1
+item_fattycutlery
+item_fattyspear
+item_fletchedarrow
+item_flinthatchet
+item_forbiddensword
+item_freefallerhands
+item_freefallerhelmet
+item_freefallerlegs
+item_freefallertorso
+item_froghathat
+item_frogkinghands
+item_frogkinghelmet
+item_frogkinglegs
+item_frogkingtorso
+item_froglance	owned=1
+item_frogsword
+item_fslavehands	owned=1
+item_fslavehat
+item_fslavelegs	owned=1
+item_fslavetorsovar1	owned=1
+item_fslavetorsovar2
+item_fullrestore
+item_gada
+item_gallanthands	owned=1
+item_gallanthelmet	owned=1
+item_gallantlegs	owned=1
+item_gallanttorso	owned=1
+item_gchampionhands
+item_gchampionhelmet
+item_gchampionlegs
+item_gchampiontorso
+item_gcultisthands	owned=1
+item_gcultisthelmet	owned=1
+item_gcultistlegs	owned=1
+item_gcultisttorso	owned=1
+item_generalssabre	owned=1
+item_ggoonhands
+item_ggoonhelmet
+item_ggoonlegs
+item_ggoontorso
+item_gheavyhands
+item_gheavyhelmet
+item_gheavylegs
+item_gheavytorso
+item_giantbone	owned=1
+item_giantringtorso
+item_giganticcrystalizedinsight
+item_gimpwheel
+item_gladiatorhands	owned=1
+item_gladiatorhelmet	owned=1
+item_gladiatorlegs	owned=1
+item_gladiatortorso	owned=1
+item_gladius	owned=1
+item_gnoddrickhands	owned=1
+item_gnoddrickhelmet
+item_gnoddricklegs	owned=1
+item_gnoddricktorso
+item_gnodrickladle	owned=1
+item_gnoscomegildedscutum
+item_gnoscomehalberd	owned=1
+item_goldfroghands
+item_goldfroghelmet
+item_goldfroglegs
+item_goldfrogtorso
+item_goldskelehands
+item_goldskelehelmet
+item_goldskelelegs
+item_goldskeletorso
+item_goodstick	owned=1
+item_greatmace	owned=1
+item_greenmuddye
+item_greygritdye
+item_grudazcultistsword
+item_grudazgoonflail	owned=1
+item_gsorcererhands
+item_gsorcererhelmet
+item_gsorcererlegs
+item_gsorcerertorso
+item_guardcptnhands
+item_guardcptnhelmet
+item_guardcptnlegs
+item_guardcptntorso
+item_gunbigiron	owned=1
+item_gungangsta	owned=1
+item_gunmachine	owned=1
+item_gunrifle	owned=1
+item_hair_afro
+item_hair_bald
+item_hair_baldmonk
+item_hair_crew
+item_hair_dashing
+item_hair_severebalding
+item_hair_wavy
+item_haircolor_black
+item_haircolor_blonde
+item_haircolor_brown
+item_hairtest
+item_halberd
+item_herohands
+item_herohelmet
+item_herolegs
+item_herotorso
+item_hmsceptre
+item_hocrossbow
+item_hoelite_gnoscomehands
+item_hoelite_gnoscomehat
+item_hoelite_gnoscomelegs
+item_hoelite_gnoscometorso
+item_hoelitehands
+item_hoelitehelmet
+item_hoelitelegs
+item_hoeliteshield
+item_hoelitesword
+item_hoelitetorso
+item_hojudgehammer
+item_hojudgehands
+item_hojudgehandsreplica
+item_hojudgehelmet
+item_hojudgehelmetreplica
+item_hojudgelegs
+item_hojudgelegsreplica
+item_hojudgetorso
+item_hojudgetorsoreplica
+item_hoknife	owned=1
+item_hoknighthands
+item_hoknighthelmet
+item_hoknightlegs
+item_hoknighttorso
+item_holywater	owned=1
+item_hookdagger
+item_hoparmashield	owned=1
+item_hopraetorianhands
+item_hopraetorianhelmet
+item_hopraetorianlegs
+item_hopraetoriantorso
+item_horambohands
+item_horambohelmet	owned=1
+item_horambolegs	owned=1
+item_horambotorso	owned=1
+item_horecruithands
+item_horecruithelmet
+item_horecruitlegs	owned=1
+item_horecruittorso
+item_hoscutum	owned=1
+item_hosword
+item_hotdog	owned=1
+item_howarhammer
+item_hozweihander	owned=1
+item_hugestraightsword
+item_humoralslop	owned=15
+item_ironguardhands	owned=1
+item_ironguardhelmet	owned=1
+item_ironguardlegs	owned=1
+item_ironguardtorso	owned=1
+item_jailguardshield	owned=1
+item_jailguardtorturespear
+item_jailmetalpipe
+item_jesterhelmet
+item_jesterlegs
+item_jestertorso
+item_judgegavel	owned=1
+item_kagenthands
+item_kagenthelmet
+item_kagentlegs
+item_kagenttorso
+item_kassassinhands
+item_kassassinhelmet
+item_kassassinlegs
+item_kassassintorso
+item_katana
+item_kdragonhands
+item_kdragonhelmet
+item_kdragonlegs
+item_kdragontorso
+item_kelitehands
+item_kelitehelmet
+item_kelitelegs
+item_kelitetorso
+item_key_bogshallows_pitshortcut
+item_key_cocka
+item_key_demonbaronkeep_shortcut	owned=1
+item_key_fattykeep_kitchen	owned=1
+item_key_fattykeep_precipicetower
+item_key_flybossman
+item_key_frogrider
+item_key_fungalvillage
+item_key_gnoscome
+item_key_gurgletower	owned=1
+item_key_gyard_boss
+item_key_gyard_catacombs
+item_key_gyshortcut
+item_key_highfortress
+item_key_highfortressbridge
+item_key_highfortressjudge
+item_key_highfortresstoptower
+item_key_hocampsewer	owned=1
+item_key_hocampstorage	owned=1
+item_key_hocamptower
+item_key_hocfoodstorage
+item_key_lowerrcsortcut
+item_key_midgetcell
+item_key_prisonwarden
+item_key_ptkeep
+item_key_ptpipes	owned=1
+item_key_rangerwoods
+item_key_rcgroderider
+item_key_rclowcave
+item_key_rclowoldruins
+item_key_rfprison_entrance
+item_key_rfprison_guard
+item_key_rfprison_warden
+item_key_ronny
+item_key_sewerexit
+item_key_sewersecret	owned=1
+item_key_treehouseboss
+item_key_treehouseroute
+item_key_treeruinboss
+item_key_unknown
+item_key_weedkiller
+item_kiteshield	owned=1
+item_knightsflail	owned=1
+item_knightshield	owned=1
+item_krulkhands
+item_krulkhandsreplica
+item_krulkhelmet
+item_krulkhelmetreplica
+item_krulklegs
+item_krulklegsreplica
+item_krulkssoldieraxe
+item_krulkssoldiersword
+item_krulkswordaxedual	owned=1
+item_krulktorso
+item_krulktorsoreplica
+item_ksoldierhands	owned=1
+item_ksoldierhelmet	owned=1
+item_ksoldierlegs	owned=1
+item_ksoldiertorso	owned=1
+item_kushwarriorhands	owned=1
+item_kushwarriorhat	owned=1
+item_kushwarriorhelmet	owned=1
+item_kushwarriorlegs	owned=1
+item_kushwarriortorso	owned=1
+item_lantern	owned=1
+item_largecrystalizedinsight	owned=2
+item_largeephiphanybud
+item_leather
+item_leathershield	owned=1
+item_lessercrystalizedinsight
+item_lethalbeverage
+item_logcutter
+item_lordfatcrossbow	owned=1
+item_lsorcererhands
+item_lsorcererhelmet
+item_lsorcererlegs
+item_lsorcerertorso
+item_luckherohands	owned=1
+item_luckherohelmet	owned=1
+item_luckherolegs	owned=1
+item_luckherotorso	owned=1
+item_madbullhands
+item_madbullhelmet
+item_madbulllegs
+item_madbulltorso
+item_mana
+item_marblepouch	owned=3
+item_mariosword
+item_massivecrystalizedinsight	owned=1
+item_masterkey
+item_mcschickenshield	owned=1
+item_mcschickenspear	owned=1
+item_meathammer
+item_mediumephiphanybud
+item_merchanthat
+item_microcrystalizedinsight	owned=9
+item_monkhands
+item_monkhelmet
+item_monklegs
+item_monkstick
+item_monktorso
+item_morningpole
+item_morningstar	owned=1
+item_mudoile	owned=1
+item_mummerflail
+item_mummerhands
+item_mummerhelmet
+item_mummerlegs
+item_mummertorso
+item_nazgulsword
+item_nightstick
+item_noblehands
+item_noblehelmet
+item_noblelegs
+item_nobletorso
+item_note_doubt_gy_crypt	owned=1
+item_note_doubt_gy_lux	owned=1
+item_note_frogking_endofquest
+item_note_frogking_leavingmgrove
+item_note_frogking_proofofassistance
+item_note_percygyarderrand	owned=1
+item_note_percyoldtownbridge
+item_note_percyprisonlatrine	owned=1
+item_noteboggeddoubtbogshallows
+item_notehomangrove	owned=1
+item_noteonion
+item_notetoclandestine
+item_odachi	owned=1
+item_ogkinghands	owned=1
+item_ogkinghelmet	owned=1
+item_ogkinglegs	owned=1
+item_ogkingtorso	owned=1
+item_oinkocurvedsword	owned=1
+item_oinkohands
+item_oinkohelmet	owned=1
+item_oinkolegs
+item_oinkotorso	owned=1
+item_omelitehands
+item_omelitetorso
+item_omknighthands
+item_omknighthelmet
+item_omknightlegs
+item_omknighttorso
+item_onionfathands
+item_onionfathelmet
+item_onionfatlegs
+item_onionfattorso
+item_ore
+item_otbandithands	owned=1
+item_otbandithat	owned=1
+item_otbandithelmet	owned=1
+item_otbandithunterhat
+item_otbanditlegs	owned=1
+item_otbandittorso	owned=1
+item_otbow
+item_partyinvite
+item_percyherohands
+item_percyherohandsreplica
+item_percyherohelmet
+item_percyherohelmetreplica
+item_percyherolegs
+item_percyherolegsreplica
+item_percyherotorso
+item_percyherotorsoreplica
+item_percyrapier
+item_percysimplerapier
+item_pickaxe
+item_pitchfork
+item_pjailguardhands
+item_pjailguardhelmet
+item_pjailguardlegs
+item_pjailguardtorso
+item_pjailwardenhands
+item_pjailwardenhelmet
+item_pjailwardenlegs
+item_pjailwardentorso
+item_plankshield
+item_poisonousbeverage
+item_potlidshield	owned=1
+item_praetorianshalberd
+item_rangerelitehands	owned=1
+item_rangerelitehelmet	owned=1
+item_rangerelitelegs	owned=1
+item_rangerelitetorso	owned=1
+item_rangerhands
+item_rangerhat
+item_rangerhelmet
+item_rangerlegs
+item_rangertorso
+item_rapier	owned=1
+item_ratclub
+item_ratpipe
+item_rawchicken
+item_rawfrog
+item_rchorn	owned=1
+item_rcknightblackhands	owned=1
+item_rcknightblackhelmet
+item_rcknightblacklegs
+item_rcknightblacktorso
+item_rcknighthands
+item_rcknighthelmet
+item_rcknightlegs
+item_rcknightspear
+item_rcknighttorso
+item_rcrownshield
+item_rcrownspear	owned=1
+item_rcrownsword
+item_rcrownswordblack	owned=1
+item_redearthdye
+item_reffimseye	owned=1
+item_resetboss
+item_respawntrigger
+item_rfbanditdoubleaxe	owned=1
+item_rfbandithands
+item_rfbandithelmet
+item_rfbanditlegs
+item_rfbandittorso
+item_ritualswordunused
+item_robbhands
+item_robbhelmet
+item_robblegs
+item_robbow	owned=1
+item_robbtorso
+item_roguehands
+item_roguehelmet
+item_roguelegs
+item_roguetorso
+item_root
+item_roundshield
+item_rustykey
+item_sai
+item_saltdye
+item_sanddye
+item_saw
+item_scimitar	owned=1
+item_scythe
+item_scythereaper	owned=1
+item_seedquest
+item_seedquest_helmet
+item_seedquest_legs
+item_seedquest_torso
+item_sergnoddrickhands
+item_sergnoddrickhelmet
+item_sergnoddricklegs
+item_sergnoddricktorso
+item_shortbow	owned=1
+item_sidesword	owned=1
+item_skeletonaxe
+item_skewer
+item_slavebucket
+item_slavesword
+item_slingshot	owned=1
+item_slug	owned=255
+item_slugcheap	owned=255
+item_slugpremium
+item_smallclub
+item_smallcrystalizedinsight
+item_smallephiphanybud
+item_smallheatershield	owned=1
+item_sort_label
+item_sort_mode_buy_price
+item_sort_mode_level
+item_sort_mode_sell_price
+item_sort_mode_type
+item_sort_mode_usage
+item_sort_mode_weight
+item_spade	owned=1
+item_spear
+item_spoon
+item_starlightblade
+item_starterbow
+item_stonecoldt1	owned=1
+item_stonecoldt2	owned=1
+item_stonecoldt3	owned=3
+item_stonecoldt4	owned=5
+item_stonecoldt5	owned=2
+item_stonecoldt6
+item_stonedryt1	owned=2
+item_stonedryt2	owned=1
+item_stonedryt3	owned=7
+item_stonedryt4	owned=5
+item_stonedryt5	owned=2
+item_stonedryt6
+item_stonehott1	owned=6
+item_stonehott2	owned=3
+item_stonehott3	owned=3
+item_stonehott4	owned=7
+item_stonehott5	owned=1
+item_stonehott6	owned=1
+item_stoneperfectt1
+item_stoneperfectt2
+item_stoneperfectt3
+item_stoneperfectt4
+item_stoneperfectt5
+item_stoneperfectt6
+item_stonewett1	owned=9
+item_stonewett2	owned=6
+item_stonewett3	owned=8
+item_stonewett4	owned=5
+item_stonewett5	owned=4
+item_stonewett6	owned=4
+item_sunglasseshelmet
+item_taristohands
+item_taristohelmet
+item_taristolegs
+item_taristotorso
+item_throwaxe
+item_tinycrystalizedinsight
+item_torch	owned=1
+item_tourneyshield
+item_trollsironsword	owned=1
+item_udisciplehelmet	owned=1
+item_udisciplelegs
+item_udiscipletorso
+item_ultragsword	owned=1
+item_uniquekey
+item_unknown
+item_urukcutta	owned=1
+item_verynormalsword
+item_wardenwhip	owned=1
+item_warhammer	owned=1
+item_wdagger
+item_whitemarbledye
+item_wizardbook
+item_wizardhands
+item_wizardhat
+item_wizardhelmet
+item_wizardlegs
+item_wizardtorso
+item_wool_orange
+item_wool_purple
+item_wool_yellow	owned=1
+item_wpn_rcrownhalberd	owned=1
+item_yellowdustdye
+item_zanzibarthands
+item_zanzibarthelmet
+item_zanzibartlegs
+item_zanzibartsword
+item_zanzibarttorso
+item_zweihander

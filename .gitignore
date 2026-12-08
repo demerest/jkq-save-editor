@@ -1,0 +1,15 @@
+# save files and their backups - never commit these
+*.dat
+*.dat.bak
+*.dat.orig
+*.bak
+*.orig
+
+# scratch output from the live harness / analysis scripts
+live_items.txt
+live_now.txt
+live_save_list.txt
+save_list.txt
+savefiles.txt
+
+node_modules/

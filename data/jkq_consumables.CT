@@ -1,0 +1,1556 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CheatTable CheatEngineTableVersion="47">
+  <CheatEntries>
+    <CheatEntry>
+      <ID>0</ID>
+      <Description>"JKQ consumables (live SaveFile)"</Description>
+      <Options moHideChildren="1"/>
+      <LastState Value="" RealAddress="00000000"/>
+      <GroupHeader>1</GroupHeader>
+      <CheatEntries>
+      <CheatEntry>
+        <ID>1</ID>
+        <Description>"Coffeewithsugar  [item_coffeewithsugar]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB20300</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>2</ID>
+        <Description>"Cookedfrog  [item_cookedfrog]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB201E0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>3</ID>
+        <Description>"Cigarettepack  [item_cigarettepack]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB24F00</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>4</ID>
+        <Description>"Mudoile  [item_mudoile]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1A0C0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>5</ID>
+        <Description>"Arrow  [item_arrow]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB11BA0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>6</ID>
+        <Description>"Axe  [item_axe]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FA9A120</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>7</ID>
+        <Description>"Axeswatter  [item_axeswatter]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB16A20</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>8</ID>
+        <Description>"Babeessence  [item_babeessence]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FA9A240</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>9</ID>
+        <Description>"Baldingstar  [item_baldingstar]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB13D80</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>10</ID>
+        <Description>"Banditbow  [item_banditbow]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB117E0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>11</ID>
+        <Description>"Banditfalchion  [item_banditfalchion]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB13900</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>12</ID>
+        <Description>"Barbarianhelmet  [item_barbarianhelmet]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FA9A060</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>13</ID>
+        <Description>"Barbarianlegs  [item_barbarianlegs]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FA9A000</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>14</ID>
+        <Description>"Base Chainmail Default  [item_base_chainmail_default]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB13660</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>15</ID>
+        <Description>"Base Rangergreen  [item_base_rangergreen]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB114E0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>16</ID>
+        <Description>"Battleaxe  [item_battleaxe]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB16540</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>17</ID>
+        <Description>"Beastclub  [item_beastclub]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1A1E0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>18</ID>
+        <Description>"Bogmandepravedtorso  [item_bogmandepravedtorso]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1A8A0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>19</ID>
+        <Description>"Bogmangravediggerhelmet  [item_bogmangravediggerhelmet]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB16360</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>20</ID>
+        <Description>"Bogmangravediggerlegs  [item_bogmangravediggerlegs]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1AD20</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>21</ID>
+        <Description>"Bogmanhands  [item_bogmanhands]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1A7E0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>22</ID>
+        <Description>"Bogmanheavyhands  [item_bogmanheavyhands]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1DD80</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>23</ID>
+        <Description>"Bogmanheavytorso  [item_bogmanheavytorso]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1DE40</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>24</ID>
+        <Description>"Bogmanhelmet  [item_bogmanhelmet]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1A720</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>25</ID>
+        <Description>"Bogmanlegs  [item_bogmanlegs]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1A840</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>26</ID>
+        <Description>"Bogmantorso  [item_bogmantorso]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1A780</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>27</ID>
+        <Description>"Bogoclub  [item_bogoclub]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1A540</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>28</ID>
+        <Description>"Bolt  [item_bolt]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB137E0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>29</ID>
+        <Description>"Bow  [item_bow]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1A6C0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>30</ID>
+        <Description>"Boxinggloves  [item_boxinggloves]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1AF00</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>31</ID>
+        <Description>"Bozodagger  [item_bozodagger]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1A180</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>32</ID>
+        <Description>"Buckler  [item_buckler]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1DAE0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>33</ID>
+        <Description>"Cap  [item_cap]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB16BA0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>34</ID>
+        <Description>"Chaosflail  [item_chaosflail]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1D5A0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>35</ID>
+        <Description>"Cigar  [item_cigar]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB169C0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>36</ID>
+        <Description>"Claymore  [item_claymore]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB13540</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>37</ID>
+        <Description>"Copyofbond  [item_copyofbond]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB13840</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>38</ID>
+        <Description>"Daggerrob  [item_daggerrob]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB11240</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>39</ID>
+        <Description>"Dfcrossbow  [item_dfcrossbow]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1D600</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>40</ID>
+        <Description>"Dfflail  [item_dfflail]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1D7E0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>41</ID>
+        <Description>"Dfgimphands  [item_dfgimphands]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1D960</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>42</ID>
+        <Description>"Dfgimphelmet  [item_dfgimphelmet]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1D8A0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>43</ID>
+        <Description>"Dfgimplegs  [item_dfgimplegs]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1D9C0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>44</ID>
+        <Description>"Dfgimptorso  [item_dfgimptorso]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1D900</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>45</ID>
+        <Description>"Dfpriestsickleanddagger  [item_dfpriestsickleanddagger]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB16000</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>46</ID>
+        <Description>"Elitedagger  [item_elitedagger]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB13960</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>47</ID>
+        <Description>"Emoaihelmet  [item_emoaihelmet]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB20540</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>48</ID>
+        <Description>"Emoteapplause  [item_emoteapplause]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB16D80</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>49</ID>
+        <Description>"Emoteass  [item_emoteass]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1D720</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>50</ID>
+        <Description>"Emotebreakdance  [item_emotebreakdance]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1A5A0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>51</ID>
+        <Description>"Emotebro  [item_emotebro]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB162A0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>52</ID>
+        <Description>"Emotedancefrog  [item_emotedancefrog]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB16300</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>53</ID>
+        <Description>"Emotedonald  [item_emotedonald]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB209C0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>54</ID>
+        <Description>"Emotedustoff  [item_emotedustoff]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1A600</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>55</ID>
+        <Description>"Emotefight  [item_emotefight]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB11960</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>56</ID>
+        <Description>"Emotefist  [item_emotefist]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB118A0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>57</ID>
+        <Description>"Emoteflex2  [item_emoteflex2]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB20480</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>58</ID>
+        <Description>"Emoteflex3  [item_emoteflex3]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1D780</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>59</ID>
+        <Description>"Emotefollowme  [item_emotefollowme]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FA9A2A0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>60</ID>
+        <Description>"Emoteguldgnom  [item_emoteguldgnom]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB16900</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>61</ID>
+        <Description>"Emotehandsup  [item_emotehandsup]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB11A20</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>62</ID>
+        <Description>"Emotehappy  [item_emotehappy]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB203C0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>63</ID>
+        <Description>"Emotehello  [item_emotehello]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FA9A3C0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>64</ID>
+        <Description>"Emotehostile  [item_emotehostile]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB11360</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>65</ID>
+        <Description>"Emoteimpatient  [item_emoteimpatient]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB20420</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>66</ID>
+        <Description>"Emotelaugh  [item_emotelaugh]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FA9A180</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>67</ID>
+        <Description>"Emotelay  [item_emotelay]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB16720</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>68</ID>
+        <Description>"Emotelayside  [item_emotelayside]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB165A0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>69</ID>
+        <Description>"Emotenails  [item_emotenails]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB20900</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>70</ID>
+        <Description>"Emotepet  [item_emotepet]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB20960</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>71</ID>
+        <Description>"Emotepin  [item_emotepin]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB202A0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>72</ID>
+        <Description>"Emotepointdown  [item_emotepointdown]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB11300</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>73</ID>
+        <Description>"Emotepointforward  [item_emotepointforward]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FA9A360</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>74</ID>
+        <Description>"Emotepointself  [item_emotepointself]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FA9A300</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>75</ID>
+        <Description>"Emotepointup  [item_emotepointup]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB11F00</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>76</ID>
+        <Description>"Emoteponder  [item_emoteponder]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1D6C0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>77</ID>
+        <Description>"Emotepray  [item_emotepray]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB135A0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>78</ID>
+        <Description>"Emoteproposition  [item_emoteproposition]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1D660</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>79</ID>
+        <Description>"Emoterefuse  [item_emoterefuse]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB13CC0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>80</ID>
+        <Description>"Emoterelax  [item_emoterelax]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB11EA0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>81</ID>
+        <Description>"Emoterfbanditsit  [item_emoterfbanditsit]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB204E0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>82</ID>
+        <Description>"Emotesalute  [item_emotesalute]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB16D20</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>83</ID>
+        <Description>"Emotesenin  [item_emotesenin]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB208A0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>84</ID>
+        <Description>"Emoteshakefist  [item_emoteshakefist]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1A660</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>85</ID>
+        <Description>"Emotesnap  [item_emotesnap]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB112A0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>86</ID>
+        <Description>"Emotesnapback  [item_emotesnapback]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB16CC0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>87</ID>
+        <Description>"Emotespy  [item_emotespy]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB16960</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>88</ID>
+        <Description>"Emotetaunt  [item_emotetaunt]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB11D20</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>89</ID>
+        <Description>"Emoteworm  [item_emoteworm]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB16C60</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>90</ID>
+        <Description>"Fairymagehands  [item_fairymagehands]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB11660</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>91</ID>
+        <Description>"Fairymagehelmet  [item_fairymagehelmet]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB115A0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>92</ID>
+        <Description>"Fairymagelegs  [item_fairymagelegs]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB116C0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>93</ID>
+        <Description>"Fairymagetorso  [item_fairymagetorso]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB11600</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>94</ID>
+        <Description>"Fatblackcleaver  [item_fatblackcleaver]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1D240</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>95</ID>
+        <Description>"Fatdonhat  [item_fatdonhat]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB16A80</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>96</ID>
+        <Description>"Froglance  [item_froglance]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB113C0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>97</ID>
+        <Description>"Fslavehands  [item_fslavehands]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1D300</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>98</ID>
+        <Description>"Fslavehands  [item_fslavehands]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB20CC0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>99</ID>
+        <Description>"Fslavelegs  [item_fslavelegs]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1D420</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>100</ID>
+        <Description>"Fslavelegs  [item_fslavelegs]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1D120</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>101</ID>
+        <Description>"Fslavetorsovar1  [item_fslavetorsovar1]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1D540</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>102</ID>
+        <Description>"Fslavetorsovar1  [item_fslavetorsovar1]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB20DE0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>103</ID>
+        <Description>"Gallanthands  [item_gallanthands]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1DF60</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>104</ID>
+        <Description>"Gallanthelmet  [item_gallanthelmet]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1DEA0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>105</ID>
+        <Description>"Gallantlegs  [item_gallantlegs]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1A000</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>106</ID>
+        <Description>"Gallanttorso  [item_gallanttorso]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1DF00</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>107</ID>
+        <Description>"Gcultisthands  [item_gcultisthands]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1D000</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>108</ID>
+        <Description>"Gcultisthelmet  [item_gcultisthelmet]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB20F00</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>109</ID>
+        <Description>"Gcultistlegs  [item_gcultistlegs]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1D060</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>110</ID>
+        <Description>"Gcultisttorso  [item_gcultisttorso]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB20F60</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>111</ID>
+        <Description>"Generalssabre  [item_generalssabre]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB13720</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>112</ID>
+        <Description>"Giantbone  [item_giantbone]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1A120</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>113</ID>
+        <Description>"Gladiatorhands  [item_gladiatorhands]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1AD80</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>114</ID>
+        <Description>"Gladiatorhelmet  [item_gladiatorhelmet]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1AEA0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>115</ID>
+        <Description>"Gladiatorlegs  [item_gladiatorlegs]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1ADE0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>116</ID>
+        <Description>"Gladiatortorso  [item_gladiatortorso]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1AE40</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>117</ID>
+        <Description>"Gladius  [item_gladius]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB13600</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>118</ID>
+        <Description>"Gnoddrickhands  [item_gnoddrickhands]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1D0C0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>119</ID>
+        <Description>"Gnoddrickhands  [item_gnoddrickhands]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB20E40</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>120</ID>
+        <Description>"Gnoddricklegs  [item_gnoddricklegs]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB20EA0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>121</ID>
+        <Description>"Gnodrickladle  [item_gnodrickladle]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB20C60</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>122</ID>
+        <Description>"Gnoscomehalberd  [item_gnoscomehalberd]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB16E40</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>123</ID>
+        <Description>"Goodstick  [item_goodstick]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB11840</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>124</ID>
+        <Description>"Greatmace  [item_greatmace]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB16B40</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>125</ID>
+        <Description>"Grudazgoonflail  [item_grudazgoonflail]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB16120</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>126</ID>
+        <Description>"Gunbigiron  [item_gunbigiron]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB16F60</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>127</ID>
+        <Description>"Gungangsta  [item_gungangsta]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB16C00</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>128</ID>
+        <Description>"Gunmachine  [item_gunmachine]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1DDE0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>129</ID>
+        <Description>"Gunrifle  [item_gunrifle]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1AA80</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>130</ID>
+        <Description>"Hoknife  [item_hoknife]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB11D80</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>131</ID>
+        <Description>"Holywater  [item_holywater]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1AA20</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>132</ID>
+        <Description>"Hoparmashield  [item_hoparmashield]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB13000</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>133</ID>
+        <Description>"Horambohelmet  [item_horambohelmet]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB11DE0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>134</ID>
+        <Description>"Horambolegs  [item_horambolegs]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB11540</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>135</ID>
+        <Description>"Horambotorso  [item_horambotorso]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB13180</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>136</ID>
+        <Description>"Horecruitlegs  [item_horecruitlegs]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB16EA0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>137</ID>
+        <Description>"Hoscutum  [item_hoscutum]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1A060</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>138</ID>
+        <Description>"Hotdog  [item_hotdog]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FA9A420</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>139</ID>
+        <Description>"Hozweihander  [item_hozweihander]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB130C0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>140</ID>
+        <Description>"Humoralslop  [item_humoralslop]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB24F60</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>141</ID>
+        <Description>"Ironguardhands  [item_ironguardhands]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB16840</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>142</ID>
+        <Description>"Ironguardhelmet  [item_ironguardhelmet]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB16780</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>143</ID>
+        <Description>"Ironguardlegs  [item_ironguardlegs]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB168A0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>144</ID>
+        <Description>"Ironguardtorso  [item_ironguardtorso]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB167E0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>145</ID>
+        <Description>"Jailguardshield  [item_jailguardshield]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB11180</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>146</ID>
+        <Description>"Jailmetalpipe  [item_jailmetalpipe]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FA9A480</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>147</ID>
+        <Description>"Judgegavel  [item_judgegavel]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB205A0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>148</ID>
+        <Description>"Key Demonbaronkeep Shortcut  [item_key_demonbaronkeep_shortcut]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1DA80</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>149</ID>
+        <Description>"Key Fattykeep Kitchen  [item_key_fattykeep_kitchen]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB20D80</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>150</ID>
+        <Description>"Key Gurgletower  [item_key_gurgletower]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1A300</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>151</ID>
+        <Description>"Key Hocampsewer  [item_key_hocampsewer]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB16DE0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>152</ID>
+        <Description>"Key Hocampstorage  [item_key_hocampstorage]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB13060</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>153</ID>
+        <Description>"Key Ptpipes  [item_key_ptpipes]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB20360</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>154</ID>
+        <Description>"Key Sewersecret  [item_key_sewersecret]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB16AE0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>155</ID>
+        <Description>"Kiteshield  [item_kiteshield]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1D4E0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>156</ID>
+        <Description>"Knightsflail  [item_knightsflail]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1A9C0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>157</ID>
+        <Description>"Knightshield  [item_knightshield]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB11900</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>158</ID>
+        <Description>"Krulkswordaxedual  [item_krulkswordaxedual]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB20120</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>159</ID>
+        <Description>"Ksoldierhands  [item_ksoldierhands]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB134E0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>160</ID>
+        <Description>"Ksoldierhelmet  [item_ksoldierhelmet]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB13480</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>161</ID>
+        <Description>"Ksoldierlegs  [item_ksoldierlegs]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB13420</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>162</ID>
+        <Description>"Ksoldiertorso  [item_ksoldiertorso]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB133C0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>163</ID>
+        <Description>"Kushwarriorhands  [item_kushwarriorhands]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1AC00</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>164</ID>
+        <Description>"Kushwarriorhat  [item_kushwarriorhat]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1AAE0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>165</ID>
+        <Description>"Kushwarriorhelmet  [item_kushwarriorhelmet]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1AB40</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>166</ID>
+        <Description>"Kushwarriorlegs  [item_kushwarriorlegs]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1AC60</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>167</ID>
+        <Description>"Kushwarriortorso  [item_kushwarriortorso]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1ABA0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>168</ID>
+        <Description>"Lantern  [item_lantern]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB163C0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>169</ID>
+        <Description>"Largecrystalizedinsight  [item_largecrystalizedinsight]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1D2A0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>170</ID>
+        <Description>"Leathershield  [item_leathershield]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FA9A0C0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>171</ID>
+        <Description>"Lordfatcrossbow  [item_lordfatcrossbow]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB20C00</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>172</ID>
+        <Description>"Luckherohands  [item_luckherohands]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1A480</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>173</ID>
+        <Description>"Luckherohelmet  [item_luckherohelmet]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1A3C0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>174</ID>
+        <Description>"Luckherolegs  [item_luckherolegs]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1A4E0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>175</ID>
+        <Description>"Luckherotorso  [item_luckherotorso]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1A420</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>176</ID>
+        <Description>"Marblepouch  [item_marblepouch]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB11C60</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>177</ID>
+        <Description>"Massivecrystalizedinsight  [item_massivecrystalizedinsight]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB20D20</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>178</ID>
+        <Description>"Mcschickenshield  [item_mcschickenshield]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1D3C0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>179</ID>
+        <Description>"Mcschickenspear  [item_mcschickenspear]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1D360</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>180</ID>
+        <Description>"Microcrystalizedinsight  [item_microcrystalizedinsight]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB119C0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>181</ID>
+        <Description>"Morningstar  [item_morningstar]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB13D20</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>182</ID>
+        <Description>"Note Doubt Gy Crypt  [item_note_doubt_gy_crypt]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB16420</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>183</ID>
+        <Description>"Note Doubt Gy Lux  [item_note_doubt_gy_lux]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB160C0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>184</ID>
+        <Description>"Note Percygyarderrand  [item_note_percygyarderrand]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB164E0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>185</ID>
+        <Description>"Note Percyprisonlatrine  [item_note_percyprisonlatrine]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB11F60</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>186</ID>
+        <Description>"Notehomangrove  [item_notehomangrove]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB11CC0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>187</ID>
+        <Description>"Odachi  [item_odachi]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB166C0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>188</ID>
+        <Description>"Ogkinghands  [item_ogkinghands]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB132A0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>189</ID>
+        <Description>"Ogkinghelmet  [item_ogkinghelmet]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB131E0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>190</ID>
+        <Description>"Ogkinglegs  [item_ogkinglegs]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB13300</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>191</ID>
+        <Description>"Ogkingtorso  [item_ogkingtorso]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB13240</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>192</ID>
+        <Description>"Oinkocurvedsword  [item_oinkocurvedsword]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB11A80</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>193</ID>
+        <Description>"Oinkohelmet  [item_oinkohelmet]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB11AE0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>194</ID>
+        <Description>"Oinkotorso  [item_oinkotorso]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB13A20</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>195</ID>
+        <Description>"Otbandithands  [item_otbandithands]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB206C0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>196</ID>
+        <Description>"Otbandithat  [item_otbandithat]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB20660</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>197</ID>
+        <Description>"Otbandithelmet  [item_otbandithelmet]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB20B40</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>198</ID>
+        <Description>"Otbandithelmet  [item_otbandithelmet]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB20A20</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>199</ID>
+        <Description>"Otbanditlegs  [item_otbanditlegs]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB20AE0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>200</ID>
+        <Description>"Otbanditlegs  [item_otbanditlegs]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB20840</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>201</ID>
+        <Description>"Otbanditlegs  [item_otbanditlegs]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB207E0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>202</ID>
+        <Description>"Otbanditlegs  [item_otbanditlegs]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB20720</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>203</ID>
+        <Description>"Otbandittorso  [item_otbandittorso]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB20BA0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>204</ID>
+        <Description>"Otbandittorso  [item_otbandittorso]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB20780</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>205</ID>
+        <Description>"Potlidshield  [item_potlidshield]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FA9A1E0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>206</ID>
+        <Description>"Rangerelitehands  [item_rangerelitehands]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB11000</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>207</ID>
+        <Description>"Rangerelitehelmet  [item_rangerelitehelmet]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB13F00</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>208</ID>
+        <Description>"Rangerelitelegs  [item_rangerelitelegs]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB11060</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>209</ID>
+        <Description>"Rangerelitetorso  [item_rangerelitetorso]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB13F60</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>210</ID>
+        <Description>"Rapier  [item_rapier]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB13C00</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>211</ID>
+        <Description>"Rchorn  [item_rchorn]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB13780</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>212</ID>
+        <Description>"Rcknightblackhands  [item_rcknightblackhands]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB13B40</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>213</ID>
+        <Description>"Rcrownspear  [item_rcrownspear]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB13BA0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>214</ID>
+        <Description>"Rcrownswordblack  [item_rcrownswordblack]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB13AE0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>215</ID>
+        <Description>"Reffimseye  [item_reffimseye]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB20060</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>216</ID>
+        <Description>"Rfbanditdoubleaxe  [item_rfbanditdoubleaxe]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB13E40</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>217</ID>
+        <Description>"Robbow  [item_robbow]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB111E0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>218</ID>
+        <Description>"Scimitar  [item_scimitar]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB13DE0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>219</ID>
+        <Description>"Scythereaper  [item_scythereaper]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB161E0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>220</ID>
+        <Description>"Shortbow  [item_shortbow]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB13EA0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>221</ID>
+        <Description>"Sidesword  [item_sidesword]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB11B40</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>222</ID>
+        <Description>"Slingshot  [item_slingshot]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB13C60</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>223</ID>
+        <Description>"Slug  [item_slug]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB20180</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>224</ID>
+        <Description>"Slugcheap  [item_slugcheap]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB200C0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>225</ID>
+        <Description>"Smallheatershield  [item_smallheatershield]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB16240</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>226</ID>
+        <Description>"Spade  [item_spade]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB16180</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>227</ID>
+        <Description>"Stonecoldt1  [item_stonecoldt1]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB110C0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>228</ID>
+        <Description>"Stonecoldt2  [item_stonecoldt2]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1DBA0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>229</ID>
+        <Description>"Stonecoldt3  [item_stonecoldt3]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1A960</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>230</ID>
+        <Description>"Stonecoldt4  [item_stonecoldt4]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1A2A0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>231</ID>
+        <Description>"Stonecoldt5  [item_stonecoldt5]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1D180</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>232</ID>
+        <Description>"Stonedryt1  [item_stonedryt1]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB11780</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>233</ID>
+        <Description>"Stonedryt2  [item_stonedryt2]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1DCC0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>234</ID>
+        <Description>"Stonedryt3  [item_stonedryt3]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1ACC0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>235</ID>
+        <Description>"Stonedryt4  [item_stonedryt4]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1DB40</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>236</ID>
+        <Description>"Stonedryt5  [item_stonedryt5]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1D1E0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>237</ID>
+        <Description>"Stonehott1  [item_stonehott1]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB11E40</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>238</ID>
+        <Description>"Stonehott2  [item_stonehott2]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB11480</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>239</ID>
+        <Description>"Stonehott3  [item_stonehott3]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB13120</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>240</ID>
+        <Description>"Stonehott4  [item_stonehott4]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB16480</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>241</ID>
+        <Description>"Stonehott5  [item_stonehott5]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1DA20</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>242</ID>
+        <Description>"Stonehott6  [item_stonehott6]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB20000</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>243</ID>
+        <Description>"Stonewett1  [item_stonewett1]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB11C00</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>244</ID>
+        <Description>"Stonewett2  [item_stonewett2]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB11420</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>245</ID>
+        <Description>"Stonewett3  [item_stonewett3]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB136C0</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>246</ID>
+        <Description>"Stonewett4  [item_stonewett4]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1A360</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>247</ID>
+        <Description>"Stonewett5  [item_stonewett5]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB16060</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>248</ID>
+        <Description>"Stonewett6  [item_stonewett6]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1D840</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>249</ID>
+        <Description>"Torch  [item_torch]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB20240</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>250</ID>
+        <Description>"Trollsironsword  [item_trollsironsword]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1DC00</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>251</ID>
+        <Description>"Udisciplehelmet  [item_udisciplehelmet]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB16600</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>252</ID>
+        <Description>"Ultragsword  [item_ultragsword]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1A240</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>253</ID>
+        <Description>"Urukcutta  [item_urukcutta]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1DD20</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>254</ID>
+        <Description>"Wardenwhip  [item_wardenwhip]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB1AF60</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>255</ID>
+        <Description>"Warhammer  [item_warhammer]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB16F00</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>256</ID>
+        <Description>"Wool Yellow  [item_wool_yellow]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB13360</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>257</ID>
+        <Description>"Wpn Rcrownhalberd  [item_wpn_rcrownhalberd]"</Description>
+        <VariableType>4 Bytes</VariableType>
+        <Address>01DF9FB11720</Address>
+      </CheatEntry>
+      </CheatEntries>
+    </CheatEntry>
+  </CheatEntries>
+</CheatTable>
